@@ -11,7 +11,14 @@ export default defineConfig({
     },
   },
   test: {
-    environment: 'jsdom',
     include: ['tests/**/*.test.ts'],
+    fileParallelism: false,
+    browser: {
+      enabled: true,
+      provider: 'playwright',
+      name: 'chromium',
+      headless: true,
+      screenshotFailures: false,
+    },
   },
 });
