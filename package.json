@@ -19,7 +19,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "stylelint \"src/**/*.css\"",
-    "test": "vitest run"
+    "test": "vitest run",
+    "ci": "uilo-ci"
   },
   "devDependencies": {
     "@uilo/lint-config": "^0.1.1",
@@ -28,7 +29,8 @@
     "vite": "^6.0.5",
     "jsdom": "^25.0.1",
     "vitest": "^2.1.8",
-    "typescript": "^5.7.2"
+    "typescript": "^5.7.2",
+    "@uilo/cli-config": "^0.1.1"
   },
   "engines": {
     "node": ">=24"
