@@ -98,12 +98,9 @@
 
   /* Primitive: shadow */
   --uilo-shadow-inset-ring: inset 0 0 0 4px var(--uilo-color-action-primary);
-  --uilo-shadow-sm:
-    0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08);
-  --uilo-shadow-md:
-    0 2px 6px oklch(0.2 0.02 260 / 0.05), 0 8px 24px oklch(0.2 0.02 260 / 0.1);
-  --uilo-shadow-lg:
-    0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14);
+  --uilo-shadow-sm: 0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08);
+  --uilo-shadow-md: 0 2px 6px oklch(0.2 0.02 260 / 0.05), 0 8px 24px oklch(0.2 0.02 260 / 0.1);
+  --uilo-shadow-lg: 0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14);
   --uilo-gradient-shimmer: linear-gradient(
     90deg,
     var(--uilo-color-bg-accent) 25%,
@@ -207,10 +204,8 @@
   --uilo-color-focus-ring: var(--uilo-color-blue-400);
 
   --uilo-shadow-sm: 0 1px 2px oklch(0 0 0 / 0.4);
-  --uilo-shadow-md:
-    0 2px 6px oklch(0 0 0 / 0.35), 0 8px 24px oklch(0 0 0 / 0.45);
-  --uilo-shadow-lg:
-    0 2px 8px oklch(0 0 0 / 0.4), 0 16px 40px oklch(0 0 0 / 0.55);
+  --uilo-shadow-md: 0 2px 6px oklch(0 0 0 / 0.35), 0 8px 24px oklch(0 0 0 / 0.45);
+  --uilo-shadow-lg: 0 2px 8px oklch(0 0 0 / 0.4), 0 16px 40px oklch(0 0 0 / 0.55);
 }
 
 @media (prefers-reduced-motion: reduce) {
