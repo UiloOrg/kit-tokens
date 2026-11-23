@@ -1,3 +1,5 @@
+import type { TokenKey } from './token-names';
+
 /** 主题偏好：跟随系统或固定深浅色。 */
 export type ThemePreference = 'light' | 'dark' | 'system';
 
@@ -69,12 +71,57 @@ export const setBrand = (brand: string | null, root?: HTMLElement): void => {
  * 便捷覆盖 token：键可写完整变量名（`--uilo-color-action-primary`）或省略前缀（`color-action-primary`）。
  * 返回恢复函数，适合局部或品牌覆盖。
  */
-export const applyTokens = (tokens: Record<string, string>, root?: HTMLElement): (() => void) => {
+/** token 覆盖对象：已知 token 提供补全，同时允许自定义键。 */
+export type TokenOverrides = Partial<Record<TokenKey, string>> & Record<string, string | undefined>;
+
+/** setTokens 的覆盖对象；值为 null 时移除覆盖。 */
+export type SetTokenOverrides = Partial<Record<TokenKey, string | null>> &
+  Record<string, string | null | undefined>;
+
+/** 统一 token 定制选项。 */
+export interface SetTokensOptions {
+  /** 覆盖目标；默认 `document.documentElement`。 */
+  root?: HTMLElement;
+  /** 为 true 时先清除该目标上已有的 `--uilo-*` 内联覆盖。 */
+  reset?: boolean;
+}
+
+/**
+ * 统一设置多个 token：键可写完整变量名或省略 `--uilo-` 前缀；值为空时移除该覆盖。
+ * 与 `applyTokens` 的区别是不返回恢复函数，用于应用级统一主题定制。
+ */
+const tokenProperty = (name: string): string => (name.startsWith('--') ? name : `--uilo-${name}`);
+
+const clearTokens = (element: HTMLElement): void => {
+  for (const name of [...element.style]) {
+    if (name.startsWith('--uilo-')) element.style.removeProperty(name);
+  }
+};
+
+const writeToken = (element: HTMLElement, name: string, value: string | null | undefined): void => {
+  const property = tokenProperty(name);
+  if (value === undefined || value === null || value === '') {
+    element.style.removeProperty(property);
+    return;
+  }
+  element.style.setProperty(property, value);
+};
+
+export const setTokens = (tokens: SetTokenOverrides, options: SetTokensOptions = {}): void => {
+  const element =
+    options.root ?? (typeof document === 'undefined' ? null : document.documentElement);
+  if (!element) return;
+  if (options.reset) clearTokens(element);
+  for (const [name, value] of Object.entries(tokens)) writeToken(element, name, value);
+};
+
+export const applyTokens = (tokens: TokenOverrides, root?: HTMLElement): (() => void) => {
   if (!isBrowser()) return () => undefined;
   const element = root ?? document.documentElement;
   const previous = new Map<string, string>();
   for (const [name, value] of Object.entries(tokens)) {
-    const property = name.startsWith('--') ? name : `--uilo-${name}`;
+    if (value === undefined) continue;
+    const property = tokenProperty(name);
     previous.set(property, element.style.getPropertyValue(property));
     element.style.setProperty(property, value);
   }

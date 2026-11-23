@@ -1,0 +1,163 @@
+# Token 一览
+
+> 自动生成，勿手改；来源 `src/styles/tokens.css`，运行 `pnpm generate:tokens` 更新。
+> 每个键都必须有一行说明注释，缺失时生成会失败。
+
+定制方式：`setTokens({ 'color-action-primary': '...' })`、`applyTokens(...)` 或 Provider `config.tokens`；
+键可写全名也可省略 `--uilo-` 前缀；编辑器可挂载 `schema/tokens.schema.json` 获得逐键说明与补全。
+
+| Token | 说明 | 浅色默认 | 深色覆盖 |
+| --- | --- | --- | --- |
+| `--uilo-color-action-primary` | 主操作色，主按钮与选中态 | `var(--uilo-color-brand-600)` | — |
+| `--uilo-color-action-primary-fg` | 主操作前景色，主色背景上的文字 | `var(--uilo-color-white)` | — |
+| `--uilo-color-action-primary-hover` | 主操作悬停色 | `var(--uilo-color-brand-700)` | — |
+| `--uilo-color-action-primary-pressed` | 主操作按下色 | `var(--uilo-color-brand-800)` | — |
+| `--uilo-color-action-subtle` | 主操作浅底色，次级按钮与标签 | `var(--uilo-color-brand-100)` | — |
+| `--uilo-color-amber-100` | 警告琥珀 100，浅色警告底 | `oklch(0.962 0.059 95.617)` | — |
+| `--uilo-color-amber-300` | 警告琥珀 300，深色警告前景 | `oklch(0.879 0.169 91.605)` | — |
+| `--uilo-color-amber-400` | 警告琥珀 400，深色警告主色 | `oklch(0.828 0.189 84.429)` | — |
+| `--uilo-color-amber-500` | 警告琥珀 500，警告辅助色 | `oklch(0.769 0.188 70.08)` | — |
+| `--uilo-color-amber-600` | 警告琥珀 600，警告主色 | `oklch(0.666 0.179 58.318)` | — |
+| `--uilo-color-amber-700` | 警告琥珀 700，警告文字 | `oklch(0.555 0.163 48.998)` | — |
+| `--uilo-color-amber-900` | 警告琥珀 900，深色警告底 | `oklch(0.279 0.077 45.635)` | — |
+| `--uilo-color-bg-accent` | 强调填充底色 | `var(--uilo-color-neutral-100)` | — |
+| `--uilo-color-bg-canvas` | 页面画布底色 | `var(--uilo-color-neutral-50)` | — |
+| `--uilo-color-bg-overlay` | 遮罩层底色（弹窗背景） | `oklch(0.145 0 0 / 0.5)` | — |
+| `--uilo-color-bg-raised` | 悬浮表面底色（浮层、弹窗） | `var(--uilo-color-white)` | — |
+| `--uilo-color-bg-skeleton` | 骨架屏填充色 | `var(--uilo-color-neutral-200)` | — |
+| `--uilo-color-bg-skeleton-highlight` | 骨架屏微光高亮 | `var(--uilo-color-neutral-100)` | — |
+| `--uilo-color-bg-subtle` | 次级填充底色 | `var(--uilo-color-neutral-100)` | — |
+| `--uilo-color-bg-surface` | 内容表面底色（卡片、面板） | `var(--uilo-color-white)` | — |
+| `--uilo-color-black` | 纯黑基础色 | `oklch(0 0 0)` | — |
+| `--uilo-color-blue-100` | 信息蓝 100，浅色信息底 | `oklch(0.93 0.034 272.788)` | — |
+| `--uilo-color-blue-200` | 信息蓝 200，浅色信息描边 | `oklch(0.87 0.065 274.039)` | — |
+| `--uilo-color-blue-300` | 信息蓝 300，深色信息悬停 | `oklch(0.785 0.115 274.713)` | — |
+| `--uilo-color-blue-400` | 信息蓝 400，深色信息主色 | `oklch(0.673 0.182 276.935)` | — |
+| `--uilo-color-blue-500` | 信息蓝 500，信息辅助色 | `oklch(0.585 0.233 277.117)` | — |
+| `--uilo-color-blue-600` | 信息蓝 600，信息主色 | `oklch(0.511 0.262 276.966)` | — |
+| `--uilo-color-blue-700` | 信息蓝 700，信息文字 | `oklch(0.457 0.24 277.023)` | — |
+| `--uilo-color-blue-800` | 信息蓝 800，深色信息描边 | `oklch(0.398 0.195 277.366)` | — |
+| `--uilo-color-blue-900` | 信息蓝 900，深色信息底 | `oklch(0.359 0.144 278.697)` | — |
+| `--uilo-color-border-default` | 默认描边色 | `var(--uilo-color-neutral-200)` | — |
+| `--uilo-color-border-input` | 输入框描边色 | `var(--uilo-color-neutral-300)` | — |
+| `--uilo-color-border-strong` | 强描边色，悬停与强调边界 | `var(--uilo-color-neutral-400)` | — |
+| `--uilo-color-border-subtle` | 次级描边色，分割线 | `var(--uilo-color-neutral-100)` | — |
+| `--uilo-color-brand-100` | 品牌紫 100，浅色强调底 | `oklch(0.95 0.03 275)` | — |
+| `--uilo-color-brand-200` | 品牌紫 200，深色按下 | `oklch(0.9 0.06 275)` | — |
+| `--uilo-color-brand-300` | 品牌紫 300，深色悬停 | `oklch(0.82 0.1 275)` | — |
+| `--uilo-color-brand-400` | 品牌紫 400，深色主操作 | `oklch(0.73 0.13 275)` | — |
+| `--uilo-color-brand-500` | 品牌紫 500，强调辅助色 | `oklch(0.67 0.15 275)` | — |
+| `--uilo-color-brand-600` | 品牌紫 600，主操作色（#5E6AD2） | `oklch(0.62 0.16 275)` | — |
+| `--uilo-color-brand-700` | 品牌紫 700，主操作悬停 | `oklch(0.54 0.15 275)` | — |
+| `--uilo-color-brand-800` | 品牌紫 800，主操作按下 | `oklch(0.46 0.13 275)` | — |
+| `--uilo-color-brand-900` | 品牌紫 900，深色强调底 | `oklch(0.33 0.09 275)` | — |
+| `--uilo-color-code-bg` | 代码块背景 | `var(--uilo-color-black)` | — |
+| `--uilo-color-focus-ring` | 焦点环颜色 | `var(--uilo-color-brand-500)` | — |
+| `--uilo-color-green-100` | 成功翠绿 100，浅色成功底 | `oklch(0.95 0.052 163.051)` | — |
+| `--uilo-color-green-300` | 成功翠绿 300，深色成功前景 | `oklch(0.845 0.143 164.978)` | — |
+| `--uilo-color-green-400` | 成功翠绿 400，深色成功主色 | `oklch(0.765 0.177 163.223)` | — |
+| `--uilo-color-green-500` | 成功翠绿 500，成功辅助色 | `oklch(0.696 0.17 162.48)` | — |
+| `--uilo-color-green-600` | 成功翠绿 600，成功主色 | `oklch(0.596 0.145 163.225)` | — |
+| `--uilo-color-green-700` | 成功翠绿 700，成功文字 | `oklch(0.508 0.118 165.612)` | — |
+| `--uilo-color-green-900` | 成功翠绿 900，深色成功底 | `oklch(0.262 0.051 172.552)` | — |
+| `--uilo-color-neutral-100` | 中性灰 100，次级背景 | `oklch(0.97 0 0)` | — |
+| `--uilo-color-neutral-200` | 中性灰 200，默认描边 | `oklch(0.922 0 0)` | — |
+| `--uilo-color-neutral-300` | 中性灰 300，输入框描边 | `oklch(0.87 0 0)` | — |
+| `--uilo-color-neutral-400` | 中性灰 400，禁用文字 | `oklch(0.708 0 0)` | — |
+| `--uilo-color-neutral-50` | 中性灰 50，最浅一档 | `oklch(0.985 0 0)` | — |
+| `--uilo-color-neutral-500` | 中性灰 500，弱化文字 | `oklch(0.556 0 0)` | — |
+| `--uilo-color-neutral-600` | 中性灰 600，深色次级文字 | `oklch(0.439 0 0)` | — |
+| `--uilo-color-neutral-700` | 中性灰 700，深色正文 | `oklch(0.371 0 0)` | — |
+| `--uilo-color-neutral-800` | 中性灰 800，深色悬浮层 | `oklch(0.269 0 0)` | — |
+| `--uilo-color-neutral-900` | 中性灰 900，深色表面 | `oklch(0.205 0 0)` | — |
+| `--uilo-color-neutral-950` | 中性灰 950，最深底色 | `oklch(0.145 0 0)` | — |
+| `--uilo-color-red-100` | 危险红 100，浅色危险底 | `oklch(0.936 0.032 17.717)` | — |
+| `--uilo-color-red-300` | 危险红 300，深色危险前景 | `oklch(0.808 0.114 19.571)` | — |
+| `--uilo-color-red-400` | 危险红 400，深色危险主色 | `oklch(0.704 0.191 22.216)` | — |
+| `--uilo-color-red-500` | 危险红 500，危险辅助色 | `oklch(0.637 0.237 25.331)` | — |
+| `--uilo-color-red-600` | 危险红 600，危险主色 | `oklch(0.577 0.245 27.325)` | — |
+| `--uilo-color-red-700` | 危险红 700，危险文字 | `oklch(0.505 0.213 27.518)` | — |
+| `--uilo-color-red-900` | 危险红 900，深色危险底 | `oklch(0.258 0.092 26.042)` | — |
+| `--uilo-color-scrollbar-thumb` | 滚动条滑块颜色 | `var(--uilo-color-neutral-300)` | — |
+| `--uilo-color-scrollbar-thumb-hover` | 滚动条滑块悬停颜色 | `var(--uilo-color-neutral-400)` | — |
+| `--uilo-color-scrollbar-track` | 滚动条轨道颜色 | `transparent` | — |
+| `--uilo-color-state-danger` | 危险主色，删除与错误 | `var(--uilo-color-red-600)` | — |
+| `--uilo-color-state-danger-bg` | 危险浅底，错误提示背景 | `var(--uilo-color-red-100)` | — |
+| `--uilo-color-state-danger-fg` | 危险文字色，浅底上的文本 | `var(--uilo-color-red-700)` | — |
+| `--uilo-color-state-info` | 信息主色，提示与说明 | `var(--uilo-color-blue-600)` | — |
+| `--uilo-color-state-info-bg` | 信息浅底，提示条背景 | `var(--uilo-color-blue-100)` | — |
+| `--uilo-color-state-info-fg` | 信息文字色，浅底上的文本 | `var(--uilo-color-blue-700)` | — |
+| `--uilo-color-state-success` | 成功主色，图标与描边 | `var(--uilo-color-green-600)` | — |
+| `--uilo-color-state-success-bg` | 成功浅底，提示条背景 | `var(--uilo-color-green-100)` | — |
+| `--uilo-color-state-success-fg` | 成功文字色，浅底上的文本 | `var(--uilo-color-green-700)` | — |
+| `--uilo-color-state-warning` | 警告主色，图标与描边 | `var(--uilo-color-amber-600)` | — |
+| `--uilo-color-state-warning-bg` | 警告浅底，提示条背景 | `var(--uilo-color-amber-100)` | — |
+| `--uilo-color-state-warning-fg` | 警告文字色，浅底上的文本 | `var(--uilo-color-amber-700)` | — |
+| `--uilo-color-text-disabled` | 禁用文字色 | `var(--uilo-color-neutral-400)` | — |
+| `--uilo-color-text-inverse` | 反色文字，用于主色背景之上 | `var(--uilo-color-white)` | — |
+| `--uilo-color-text-muted` | 弱化文字色，占位与提示 | `var(--uilo-color-neutral-500)` | — |
+| `--uilo-color-text-primary` | 主文字色，正文与标题 | `var(--uilo-color-neutral-900)` | — |
+| `--uilo-color-text-secondary` | 次级文字色，说明与标签 | `var(--uilo-color-neutral-700)` | — |
+| `--uilo-color-white` | 纯白基础色 | `oklch(1 0 0)` | — |
+| `--uilo-control-height-lg` | 大控件高度，38px | `38px` | — |
+| `--uilo-control-height-md` | 中控件高度，34px（默认） | `34px` | — |
+| `--uilo-control-height-sm` | 小控件高度，30px | `30px` | — |
+| `--uilo-control-height-touch` | 触控最小高度，44px | `44px` | — |
+| `--uilo-duration-fast` | 快速过渡，150ms | `150ms` | — |
+| `--uilo-duration-normal` | 默认过渡，200ms | `200ms` | — |
+| `--uilo-duration-slow` | 慢速过渡，250ms（展开与关闭） | `250ms` | — |
+| `--uilo-ease-in` | 标准缓入曲线 | `cubic-bezier(0.7, 0, 0.84, 0)` | — |
+| `--uilo-ease-out` | 标准缓出曲线 | `cubic-bezier(0.16, 1, 0.3, 1)` | — |
+| `--uilo-focus-ring-offset` | 焦点环与元素间距 | `2px` | — |
+| `--uilo-focus-ring-width` | 焦点环宽度 | `2px` | — |
+| `--uilo-font-mono` | 等宽字体栈（代码与数字） | `ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace` | — |
+| `--uilo-font-sans` | 无衬线字体栈（界面正文） | `system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif` | — |
+| `--uilo-font-size-12` | 字号 12px，辅助说明 | `12px` | — |
+| `--uilo-font-size-13` | 字号 13px，默认正文 | `13px` | — |
+| `--uilo-font-size-14` | 字号 14px，舒适正文 | `14px` | — |
+| `--uilo-font-size-16` | 字号 16px，移动端输入最小字号 | `16px` | — |
+| `--uilo-font-size-18` | 字号 18px，小标题 | `18px` | — |
+| `--uilo-font-size-20` | 字号 20px，区块标题 | `20px` | — |
+| `--uilo-font-size-24` | 字号 24px，页面标题 | `24px` | — |
+| `--uilo-font-size-32` | 字号 32px，大号展示标题 | `32px` | — |
+| `--uilo-font-size-body` | 正文默认字号，引用 13px | `var(--uilo-font-size-13)` | — |
+| `--uilo-font-size-body-comfortable` | 舒适正文默认字号，引用 14px | `var(--uilo-font-size-14)` | — |
+| `--uilo-font-weight-medium` | 中等字重 500，强调与按钮 | `500` | — |
+| `--uilo-font-weight-regular` | 常规字重 400 | `400` | — |
+| `--uilo-font-weight-semibold` | 半粗字重 600，标题 | `600` | — |
+| `--uilo-gradient-shimmer` | 骨架屏微光渐变 | `linear-gradient( 90deg, var(--uilo-color-bg-skeleton) 25%, var(--uilo-color-bg-skeleton-highlight) 50%, var(--uilo-color-bg-skeleton) 75% )` | — |
+| `--uilo-letter-spacing-tight` | 紧凑字距 -0.01em，大字号标题 | `-0.01em` | — |
+| `--uilo-line-height-body` | 行高 1.45，正文 | `1.45` | — |
+| `--uilo-line-height-none` | 行高 1，单行居中元素 | `1` | — |
+| `--uilo-line-height-normal` | 行高 1.5，默认段落 | `1.5` | — |
+| `--uilo-line-height-relaxed` | 行高 1.6，长文阅读 | `1.6` | — |
+| `--uilo-line-height-snug` | 行高 1.35，表单控件 | `1.35` | — |
+| `--uilo-line-height-tight` | 行高 1.4，紧凑排版 | `1.4` | — |
+| `--uilo-radius-2xl` | 容器圆角，18px | `18px` | — |
+| `--uilo-radius-full` | 胶囊圆角，9999px | `9999px` | — |
+| `--uilo-radius-lg` | 大圆角，10px | `10px` | — |
+| `--uilo-radius-md` | 中圆角，8px | `8px` | — |
+| `--uilo-radius-sm` | 小圆角，6px | `6px` | — |
+| `--uilo-radius-xl` | 超大圆角，14px | `14px` | — |
+| `--uilo-radius-xs` | 微圆角，4px，复选框等小控件 | `4px` | — |
+| `--uilo-row-height-compact` | 紧凑表格行高，36px | `36px` | — |
+| `--uilo-row-height-default` | 默认表格行高，40px | `40px` | — |
+| `--uilo-scrollbar-radius` | 滚动条圆角 | `var(--uilo-radius-full)` | — |
+| `--uilo-scrollbar-size` | 滚动条宽高 | `var(--uilo-space-2)` | — |
+| `--uilo-shadow-inset-ring` | 内描边焦点环 | `inset 0 0 0 4px var(--uilo-color-action-primary)` | — |
+| `--uilo-shadow-lg` | 大阴影，模态框 | `0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14)` | — |
+| `--uilo-shadow-md` | 中阴影，下拉与弹层 | `0 2px 6px oklch(0.2 0.02 260 / 0.05), 0 8px 24px oklch(0.2 0.02 260 / 0.1)` | — |
+| `--uilo-shadow-sm` | 小阴影，卡片与输入 | `0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08)` | — |
+| `--uilo-space-1` | 间距 1 档，4px | `4px` | — |
+| `--uilo-space-10` | 间距 10 档，40px | `40px` | — |
+| `--uilo-space-12` | 间距 12 档，48px | `48px` | — |
+| `--uilo-space-16` | 间距 16 档，64px | `64px` | — |
+| `--uilo-space-2` | 间距 2 档，8px | `8px` | — |
+| `--uilo-space-3` | 间距 3 档，12px | `12px` | — |
+| `--uilo-space-4` | 间距 4 档，16px | `16px` | — |
+| `--uilo-space-6` | 间距 6 档，24px | `24px` | — |
+| `--uilo-space-8` | 间距 8 档，32px | `32px` | — |
+| `--uilo-z-base` | 页面固定层：导航、Tabbar、Sticky、固定操作 | `1000` | — |
+| `--uilo-z-feedback` | 全局反馈层：Toast、Tooltip、Loading；同层从 4000 起按 1 递增 | `4000` | — |
+| `--uilo-z-floating` | 非模态浮层：下拉、Popover、Select 面板 | `2000` | — |
+| `--uilo-z-modal` | 模态层：遮罩与面板同属一层，保证后开模态的遮罩能盖住前一个面板 | `3000` | — |

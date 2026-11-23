@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { applyTokens, getTheme, resolveTheme, setBrand, setTheme } from '../src/theme';
+import { applyTokens, getTheme, resolveTheme, setBrand, setTheme, setTokens } from '../src/theme';
 
 const listeners: (() => void)[] = [];
 const media = {
@@ -58,6 +58,19 @@ describe('主题工具', () => {
     expect(document.documentElement.dataset.brand).toBe('acme');
     setBrand(null);
     expect(document.documentElement.dataset.brand).toBeUndefined();
+  });
+
+  it('setTokens 支持逐项覆盖、reset 与移除', () => {
+    setTokens({ 'color-action-primary': 'red', '--uilo-radius-md': '4px' });
+    expect(document.documentElement.style.getPropertyValue('--uilo-color-action-primary')).toBe(
+      'red',
+    );
+    expect(document.documentElement.style.getPropertyValue('--uilo-radius-md')).toBe('4px');
+    setTokens({ 'color-action-primary': null });
+    expect(document.documentElement.style.getPropertyValue('--uilo-color-action-primary')).toBe('');
+    setTokens({ 'radius-lg': '2px' }, { reset: true });
+    expect(document.documentElement.style.getPropertyValue('--uilo-radius-md')).toBe('');
+    expect(document.documentElement.style.getPropertyValue('--uilo-radius-lg')).toBe('2px');
   });
 
   it('applyTokens 支持省略前缀并恢复', () => {

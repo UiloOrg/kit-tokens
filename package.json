@@ -8,19 +8,22 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./style.css": "./dist/index.css"
+    "./style.css": "./dist/index.css",
+    "./schema/tokens.schema.json": "./schema/tokens.schema.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "schema"
   ],
   "scripts": {
-    "build": "vite build && tsc --declaration --emitDeclarationOnly --outDir dist",
+    "build": "pnpm generate:tokens && vite build && tsc --declaration --emitDeclarationOnly --outDir dist",
     "lint:style": "stylelint \"src/**/*.css\" --allow-empty-input",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "stylelint \"src/**/*.css\"",
     "test": "vitest run",
-    "ci": "uilo-ci"
+    "ci": "uilo-ci",
+    "generate:tokens": "node scripts/generate-token-types.mjs"
   },
   "devDependencies": {
     "@uilo/lint-config": "^0.1.1",
@@ -46,5 +49,11 @@
     "access": "restricted"
   },
   "main": "./dist/index.js",
-  "types": "./dist/index.d.ts"
+  "types": "./dist/index.d.ts",
+  "uilo": {
+    "titles": {
+      "zh-CN": "设计变量",
+      "en-US": "Design tokens"
+    }
+  }
 }

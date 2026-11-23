@@ -95,10 +95,58 @@ restore();
 
 Keys accept full variable names (`--uilo-*`) or names without the `--uilo-` prefix.
 
+### Unified per-token customization
+
+Use `setTokens` for application-level customization; it writes a group of overrides and does not return a restore function. A `null` value removes the override:
+
+```ts
+import { setTokens } from '@uilo/kit-tokens';
+
+setTokens({
+  'color-action-primary': '#2563eb',
+  'radius-md': '6px',
+});
+
+// Scoped to one container
+setTokens({ 'color-action-primary': '#0ea5e9' }, { root: panelElement });
+
+// Remove the override
+setTokens({ 'color-action-primary': null });
+```
+
+Declarative configuration through the provider's `config.tokens`, suitable for the application root:
+
+```vue
+<UiloConfigProvider :config="{ tokens: { 'color-action-primary': '#2563eb' } }">
+  <App />
+</UiloConfigProvider>
+```
+
+`applyTokens` fits temporary overrides that need paired restoration; `setTokens` fits unified application-level theming.
+
+### Per-token descriptions and editor completion
+
+Every token carries a Chinese description and its current light default; see `docs/tokens.md` for the full list.
+
+Attach the JSON Schema to a token config file for per-key descriptions, completion, and value validation:
+
+```json
+{
+  "$schema": "./node_modules/@uilo/kit-tokens/schema/tokens.schema.json",
+  "color-action-primary": "#2563eb",
+  "radius-md": "6px"
+}
+```
+
+```ts
+import schema from '@uilo/kit-tokens/schema/tokens.schema.json';
+```
+
 ### Conventions
 
 - Only atomic variables and theme mappings; no component styles or layout.
 - Add the semantic layer first, then map light/dark values.
 - Name variables `--uilo-<category>-<semantic>`, e.g. `--uilo-color-bg-surface`.
+- Every new variable needs a one-line Chinese description above its declaration; `pnpm generate:tokens` fails when it is missing.
 - Brand and scoped overrides only replace semantic tokens, never primitives.
 - Verify contrast and layout stability for every theme × brand combination.
