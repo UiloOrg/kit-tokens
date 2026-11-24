@@ -1,5 +1,7 @@
 # @uilo/kit-tokens
 
+简体中文 | [English](https://github.com/UiloOrg/kit-tokens/blob/main/README.en.md)
+
 Uilo 的 design tokens：颜色、间距、字号、圆角、阴影与主题变量，统一以 CSS 自定义属性 `--uilo-*` 暴露。
 
 ## 安装
