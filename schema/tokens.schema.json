@@ -5,6 +5,46 @@
   "description": "每个已知 token 都带中文说明与当前浅色默认值，便于在 setTokens / Provider config.tokens 中定制；also accepts custom keys matching the token naming pattern.",
   "type": "object",
   "properties": {
+    "--uilo-app-aside-collapsed-width": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "侧栏折叠宽度",
+      "examples": [
+        "64px"
+      ]
+    },
+    "--uilo-app-aside-width": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "侧栏宽度",
+      "examples": [
+        "300px"
+      ]
+    },
+    "--uilo-app-footer-height": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "页脚高度",
+      "examples": [
+        "60px"
+      ]
+    },
+    "--uilo-app-header-height": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "页头高度",
+      "examples": [
+        "60px"
+      ]
+    },
     "--uilo-color-action-primary": {
       "type": [
         "string",
@@ -525,6 +565,96 @@
         "oklch(0.262 0.051 172.552)"
       ]
     },
+    "--uilo-color-media-arrow-bg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体箭头背景色",
+      "examples": [
+        "oklch(0 0 0 / 0.32)"
+      ]
+    },
+    "--uilo-color-media-backdrop": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体全屏遮罩色",
+      "examples": [
+        "oklch(0 0 0 / 0.88)"
+      ]
+    },
+    "--uilo-color-media-control-bg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件背景色",
+      "examples": [
+        "oklch(1 0 0 / 0.16)"
+      ]
+    },
+    "--uilo-color-media-control-bg-hover": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件悬停背景色",
+      "examples": [
+        "oklch(1 0 0 / 0.28)"
+      ]
+    },
+    "--uilo-color-media-control-border": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件描边色",
+      "examples": [
+        "oklch(1 0 0 / 0.2)"
+      ]
+    },
+    "--uilo-color-media-control-border-hover": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件悬停描边色",
+      "examples": [
+        "oklch(1 0 0 / 0.48)"
+      ]
+    },
+    "--uilo-color-media-fg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体层前景色，图标与文字",
+      "examples": [
+        "oklch(1 0 0)"
+      ]
+    },
+    "--uilo-color-media-fg-muted": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体层弱化前景色，未激活指示点",
+      "examples": [
+        "oklch(1 0 0 / 0.4)"
+      ]
+    },
+    "--uilo-color-media-toolbar-bg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体工具条背景色",
+      "examples": [
+        "oklch(0 0 0 / 0.45)"
+      ]
+    },
     "--uilo-color-neutral-100": {
       "type": [
         "string",
@@ -955,6 +1085,66 @@
         "44px"
       ]
     },
+    "--uilo-drawer-height-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉大号高度（上下方向）",
+      "examples": [
+        "400px"
+      ]
+    },
+    "--uilo-drawer-height-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉中号高度（上下方向）",
+      "examples": [
+        "320px"
+      ]
+    },
+    "--uilo-drawer-height-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉小号高度（上下方向）",
+      "examples": [
+        "240px"
+      ]
+    },
+    "--uilo-drawer-width-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉大号宽度",
+      "examples": [
+        "560px"
+      ]
+    },
+    "--uilo-drawer-width-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉中号宽度",
+      "examples": [
+        "420px"
+      ]
+    },
+    "--uilo-drawer-width-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉小号宽度",
+      "examples": [
+        "320px"
+      ]
+    },
     "--uilo-duration-fast": {
       "type": [
         "string",
@@ -1185,6 +1375,36 @@
         "linear-gradient( 90deg, var(--uilo-color-bg-skeleton) 25%, var(--uilo-color-bg-skeleton-highlight) 50%, var(--uilo-color-bg-skeleton) 75% )"
       ]
     },
+    "--uilo-icon-size-16": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "小图标尺寸，16px",
+      "examples": [
+        "16px"
+      ]
+    },
+    "--uilo-icon-size-20": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "默认图标尺寸，20px",
+      "examples": [
+        "20px"
+      ]
+    },
+    "--uilo-icon-size-24": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "大图标尺寸，24px",
+      "examples": [
+        "24px"
+      ]
+    },
     "--uilo-letter-spacing-tight": {
       "type": [
         "string",
@@ -1253,6 +1473,76 @@
       "description": "行高 1.4，紧凑排版",
       "examples": [
         "1.4"
+      ]
+    },
+    "--uilo-media-control-size": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体工具条按钮尺寸",
+      "examples": [
+        "40px"
+      ]
+    },
+    "--uilo-media-control-size-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体工具条按钮小屏尺寸",
+      "examples": [
+        "36px"
+      ]
+    },
+    "--uilo-media-dot-size": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体指示点尺寸",
+      "examples": [
+        "6px"
+      ]
+    },
+    "--uilo-media-image-max-width": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体图片最大展示宽度",
+      "examples": [
+        "1280px"
+      ]
+    },
+    "--uilo-popup-width-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "浮层大号宽度",
+      "examples": [
+        "640px"
+      ]
+    },
+    "--uilo-popup-width-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "浮层中号宽度",
+      "examples": [
+        "480px"
+      ]
+    },
+    "--uilo-popup-width-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "浮层小号宽度",
+      "examples": [
+        "360px"
       ]
     },
     "--uilo-radius-2xl": {
@@ -1533,6 +1823,46 @@
       "description": "模态层：遮罩与面板同属一层，保证后开模态的遮罩能盖住前一个面板",
       "examples": [
         "3000"
+      ]
+    },
+    "app-aside-collapsed-width": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "侧栏折叠宽度",
+      "examples": [
+        "64px"
+      ]
+    },
+    "app-aside-width": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "侧栏宽度",
+      "examples": [
+        "300px"
+      ]
+    },
+    "app-footer-height": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "页脚高度",
+      "examples": [
+        "60px"
+      ]
+    },
+    "app-header-height": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "页头高度",
+      "examples": [
+        "60px"
       ]
     },
     "color-action-primary": {
@@ -2055,6 +2385,96 @@
         "oklch(0.262 0.051 172.552)"
       ]
     },
+    "color-media-arrow-bg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体箭头背景色",
+      "examples": [
+        "oklch(0 0 0 / 0.32)"
+      ]
+    },
+    "color-media-backdrop": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体全屏遮罩色",
+      "examples": [
+        "oklch(0 0 0 / 0.88)"
+      ]
+    },
+    "color-media-control-bg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件背景色",
+      "examples": [
+        "oklch(1 0 0 / 0.16)"
+      ]
+    },
+    "color-media-control-bg-hover": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件悬停背景色",
+      "examples": [
+        "oklch(1 0 0 / 0.28)"
+      ]
+    },
+    "color-media-control-border": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件描边色",
+      "examples": [
+        "oklch(1 0 0 / 0.2)"
+      ]
+    },
+    "color-media-control-border-hover": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体控件悬停描边色",
+      "examples": [
+        "oklch(1 0 0 / 0.48)"
+      ]
+    },
+    "color-media-fg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体层前景色，图标与文字",
+      "examples": [
+        "oklch(1 0 0)"
+      ]
+    },
+    "color-media-fg-muted": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体层弱化前景色，未激活指示点",
+      "examples": [
+        "oklch(1 0 0 / 0.4)"
+      ]
+    },
+    "color-media-toolbar-bg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体工具条背景色",
+      "examples": [
+        "oklch(0 0 0 / 0.45)"
+      ]
+    },
     "color-neutral-100": {
       "type": [
         "string",
@@ -2485,6 +2905,66 @@
         "44px"
       ]
     },
+    "drawer-height-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉大号高度（上下方向）",
+      "examples": [
+        "400px"
+      ]
+    },
+    "drawer-height-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉中号高度（上下方向）",
+      "examples": [
+        "320px"
+      ]
+    },
+    "drawer-height-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉小号高度（上下方向）",
+      "examples": [
+        "240px"
+      ]
+    },
+    "drawer-width-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉大号宽度",
+      "examples": [
+        "560px"
+      ]
+    },
+    "drawer-width-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉中号宽度",
+      "examples": [
+        "420px"
+      ]
+    },
+    "drawer-width-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "抽屉小号宽度",
+      "examples": [
+        "320px"
+      ]
+    },
     "duration-fast": {
       "type": [
         "string",
@@ -2715,6 +3195,36 @@
         "linear-gradient( 90deg, var(--uilo-color-bg-skeleton) 25%, var(--uilo-color-bg-skeleton-highlight) 50%, var(--uilo-color-bg-skeleton) 75% )"
       ]
     },
+    "icon-size-16": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "小图标尺寸，16px",
+      "examples": [
+        "16px"
+      ]
+    },
+    "icon-size-20": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "默认图标尺寸，20px",
+      "examples": [
+        "20px"
+      ]
+    },
+    "icon-size-24": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "大图标尺寸，24px",
+      "examples": [
+        "24px"
+      ]
+    },
     "letter-spacing-tight": {
       "type": [
         "string",
@@ -2783,6 +3293,76 @@
       "description": "行高 1.4，紧凑排版",
       "examples": [
         "1.4"
+      ]
+    },
+    "media-control-size": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体工具条按钮尺寸",
+      "examples": [
+        "40px"
+      ]
+    },
+    "media-control-size-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体工具条按钮小屏尺寸",
+      "examples": [
+        "36px"
+      ]
+    },
+    "media-dot-size": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体指示点尺寸",
+      "examples": [
+        "6px"
+      ]
+    },
+    "media-image-max-width": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "媒体图片最大展示宽度",
+      "examples": [
+        "1280px"
+      ]
+    },
+    "popup-width-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "浮层大号宽度",
+      "examples": [
+        "640px"
+      ]
+    },
+    "popup-width-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "浮层中号宽度",
+      "examples": [
+        "480px"
+      ]
+    },
+    "popup-width-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "浮层小号宽度",
+      "examples": [
+        "360px"
       ]
     },
     "radius-2xl": {

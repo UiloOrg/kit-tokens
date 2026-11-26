@@ -8,6 +8,10 @@
 
 | Token | 说明 | 浅色默认 | 深色覆盖 |
 | --- | --- | --- | --- |
+| `--uilo-app-aside-collapsed-width` | 侧栏折叠宽度 | `64px` | — |
+| `--uilo-app-aside-width` | 侧栏宽度 | `300px` | — |
+| `--uilo-app-footer-height` | 页脚高度 | `60px` | — |
+| `--uilo-app-header-height` | 页头高度 | `60px` | — |
 | `--uilo-color-action-primary` | 主操作色，主按钮与选中态 | `var(--uilo-color-brand-600)` | — |
 | `--uilo-color-action-primary-fg` | 主操作前景色，主色背景上的文字 | `var(--uilo-color-white)` | — |
 | `--uilo-color-action-primary-hover` | 主操作悬停色 | `var(--uilo-color-brand-700)` | — |
@@ -60,6 +64,15 @@
 | `--uilo-color-green-600` | 成功翠绿 600，成功主色 | `oklch(0.596 0.145 163.225)` | — |
 | `--uilo-color-green-700` | 成功翠绿 700，成功文字 | `oklch(0.508 0.118 165.612)` | — |
 | `--uilo-color-green-900` | 成功翠绿 900，深色成功底 | `oklch(0.262 0.051 172.552)` | — |
+| `--uilo-color-media-arrow-bg` | 媒体箭头背景色 | `oklch(0 0 0 / 0.32)` | — |
+| `--uilo-color-media-backdrop` | 媒体全屏遮罩色 | `oklch(0 0 0 / 0.88)` | — |
+| `--uilo-color-media-control-bg` | 媒体控件背景色 | `oklch(1 0 0 / 0.16)` | — |
+| `--uilo-color-media-control-bg-hover` | 媒体控件悬停背景色 | `oklch(1 0 0 / 0.28)` | — |
+| `--uilo-color-media-control-border` | 媒体控件描边色 | `oklch(1 0 0 / 0.2)` | — |
+| `--uilo-color-media-control-border-hover` | 媒体控件悬停描边色 | `oklch(1 0 0 / 0.48)` | — |
+| `--uilo-color-media-fg` | 媒体层前景色，图标与文字 | `var(--uilo-color-white)` | — |
+| `--uilo-color-media-fg-muted` | 媒体层弱化前景色，未激活指示点 | `oklch(1 0 0 / 0.4)` | — |
+| `--uilo-color-media-toolbar-bg` | 媒体工具条背景色 | `oklch(0 0 0 / 0.45)` | — |
 | `--uilo-color-neutral-100` | 中性灰 100，次级背景 | `oklch(0.97 0 0)` | — |
 | `--uilo-color-neutral-200` | 中性灰 200，默认描边 | `oklch(0.922 0 0)` | — |
 | `--uilo-color-neutral-300` | 中性灰 300，输入框描边 | `oklch(0.87 0 0)` | — |
@@ -103,6 +116,12 @@
 | `--uilo-control-height-md` | 中控件高度，34px（默认） | `34px` | — |
 | `--uilo-control-height-sm` | 小控件高度，30px | `30px` | — |
 | `--uilo-control-height-touch` | 触控最小高度，44px | `44px` | — |
+| `--uilo-drawer-height-lg` | 抽屉大号高度（上下方向） | `400px` | — |
+| `--uilo-drawer-height-md` | 抽屉中号高度（上下方向） | `320px` | — |
+| `--uilo-drawer-height-sm` | 抽屉小号高度（上下方向） | `240px` | — |
+| `--uilo-drawer-width-lg` | 抽屉大号宽度 | `560px` | — |
+| `--uilo-drawer-width-md` | 抽屉中号宽度 | `420px` | — |
+| `--uilo-drawer-width-sm` | 抽屉小号宽度 | `320px` | — |
 | `--uilo-duration-fast` | 快速过渡，150ms | `150ms` | — |
 | `--uilo-duration-normal` | 默认过渡，200ms | `200ms` | — |
 | `--uilo-duration-slow` | 慢速过渡，250ms（展开与关闭） | `250ms` | — |
@@ -126,6 +145,9 @@
 | `--uilo-font-weight-regular` | 常规字重 400 | `400` | — |
 | `--uilo-font-weight-semibold` | 半粗字重 600，标题 | `600` | — |
 | `--uilo-gradient-shimmer` | 骨架屏微光渐变 | `linear-gradient( 90deg, var(--uilo-color-bg-skeleton) 25%, var(--uilo-color-bg-skeleton-highlight) 50%, var(--uilo-color-bg-skeleton) 75% )` | — |
+| `--uilo-icon-size-16` | 小图标尺寸，16px | `16px` | — |
+| `--uilo-icon-size-20` | 默认图标尺寸，20px | `20px` | — |
+| `--uilo-icon-size-24` | 大图标尺寸，24px | `24px` | — |
 | `--uilo-letter-spacing-tight` | 紧凑字距 -0.01em，大字号标题 | `-0.01em` | — |
 | `--uilo-line-height-body` | 行高 1.45，正文 | `1.45` | — |
 | `--uilo-line-height-none` | 行高 1，单行居中元素 | `1` | — |
@@ -133,6 +155,13 @@
 | `--uilo-line-height-relaxed` | 行高 1.6，长文阅读 | `1.6` | — |
 | `--uilo-line-height-snug` | 行高 1.35，表单控件 | `1.35` | — |
 | `--uilo-line-height-tight` | 行高 1.4，紧凑排版 | `1.4` | — |
+| `--uilo-media-control-size` | 媒体工具条按钮尺寸 | `40px` | — |
+| `--uilo-media-control-size-sm` | 媒体工具条按钮小屏尺寸 | `36px` | — |
+| `--uilo-media-dot-size` | 媒体指示点尺寸 | `6px` | — |
+| `--uilo-media-image-max-width` | 媒体图片最大展示宽度 | `1280px` | — |
+| `--uilo-popup-width-lg` | 浮层大号宽度 | `640px` | — |
+| `--uilo-popup-width-md` | 浮层中号宽度 | `480px` | — |
+| `--uilo-popup-width-sm` | 浮层小号宽度 | `360px` | — |
 | `--uilo-radius-2xl` | 容器圆角，18px | `18px` | — |
 | `--uilo-radius-full` | 胶囊圆角，9999px | `9999px` | — |
 | `--uilo-radius-lg` | 大圆角，10px | `10px` | — |

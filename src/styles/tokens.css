@@ -192,6 +192,14 @@
   /* 紧凑字距 -0.01em，大字号标题 */
   --uilo-letter-spacing-tight: -0.01em;
 
+  /* Primitive: icon size */
+  /* 小图标尺寸，16px */
+  --uilo-icon-size-16: 16px;
+  /* 默认图标尺寸，20px */
+  --uilo-icon-size-20: 20px;
+  /* 大图标尺寸，24px */
+  --uilo-icon-size-24: 24px;
+
   /* Primitive: density */
   /* 小控件高度，30px */
   --uilo-control-height-sm: 30px;
@@ -346,6 +354,66 @@
   --uilo-focus-ring-width: 2px;
   /* 焦点环与元素间距 */
   --uilo-focus-ring-offset: 2px;
+
+  /* Component: media（图片查看器与轮播的深色媒体层，固定在深色背景上使用，不随主题切换） */
+  /* 媒体全屏遮罩色 */
+  --uilo-color-media-backdrop: oklch(0 0 0 / 0.88);
+  /* 媒体层前景色，图标与文字 */
+  --uilo-color-media-fg: var(--uilo-color-white);
+  /* 媒体层弱化前景色，未激活指示点 */
+  --uilo-color-media-fg-muted: oklch(1 0 0 / 0.4);
+  /* 媒体控件背景色 */
+  --uilo-color-media-control-bg: oklch(1 0 0 / 0.16);
+  /* 媒体控件悬停背景色 */
+  --uilo-color-media-control-bg-hover: oklch(1 0 0 / 0.28);
+  /* 媒体控件描边色 */
+  --uilo-color-media-control-border: oklch(1 0 0 / 0.2);
+  /* 媒体控件悬停描边色 */
+  --uilo-color-media-control-border-hover: oklch(1 0 0 / 0.48);
+  /* 媒体工具条背景色 */
+  --uilo-color-media-toolbar-bg: oklch(0 0 0 / 0.45);
+  /* 媒体箭头背景色 */
+  --uilo-color-media-arrow-bg: oklch(0 0 0 / 0.32);
+  /* 媒体工具条按钮尺寸 */
+  --uilo-media-control-size: 40px;
+  /* 媒体工具条按钮小屏尺寸 */
+  --uilo-media-control-size-sm: 36px;
+  /* 媒体指示点尺寸 */
+  --uilo-media-dot-size: 6px;
+  /* 媒体图片最大展示宽度 */
+  --uilo-media-image-max-width: 1280px;
+
+  /* Component: popup 宽度档位 */
+  /* 浮层小号宽度 */
+  --uilo-popup-width-sm: 360px;
+  /* 浮层中号宽度 */
+  --uilo-popup-width-md: 480px;
+  /* 浮层大号宽度 */
+  --uilo-popup-width-lg: 640px;
+
+  /* Component: app shell 默认尺寸 */
+  /* 页头高度 */
+  --uilo-app-header-height: 60px;
+  /* 页脚高度 */
+  --uilo-app-footer-height: 60px;
+  /* 侧栏宽度 */
+  --uilo-app-aside-width: 300px;
+  /* 侧栏折叠宽度 */
+  --uilo-app-aside-collapsed-width: 64px;
+
+  /* Component: drawer 尺寸档位 */
+  /* 抽屉小号宽度 */
+  --uilo-drawer-width-sm: 320px;
+  /* 抽屉中号宽度 */
+  --uilo-drawer-width-md: 420px;
+  /* 抽屉大号宽度 */
+  --uilo-drawer-width-lg: 560px;
+  /* 抽屉小号高度（上下方向） */
+  --uilo-drawer-height-sm: 240px;
+  /* 抽屉中号高度（上下方向） */
+  --uilo-drawer-height-md: 320px;
+  /* 抽屉大号高度（上下方向） */
+  --uilo-drawer-height-lg: 400px;
 }
 
 [data-theme='dark'],
