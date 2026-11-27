@@ -23,7 +23,8 @@
     "lint": "stylelint \"src/**/*.css\"",
     "test": "vitest run",
     "ci": "uilo-ci",
-    "generate:tokens": "node scripts/generate-token-types.mjs"
+    "generate:tokens": "node scripts/generate-token-types.mjs",
+    "test:rules": "uilo-rules validate && uilo-rules check-rules && uilo-rules index --check"
   },
   "devDependencies": {
     "@uilo/lint-config": "^0.1.1",
@@ -33,7 +34,8 @@
     "jsdom": "^25.0.1",
     "vitest": "^2.1.8",
     "typescript": "^5.7.2",
-    "@uilo/cli-config": "^0.1.1"
+    "@uilo/cli-config": "^0.1.1",
+    "@uilo/cli-rules": "^0.1.0"
   },
   "engines": {
     "node": ">=24"
@@ -45,7 +47,6 @@
     "url": "https://github.com/UiloOrg/kit-tokens.git"
   },
   "publishConfig": {
-    "registry": "http://localhost:4873",
     "access": "restricted"
   },
   "main": "./dist/index.js",

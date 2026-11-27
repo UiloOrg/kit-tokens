@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-tokens/blob/main/README.
 
 Uilo design tokens: colors, spacing, typography, radii, shadows, and theme variables exposed as CSS custom properties (`--uilo-*`).
 
+- Documentation: [uilo.dev/components/kit-tokens](https://uilo.dev/components/kit-tokens)
+
 ## Install
 
 ```bash
