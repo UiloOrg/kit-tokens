@@ -17,13 +17,13 @@
 | `--uilo-color-action-primary-hover` | 主操作悬停色 | `var(--uilo-color-brand-700)` | — |
 | `--uilo-color-action-primary-pressed` | 主操作按下色 | `var(--uilo-color-brand-800)` | — |
 | `--uilo-color-action-subtle` | 主操作浅底色，次级按钮与标签 | `var(--uilo-color-brand-100)` | — |
-| `--uilo-color-amber-100` | 警告琥珀 100，浅色警告底 | `oklch(0.962 0.059 95.617)` | — |
-| `--uilo-color-amber-300` | 警告琥珀 300，深色警告前景 | `oklch(0.879 0.169 91.605)` | — |
-| `--uilo-color-amber-400` | 警告琥珀 400，深色警告主色 | `oklch(0.828 0.189 84.429)` | — |
-| `--uilo-color-amber-500` | 警告琥珀 500，警告辅助色 | `oklch(0.769 0.188 70.08)` | — |
-| `--uilo-color-amber-600` | 警告琥珀 600，警告主色 | `oklch(0.666 0.179 58.318)` | — |
-| `--uilo-color-amber-700` | 警告琥珀 700，警告文字 | `oklch(0.555 0.163 48.998)` | — |
-| `--uilo-color-amber-900` | 警告琥珀 900，深色警告底 | `oklch(0.279 0.077 45.635)` | — |
+| `--uilo-color-amber-100` | 警告色 100，浅色警告底 | `oklch(0.962 0.059 95.617)` | — |
+| `--uilo-color-amber-300` | 警告色 300，深色警告前景 | `oklch(0.879 0.169 91.605)` | — |
+| `--uilo-color-amber-400` | 警告色 400，深色警告主色 | `oklch(0.828 0.189 84.429)` | — |
+| `--uilo-color-amber-500` | 警告色 500，警告辅助色 | `oklch(0.769 0.188 70.08)` | — |
+| `--uilo-color-amber-600` | 警告色 600，警告主色 | `oklch(0.666 0.179 58.318)` | — |
+| `--uilo-color-amber-700` | 警告色 700，警告文字 | `oklch(0.555 0.163 48.998)` | — |
+| `--uilo-color-amber-900` | 警告色 900，深色警告底 | `oklch(0.279 0.077 45.635)` | — |
 | `--uilo-color-bg-accent` | 强调填充底色 | `var(--uilo-color-neutral-100)` | — |
 | `--uilo-color-bg-canvas` | 页面画布底色 | `var(--uilo-color-neutral-50)` | — |
 | `--uilo-color-bg-overlay` | 遮罩层底色（弹窗背景） | `oklch(0.145 0 0 / 0.5)` | — |
@@ -33,37 +33,37 @@
 | `--uilo-color-bg-subtle` | 次级填充底色 | `var(--uilo-color-neutral-100)` | — |
 | `--uilo-color-bg-surface` | 内容表面底色（卡片、面板） | `var(--uilo-color-white)` | — |
 | `--uilo-color-black` | 纯黑基础色 | `oklch(0 0 0)` | — |
-| `--uilo-color-blue-100` | 信息蓝 100，浅色信息底 | `oklch(0.93 0.034 272.788)` | — |
-| `--uilo-color-blue-200` | 信息蓝 200，浅色信息描边 | `oklch(0.87 0.065 274.039)` | — |
-| `--uilo-color-blue-300` | 信息蓝 300，深色信息悬停 | `oklch(0.785 0.115 274.713)` | — |
-| `--uilo-color-blue-400` | 信息蓝 400，深色信息主色 | `oklch(0.673 0.182 276.935)` | — |
-| `--uilo-color-blue-500` | 信息蓝 500，信息辅助色 | `oklch(0.585 0.233 277.117)` | — |
-| `--uilo-color-blue-600` | 信息蓝 600，信息主色 | `oklch(0.511 0.262 276.966)` | — |
-| `--uilo-color-blue-700` | 信息蓝 700，信息文字 | `oklch(0.457 0.24 277.023)` | — |
-| `--uilo-color-blue-800` | 信息蓝 800，深色信息描边 | `oklch(0.398 0.195 277.366)` | — |
-| `--uilo-color-blue-900` | 信息蓝 900，深色信息底 | `oklch(0.359 0.144 278.697)` | — |
+| `--uilo-color-blue-100` | 信息色 100，浅色信息底 | `oklch(0.93 0.034 272.788)` | — |
+| `--uilo-color-blue-200` | 信息色 200，浅色信息描边 | `oklch(0.87 0.065 274.039)` | — |
+| `--uilo-color-blue-300` | 信息色 300，深色信息悬停 | `oklch(0.785 0.115 274.713)` | — |
+| `--uilo-color-blue-400` | 信息色 400，深色信息主色 | `oklch(0.673 0.182 276.935)` | — |
+| `--uilo-color-blue-500` | 信息色 500，信息辅助色 | `oklch(0.585 0.233 277.117)` | — |
+| `--uilo-color-blue-600` | 信息色 600，信息主色 | `oklch(0.511 0.262 276.966)` | — |
+| `--uilo-color-blue-700` | 信息色 700，信息文字 | `oklch(0.457 0.24 277.023)` | — |
+| `--uilo-color-blue-800` | 信息色 800，深色信息描边 | `oklch(0.398 0.195 277.366)` | — |
+| `--uilo-color-blue-900` | 信息色 900，深色信息底 | `oklch(0.359 0.144 278.697)` | — |
 | `--uilo-color-border-default` | 默认描边色 | `var(--uilo-color-neutral-200)` | — |
 | `--uilo-color-border-input` | 输入框描边色 | `var(--uilo-color-neutral-300)` | — |
 | `--uilo-color-border-strong` | 强描边色，悬停与强调边界 | `var(--uilo-color-neutral-400)` | — |
 | `--uilo-color-border-subtle` | 次级描边色，分割线 | `var(--uilo-color-neutral-100)` | — |
-| `--uilo-color-brand-100` | 品牌紫 100，浅色强调底 | `oklch(0.95 0.03 275)` | — |
-| `--uilo-color-brand-200` | 品牌紫 200，深色按下 | `oklch(0.9 0.06 275)` | — |
-| `--uilo-color-brand-300` | 品牌紫 300，深色悬停 | `oklch(0.82 0.1 275)` | — |
-| `--uilo-color-brand-400` | 品牌紫 400，深色主操作 | `oklch(0.73 0.13 275)` | — |
-| `--uilo-color-brand-500` | 品牌紫 500，强调辅助色 | `oklch(0.67 0.15 275)` | — |
-| `--uilo-color-brand-600` | 品牌紫 600，主操作色（#5E6AD2） | `oklch(0.62 0.16 275)` | — |
-| `--uilo-color-brand-700` | 品牌紫 700，主操作悬停 | `oklch(0.54 0.15 275)` | — |
-| `--uilo-color-brand-800` | 品牌紫 800，主操作按下 | `oklch(0.46 0.13 275)` | — |
-| `--uilo-color-brand-900` | 品牌紫 900，深色强调底 | `oklch(0.33 0.09 275)` | — |
+| `--uilo-color-brand-100` | 品牌色 100，浅色强调底 | `oklch(0.95 0.03 275)` | — |
+| `--uilo-color-brand-200` | 品牌色 200，深色按下 | `oklch(0.9 0.06 275)` | — |
+| `--uilo-color-brand-300` | 品牌色 300，深色悬停 | `oklch(0.82 0.1 275)` | — |
+| `--uilo-color-brand-400` | 品牌色 400，深色主操作 | `oklch(0.73 0.13 275)` | — |
+| `--uilo-color-brand-500` | 品牌色 500，强调辅助色 | `oklch(0.67 0.15 275)` | — |
+| `--uilo-color-brand-600` | 品牌色 600，主操作色 | `oklch(0.62 0.16 275)` | — |
+| `--uilo-color-brand-700` | 品牌色 700，主操作悬停 | `oklch(0.54 0.15 275)` | — |
+| `--uilo-color-brand-800` | 品牌色 800，主操作按下 | `oklch(0.46 0.13 275)` | — |
+| `--uilo-color-brand-900` | 品牌色 900，深色强调底 | `oklch(0.33 0.09 275)` | — |
 | `--uilo-color-code-bg` | 代码块背景 | `var(--uilo-color-black)` | — |
 | `--uilo-color-focus-ring` | 焦点环颜色 | `var(--uilo-color-brand-500)` | — |
-| `--uilo-color-green-100` | 成功翠绿 100，浅色成功底 | `oklch(0.95 0.052 163.051)` | — |
-| `--uilo-color-green-300` | 成功翠绿 300，深色成功前景 | `oklch(0.845 0.143 164.978)` | — |
-| `--uilo-color-green-400` | 成功翠绿 400，深色成功主色 | `oklch(0.765 0.177 163.223)` | — |
-| `--uilo-color-green-500` | 成功翠绿 500，成功辅助色 | `oklch(0.696 0.17 162.48)` | — |
-| `--uilo-color-green-600` | 成功翠绿 600，成功主色 | `oklch(0.596 0.145 163.225)` | — |
-| `--uilo-color-green-700` | 成功翠绿 700，成功文字 | `oklch(0.508 0.118 165.612)` | — |
-| `--uilo-color-green-900` | 成功翠绿 900，深色成功底 | `oklch(0.262 0.051 172.552)` | — |
+| `--uilo-color-green-100` | 成功色 100，浅色成功底 | `oklch(0.95 0.052 163.051)` | — |
+| `--uilo-color-green-300` | 成功色 300，深色成功前景 | `oklch(0.845 0.143 164.978)` | — |
+| `--uilo-color-green-400` | 成功色 400，深色成功主色 | `oklch(0.765 0.177 163.223)` | — |
+| `--uilo-color-green-500` | 成功色 500，成功辅助色 | `oklch(0.696 0.17 162.48)` | — |
+| `--uilo-color-green-600` | 成功色 600，成功主色 | `oklch(0.596 0.145 163.225)` | — |
+| `--uilo-color-green-700` | 成功色 700，成功文字 | `oklch(0.508 0.118 165.612)` | — |
+| `--uilo-color-green-900` | 成功色 900，深色成功底 | `oklch(0.262 0.051 172.552)` | — |
 | `--uilo-color-media-arrow-bg` | 媒体箭头背景色 | `oklch(0 0 0 / 0.32)` | — |
 | `--uilo-color-media-backdrop` | 媒体全屏遮罩色 | `oklch(0 0 0 / 0.88)` | — |
 | `--uilo-color-media-control-bg` | 媒体控件背景色 | `oklch(1 0 0 / 0.16)` | — |
@@ -73,24 +73,24 @@
 | `--uilo-color-media-fg` | 媒体层前景色，图标与文字 | `var(--uilo-color-white)` | — |
 | `--uilo-color-media-fg-muted` | 媒体层弱化前景色，未激活指示点 | `oklch(1 0 0 / 0.4)` | — |
 | `--uilo-color-media-toolbar-bg` | 媒体工具条背景色 | `oklch(0 0 0 / 0.45)` | — |
-| `--uilo-color-neutral-100` | 中性灰 100，次级背景 | `oklch(0.97 0 0)` | — |
-| `--uilo-color-neutral-200` | 中性灰 200，默认描边 | `oklch(0.922 0 0)` | — |
-| `--uilo-color-neutral-300` | 中性灰 300，输入框描边 | `oklch(0.87 0 0)` | — |
-| `--uilo-color-neutral-400` | 中性灰 400，禁用文字 | `oklch(0.708 0 0)` | — |
-| `--uilo-color-neutral-50` | 中性灰 50，最浅一档 | `oklch(0.985 0 0)` | — |
-| `--uilo-color-neutral-500` | 中性灰 500，弱化文字 | `oklch(0.556 0 0)` | — |
-| `--uilo-color-neutral-600` | 中性灰 600，深色次级文字 | `oklch(0.439 0 0)` | — |
-| `--uilo-color-neutral-700` | 中性灰 700，深色正文 | `oklch(0.371 0 0)` | — |
-| `--uilo-color-neutral-800` | 中性灰 800，深色悬浮层 | `oklch(0.269 0 0)` | — |
-| `--uilo-color-neutral-900` | 中性灰 900，深色表面 | `oklch(0.205 0 0)` | — |
-| `--uilo-color-neutral-950` | 中性灰 950，最深底色 | `oklch(0.145 0 0)` | — |
-| `--uilo-color-red-100` | 危险红 100，浅色危险底 | `oklch(0.936 0.032 17.717)` | — |
-| `--uilo-color-red-300` | 危险红 300，深色危险前景 | `oklch(0.808 0.114 19.571)` | — |
-| `--uilo-color-red-400` | 危险红 400，深色危险主色 | `oklch(0.704 0.191 22.216)` | — |
-| `--uilo-color-red-500` | 危险红 500，危险辅助色 | `oklch(0.637 0.237 25.331)` | — |
-| `--uilo-color-red-600` | 危险红 600，危险主色 | `oklch(0.577 0.245 27.325)` | — |
-| `--uilo-color-red-700` | 危险红 700，危险文字 | `oklch(0.505 0.213 27.518)` | — |
-| `--uilo-color-red-900` | 危险红 900，深色危险底 | `oklch(0.258 0.092 26.042)` | — |
+| `--uilo-color-neutral-100` | 中性色 100，次级背景 | `oklch(0.97 0 0)` | — |
+| `--uilo-color-neutral-200` | 中性色 200，默认描边 | `oklch(0.922 0 0)` | — |
+| `--uilo-color-neutral-300` | 中性色 300，输入框描边 | `oklch(0.87 0 0)` | — |
+| `--uilo-color-neutral-400` | 中性色 400，禁用文字 | `oklch(0.708 0 0)` | — |
+| `--uilo-color-neutral-50` | 中性色 50，最浅一档 | `oklch(0.985 0 0)` | — |
+| `--uilo-color-neutral-500` | 中性色 500，弱化文字 | `oklch(0.556 0 0)` | — |
+| `--uilo-color-neutral-600` | 中性色 600，深色次级文字 | `oklch(0.439 0 0)` | — |
+| `--uilo-color-neutral-700` | 中性色 700，深色正文 | `oklch(0.371 0 0)` | — |
+| `--uilo-color-neutral-800` | 中性色 800，深色悬浮层 | `oklch(0.269 0 0)` | — |
+| `--uilo-color-neutral-900` | 中性色 900，深色表面 | `oklch(0.205 0 0)` | — |
+| `--uilo-color-neutral-950` | 中性色 950，最深底色 | `oklch(0.145 0 0)` | — |
+| `--uilo-color-red-100` | 危险色 100，浅色危险底 | `oklch(0.936 0.032 17.717)` | — |
+| `--uilo-color-red-300` | 危险色 300，深色危险前景 | `oklch(0.808 0.114 19.571)` | — |
+| `--uilo-color-red-400` | 危险色 400，深色危险主色 | `oklch(0.704 0.191 22.216)` | — |
+| `--uilo-color-red-500` | 危险色 500，危险辅助色 | `oklch(0.637 0.237 25.331)` | — |
+| `--uilo-color-red-600` | 危险色 600，危险主色 | `oklch(0.577 0.245 27.325)` | — |
+| `--uilo-color-red-700` | 危险色 700，危险文字 | `oklch(0.505 0.213 27.518)` | — |
+| `--uilo-color-red-900` | 危险色 900，深色危险底 | `oklch(0.258 0.092 26.042)` | — |
 | `--uilo-color-scrollbar-thumb` | 滚动条滑块颜色 | `var(--uilo-color-neutral-300)` | — |
 | `--uilo-color-scrollbar-thumb-hover` | 滚动条滑块悬停颜色 | `var(--uilo-color-neutral-400)` | — |
 | `--uilo-color-scrollbar-track` | 滚动条轨道颜色 | `transparent` | — |

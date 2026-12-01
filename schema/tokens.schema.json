@@ -100,7 +100,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 100，浅色警告底",
+      "description": "警告色 100，浅色警告底",
       "examples": [
         "oklch(0.962 0.059 95.617)"
       ]
@@ -110,7 +110,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 300，深色警告前景",
+      "description": "警告色 300，深色警告前景",
       "examples": [
         "oklch(0.879 0.169 91.605)"
       ]
@@ -120,7 +120,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 400，深色警告主色",
+      "description": "警告色 400，深色警告主色",
       "examples": [
         "oklch(0.828 0.189 84.429)"
       ]
@@ -130,7 +130,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 500，警告辅助色",
+      "description": "警告色 500，警告辅助色",
       "examples": [
         "oklch(0.769 0.188 70.08)"
       ]
@@ -140,7 +140,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 600，警告主色",
+      "description": "警告色 600，警告主色",
       "examples": [
         "oklch(0.666 0.179 58.318)"
       ]
@@ -150,7 +150,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 700，警告文字",
+      "description": "警告色 700，警告文字",
       "examples": [
         "oklch(0.555 0.163 48.998)"
       ]
@@ -160,7 +160,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 900，深色警告底",
+      "description": "警告色 900，深色警告底",
       "examples": [
         "oklch(0.279 0.077 45.635)"
       ]
@@ -260,7 +260,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 100，浅色信息底",
+      "description": "信息色 100，浅色信息底",
       "examples": [
         "oklch(0.93 0.034 272.788)"
       ]
@@ -270,7 +270,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 200，浅色信息描边",
+      "description": "信息色 200，浅色信息描边",
       "examples": [
         "oklch(0.87 0.065 274.039)"
       ]
@@ -280,7 +280,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 300，深色信息悬停",
+      "description": "信息色 300，深色信息悬停",
       "examples": [
         "oklch(0.785 0.115 274.713)"
       ]
@@ -290,7 +290,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 400，深色信息主色",
+      "description": "信息色 400，深色信息主色",
       "examples": [
         "oklch(0.673 0.182 276.935)"
       ]
@@ -300,7 +300,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 500，信息辅助色",
+      "description": "信息色 500，信息辅助色",
       "examples": [
         "oklch(0.585 0.233 277.117)"
       ]
@@ -310,7 +310,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 600，信息主色",
+      "description": "信息色 600，信息主色",
       "examples": [
         "oklch(0.511 0.262 276.966)"
       ]
@@ -320,7 +320,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 700，信息文字",
+      "description": "信息色 700，信息文字",
       "examples": [
         "oklch(0.457 0.24 277.023)"
       ]
@@ -330,7 +330,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 800，深色信息描边",
+      "description": "信息色 800，深色信息描边",
       "examples": [
         "oklch(0.398 0.195 277.366)"
       ]
@@ -340,7 +340,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 900，深色信息底",
+      "description": "信息色 900，深色信息底",
       "examples": [
         "oklch(0.359 0.144 278.697)"
       ]
@@ -390,7 +390,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 100，浅色强调底",
+      "description": "品牌色 100，浅色强调底",
       "examples": [
         "oklch(0.95 0.03 275)"
       ]
@@ -400,7 +400,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 200，深色按下",
+      "description": "品牌色 200，深色按下",
       "examples": [
         "oklch(0.9 0.06 275)"
       ]
@@ -410,7 +410,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 300，深色悬停",
+      "description": "品牌色 300，深色悬停",
       "examples": [
         "oklch(0.82 0.1 275)"
       ]
@@ -420,7 +420,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 400，深色主操作",
+      "description": "品牌色 400，深色主操作",
       "examples": [
         "oklch(0.73 0.13 275)"
       ]
@@ -430,7 +430,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 500，强调辅助色",
+      "description": "品牌色 500，强调辅助色",
       "examples": [
         "oklch(0.67 0.15 275)"
       ]
@@ -440,7 +440,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 600，主操作色（#5E6AD2）",
+      "description": "品牌色 600，主操作色",
       "examples": [
         "oklch(0.62 0.16 275)"
       ]
@@ -450,7 +450,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 700，主操作悬停",
+      "description": "品牌色 700，主操作悬停",
       "examples": [
         "oklch(0.54 0.15 275)"
       ]
@@ -460,7 +460,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 800，主操作按下",
+      "description": "品牌色 800，主操作按下",
       "examples": [
         "oklch(0.46 0.13 275)"
       ]
@@ -470,7 +470,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 900，深色强调底",
+      "description": "品牌色 900，深色强调底",
       "examples": [
         "oklch(0.33 0.09 275)"
       ]
@@ -500,7 +500,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 100，浅色成功底",
+      "description": "成功色 100，浅色成功底",
       "examples": [
         "oklch(0.95 0.052 163.051)"
       ]
@@ -510,7 +510,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 300，深色成功前景",
+      "description": "成功色 300，深色成功前景",
       "examples": [
         "oklch(0.845 0.143 164.978)"
       ]
@@ -520,7 +520,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 400，深色成功主色",
+      "description": "成功色 400，深色成功主色",
       "examples": [
         "oklch(0.765 0.177 163.223)"
       ]
@@ -530,7 +530,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 500，成功辅助色",
+      "description": "成功色 500，成功辅助色",
       "examples": [
         "oklch(0.696 0.17 162.48)"
       ]
@@ -540,7 +540,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 600，成功主色",
+      "description": "成功色 600，成功主色",
       "examples": [
         "oklch(0.596 0.145 163.225)"
       ]
@@ -550,7 +550,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 700，成功文字",
+      "description": "成功色 700，成功文字",
       "examples": [
         "oklch(0.508 0.118 165.612)"
       ]
@@ -560,7 +560,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 900，深色成功底",
+      "description": "成功色 900，深色成功底",
       "examples": [
         "oklch(0.262 0.051 172.552)"
       ]
@@ -660,7 +660,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 100，次级背景",
+      "description": "中性色 100，次级背景",
       "examples": [
         "oklch(0.97 0 0)"
       ]
@@ -670,7 +670,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 200，默认描边",
+      "description": "中性色 200，默认描边",
       "examples": [
         "oklch(0.922 0 0)"
       ]
@@ -680,7 +680,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 300，输入框描边",
+      "description": "中性色 300，输入框描边",
       "examples": [
         "oklch(0.87 0 0)"
       ]
@@ -690,7 +690,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 400，禁用文字",
+      "description": "中性色 400，禁用文字",
       "examples": [
         "oklch(0.708 0 0)"
       ]
@@ -700,7 +700,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 50，最浅一档",
+      "description": "中性色 50，最浅一档",
       "examples": [
         "oklch(0.985 0 0)"
       ]
@@ -710,7 +710,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 500，弱化文字",
+      "description": "中性色 500，弱化文字",
       "examples": [
         "oklch(0.556 0 0)"
       ]
@@ -720,7 +720,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 600，深色次级文字",
+      "description": "中性色 600，深色次级文字",
       "examples": [
         "oklch(0.439 0 0)"
       ]
@@ -730,7 +730,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 700，深色正文",
+      "description": "中性色 700，深色正文",
       "examples": [
         "oklch(0.371 0 0)"
       ]
@@ -740,7 +740,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 800，深色悬浮层",
+      "description": "中性色 800，深色悬浮层",
       "examples": [
         "oklch(0.269 0 0)"
       ]
@@ -750,7 +750,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 900，深色表面",
+      "description": "中性色 900，深色表面",
       "examples": [
         "oklch(0.205 0 0)"
       ]
@@ -760,7 +760,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 950，最深底色",
+      "description": "中性色 950，最深底色",
       "examples": [
         "oklch(0.145 0 0)"
       ]
@@ -770,7 +770,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 100，浅色危险底",
+      "description": "危险色 100，浅色危险底",
       "examples": [
         "oklch(0.936 0.032 17.717)"
       ]
@@ -780,7 +780,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 300，深色危险前景",
+      "description": "危险色 300，深色危险前景",
       "examples": [
         "oklch(0.808 0.114 19.571)"
       ]
@@ -790,7 +790,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 400，深色危险主色",
+      "description": "危险色 400，深色危险主色",
       "examples": [
         "oklch(0.704 0.191 22.216)"
       ]
@@ -800,7 +800,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 500，危险辅助色",
+      "description": "危险色 500，危险辅助色",
       "examples": [
         "oklch(0.637 0.237 25.331)"
       ]
@@ -810,7 +810,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 600，危险主色",
+      "description": "危险色 600，危险主色",
       "examples": [
         "oklch(0.577 0.245 27.325)"
       ]
@@ -820,7 +820,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 700，危险文字",
+      "description": "危险色 700，危险文字",
       "examples": [
         "oklch(0.505 0.213 27.518)"
       ]
@@ -830,7 +830,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 900，深色危险底",
+      "description": "危险色 900，深色危险底",
       "examples": [
         "oklch(0.258 0.092 26.042)"
       ]
@@ -1920,7 +1920,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 100，浅色警告底",
+      "description": "警告色 100，浅色警告底",
       "examples": [
         "oklch(0.962 0.059 95.617)"
       ]
@@ -1930,7 +1930,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 300，深色警告前景",
+      "description": "警告色 300，深色警告前景",
       "examples": [
         "oklch(0.879 0.169 91.605)"
       ]
@@ -1940,7 +1940,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 400，深色警告主色",
+      "description": "警告色 400，深色警告主色",
       "examples": [
         "oklch(0.828 0.189 84.429)"
       ]
@@ -1950,7 +1950,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 500，警告辅助色",
+      "description": "警告色 500，警告辅助色",
       "examples": [
         "oklch(0.769 0.188 70.08)"
       ]
@@ -1960,7 +1960,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 600，警告主色",
+      "description": "警告色 600，警告主色",
       "examples": [
         "oklch(0.666 0.179 58.318)"
       ]
@@ -1970,7 +1970,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 700，警告文字",
+      "description": "警告色 700，警告文字",
       "examples": [
         "oklch(0.555 0.163 48.998)"
       ]
@@ -1980,7 +1980,7 @@
         "string",
         "null"
       ],
-      "description": "警告琥珀 900，深色警告底",
+      "description": "警告色 900，深色警告底",
       "examples": [
         "oklch(0.279 0.077 45.635)"
       ]
@@ -2080,7 +2080,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 100，浅色信息底",
+      "description": "信息色 100，浅色信息底",
       "examples": [
         "oklch(0.93 0.034 272.788)"
       ]
@@ -2090,7 +2090,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 200，浅色信息描边",
+      "description": "信息色 200，浅色信息描边",
       "examples": [
         "oklch(0.87 0.065 274.039)"
       ]
@@ -2100,7 +2100,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 300，深色信息悬停",
+      "description": "信息色 300，深色信息悬停",
       "examples": [
         "oklch(0.785 0.115 274.713)"
       ]
@@ -2110,7 +2110,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 400，深色信息主色",
+      "description": "信息色 400，深色信息主色",
       "examples": [
         "oklch(0.673 0.182 276.935)"
       ]
@@ -2120,7 +2120,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 500，信息辅助色",
+      "description": "信息色 500，信息辅助色",
       "examples": [
         "oklch(0.585 0.233 277.117)"
       ]
@@ -2130,7 +2130,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 600，信息主色",
+      "description": "信息色 600，信息主色",
       "examples": [
         "oklch(0.511 0.262 276.966)"
       ]
@@ -2140,7 +2140,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 700，信息文字",
+      "description": "信息色 700，信息文字",
       "examples": [
         "oklch(0.457 0.24 277.023)"
       ]
@@ -2150,7 +2150,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 800，深色信息描边",
+      "description": "信息色 800，深色信息描边",
       "examples": [
         "oklch(0.398 0.195 277.366)"
       ]
@@ -2160,7 +2160,7 @@
         "string",
         "null"
       ],
-      "description": "信息蓝 900，深色信息底",
+      "description": "信息色 900，深色信息底",
       "examples": [
         "oklch(0.359 0.144 278.697)"
       ]
@@ -2210,7 +2210,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 100，浅色强调底",
+      "description": "品牌色 100，浅色强调底",
       "examples": [
         "oklch(0.95 0.03 275)"
       ]
@@ -2220,7 +2220,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 200，深色按下",
+      "description": "品牌色 200，深色按下",
       "examples": [
         "oklch(0.9 0.06 275)"
       ]
@@ -2230,7 +2230,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 300，深色悬停",
+      "description": "品牌色 300，深色悬停",
       "examples": [
         "oklch(0.82 0.1 275)"
       ]
@@ -2240,7 +2240,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 400，深色主操作",
+      "description": "品牌色 400，深色主操作",
       "examples": [
         "oklch(0.73 0.13 275)"
       ]
@@ -2250,7 +2250,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 500，强调辅助色",
+      "description": "品牌色 500，强调辅助色",
       "examples": [
         "oklch(0.67 0.15 275)"
       ]
@@ -2260,7 +2260,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 600，主操作色（#5E6AD2）",
+      "description": "品牌色 600，主操作色",
       "examples": [
         "oklch(0.62 0.16 275)"
       ]
@@ -2270,7 +2270,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 700，主操作悬停",
+      "description": "品牌色 700，主操作悬停",
       "examples": [
         "oklch(0.54 0.15 275)"
       ]
@@ -2280,7 +2280,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 800，主操作按下",
+      "description": "品牌色 800，主操作按下",
       "examples": [
         "oklch(0.46 0.13 275)"
       ]
@@ -2290,7 +2290,7 @@
         "string",
         "null"
       ],
-      "description": "品牌紫 900，深色强调底",
+      "description": "品牌色 900，深色强调底",
       "examples": [
         "oklch(0.33 0.09 275)"
       ]
@@ -2320,7 +2320,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 100，浅色成功底",
+      "description": "成功色 100，浅色成功底",
       "examples": [
         "oklch(0.95 0.052 163.051)"
       ]
@@ -2330,7 +2330,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 300，深色成功前景",
+      "description": "成功色 300，深色成功前景",
       "examples": [
         "oklch(0.845 0.143 164.978)"
       ]
@@ -2340,7 +2340,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 400，深色成功主色",
+      "description": "成功色 400，深色成功主色",
       "examples": [
         "oklch(0.765 0.177 163.223)"
       ]
@@ -2350,7 +2350,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 500，成功辅助色",
+      "description": "成功色 500，成功辅助色",
       "examples": [
         "oklch(0.696 0.17 162.48)"
       ]
@@ -2360,7 +2360,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 600，成功主色",
+      "description": "成功色 600，成功主色",
       "examples": [
         "oklch(0.596 0.145 163.225)"
       ]
@@ -2370,7 +2370,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 700，成功文字",
+      "description": "成功色 700，成功文字",
       "examples": [
         "oklch(0.508 0.118 165.612)"
       ]
@@ -2380,7 +2380,7 @@
         "string",
         "null"
       ],
-      "description": "成功翠绿 900，深色成功底",
+      "description": "成功色 900，深色成功底",
       "examples": [
         "oklch(0.262 0.051 172.552)"
       ]
@@ -2480,7 +2480,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 100，次级背景",
+      "description": "中性色 100，次级背景",
       "examples": [
         "oklch(0.97 0 0)"
       ]
@@ -2490,7 +2490,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 200，默认描边",
+      "description": "中性色 200，默认描边",
       "examples": [
         "oklch(0.922 0 0)"
       ]
@@ -2500,7 +2500,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 300，输入框描边",
+      "description": "中性色 300，输入框描边",
       "examples": [
         "oklch(0.87 0 0)"
       ]
@@ -2510,7 +2510,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 400，禁用文字",
+      "description": "中性色 400，禁用文字",
       "examples": [
         "oklch(0.708 0 0)"
       ]
@@ -2520,7 +2520,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 50，最浅一档",
+      "description": "中性色 50，最浅一档",
       "examples": [
         "oklch(0.985 0 0)"
       ]
@@ -2530,7 +2530,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 500，弱化文字",
+      "description": "中性色 500，弱化文字",
       "examples": [
         "oklch(0.556 0 0)"
       ]
@@ -2540,7 +2540,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 600，深色次级文字",
+      "description": "中性色 600，深色次级文字",
       "examples": [
         "oklch(0.439 0 0)"
       ]
@@ -2550,7 +2550,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 700，深色正文",
+      "description": "中性色 700，深色正文",
       "examples": [
         "oklch(0.371 0 0)"
       ]
@@ -2560,7 +2560,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 800，深色悬浮层",
+      "description": "中性色 800，深色悬浮层",
       "examples": [
         "oklch(0.269 0 0)"
       ]
@@ -2570,7 +2570,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 900，深色表面",
+      "description": "中性色 900，深色表面",
       "examples": [
         "oklch(0.205 0 0)"
       ]
@@ -2580,7 +2580,7 @@
         "string",
         "null"
       ],
-      "description": "中性灰 950，最深底色",
+      "description": "中性色 950，最深底色",
       "examples": [
         "oklch(0.145 0 0)"
       ]
@@ -2590,7 +2590,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 100，浅色危险底",
+      "description": "危险色 100，浅色危险底",
       "examples": [
         "oklch(0.936 0.032 17.717)"
       ]
@@ -2600,7 +2600,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 300，深色危险前景",
+      "description": "危险色 300，深色危险前景",
       "examples": [
         "oklch(0.808 0.114 19.571)"
       ]
@@ -2610,7 +2610,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 400，深色危险主色",
+      "description": "危险色 400，深色危险主色",
       "examples": [
         "oklch(0.704 0.191 22.216)"
       ]
@@ -2620,7 +2620,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 500，危险辅助色",
+      "description": "危险色 500，危险辅助色",
       "examples": [
         "oklch(0.637 0.237 25.331)"
       ]
@@ -2630,7 +2630,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 600，危险主色",
+      "description": "危险色 600，危险主色",
       "examples": [
         "oklch(0.577 0.245 27.325)"
       ]
@@ -2640,7 +2640,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 700，危险文字",
+      "description": "危险色 700，危险文字",
       "examples": [
         "oklch(0.505 0.213 27.518)"
       ]
@@ -2650,7 +2650,7 @@
         "string",
         "null"
       ],
-      "description": "危险红 900，深色危险底",
+      "description": "危险色 900，深色危险底",
       "examples": [
         "oklch(0.258 0.092 26.042)"
       ]
