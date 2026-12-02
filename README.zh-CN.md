@@ -85,7 +85,7 @@ setBrand('acme');
 setBrand(null); // 恢复默认
 ```
 
-品牌色下游有两个：操作色与信息色。操作色浅色 `action-primary` / `hover` / `pressed` 取 `brand-700` / `800` / `900`，`action-subtle-fg` 取 `brand-800`；深色取 `brand-400` / `300` / `200`。信息色默认跟随品牌（`brandInfo: down`），跟随时色相与品牌至少相差 10°；需要独立时改为 `none`。成功 / 警告 / 危险状态色不跟随品牌。主题定制表单按项目配置文件 `docs/.vitepress/components/theme-customizer/relations.ts` 的联动关系自动提示与填充，不向最终用户开放配置。
+品牌色下游只有操作色。操作色浅色 `action-primary` / `hover` / `pressed` 取 `brand-700` / `800` / `900`，`action-subtle-fg` 取 `brand-800`；深色取 `brand-400` / `300` / `200`。信息色属于状态语义，默认独立（`brandInfo: none`），不随品牌变化；产品明确要求跟随时才改为 `down`，并保持色相与品牌至少相差 10°。成功 / 警告 / 危险状态色不跟随品牌。主题定制表单按项目配置文件 `docs/.vitepress/components/theme-customizer/relations.ts` 的联动关系自动提示与填充，不向最终用户开放配置。
 
 ### 局部覆盖
 
