@@ -12,11 +12,12 @@
 | `--uilo-app-aside-width` | 侧栏宽度 | `300px` | — |
 | `--uilo-app-footer-height` | 页脚高度 | `60px` | — |
 | `--uilo-app-header-height` | 页头高度 | `60px` | — |
-| `--uilo-color-action-primary` | 主操作色，主按钮与选中态 | `var(--uilo-color-brand-600)` | `var(--uilo-color-brand-400)` |
+| `--uilo-color-action-primary` | 主操作色，主按钮与选中态 | `var(--uilo-color-brand-700)` | `var(--uilo-color-brand-400)` |
 | `--uilo-color-action-primary-fg` | 主操作前景色，主色背景上的文字 | `var(--uilo-color-white)` | `var(--uilo-color-neutral-950)` |
-| `--uilo-color-action-primary-hover` | 主操作悬停色 | `var(--uilo-color-brand-700)` | `var(--uilo-color-brand-300)` |
-| `--uilo-color-action-primary-pressed` | 主操作按下色 | `var(--uilo-color-brand-800)` | `var(--uilo-color-brand-200)` |
+| `--uilo-color-action-primary-hover` | 主操作悬停色 | `var(--uilo-color-brand-800)` | `var(--uilo-color-brand-300)` |
+| `--uilo-color-action-primary-pressed` | 主操作按下色 | `var(--uilo-color-brand-900)` | `var(--uilo-color-brand-200)` |
 | `--uilo-color-action-subtle` | 主操作浅底色，次级按钮与标签 | `var(--uilo-color-brand-100)` | `var(--uilo-color-brand-900)` |
+| `--uilo-color-action-subtle-fg` | 主操作浅底上的文字色 | `var(--uilo-color-brand-800)` | `var(--uilo-color-brand-200)` |
 | `--uilo-color-amber-100` | 警告色 100，浅色警告底 | `oklch(0.962 0.059 95.617)` | — |
 | `--uilo-color-amber-300` | 警告色 300，深色警告前景 | `oklch(0.879 0.169 91.605)` | — |
 | `--uilo-color-amber-400` | 警告色 400，深色警告主色 | `oklch(0.828 0.189 84.429)` | — |
@@ -33,13 +34,13 @@
 | `--uilo-color-bg-subtle` | 次级填充底色 | `var(--uilo-color-neutral-100)` | `var(--uilo-color-neutral-900)` |
 | `--uilo-color-bg-surface` | 内容表面底色（卡片、面板） | `var(--uilo-color-white)` | `var(--uilo-color-neutral-900)` |
 | `--uilo-color-black` | 纯黑基础色 | `oklch(0 0 0)` | — |
-| `--uilo-color-blue-100` | 信息色 100，浅色信息底 | `oklch(0.93 0.034 272.788)` | — |
-| `--uilo-color-blue-200` | 信息色 200，浅色信息描边 | `oklch(0.87 0.065 274.039)` | — |
-| `--uilo-color-blue-300` | 信息色 300，深色信息悬停 | `oklch(0.785 0.115 274.713)` | — |
-| `--uilo-color-blue-400` | 信息色 400，深色信息主色 | `oklch(0.673 0.182 276.935)` | — |
-| `--uilo-color-blue-600` | 信息色 600，信息主色 | `oklch(0.511 0.262 276.966)` | — |
-| `--uilo-color-blue-700` | 信息色 700，信息文字 | `oklch(0.457 0.24 277.023)` | — |
-| `--uilo-color-blue-900` | 信息色 900，深色信息底 | `oklch(0.359 0.144 278.697)` | — |
+| `--uilo-color-blue-100` | 信息色 100，浅色信息底 | `oklch(0.93 0.034 255)` | — |
+| `--uilo-color-blue-200` | 信息色 200，浅色信息描边 | `oklch(0.87 0.065 255)` | — |
+| `--uilo-color-blue-300` | 信息色 300，深色信息悬停 | `oklch(0.785 0.115 255)` | — |
+| `--uilo-color-blue-400` | 信息色 400，深色信息主色 | `oklch(0.673 0.182 255)` | — |
+| `--uilo-color-blue-600` | 信息色 600，信息主色 | `oklch(0.511 0.262 255)` | — |
+| `--uilo-color-blue-700` | 信息色 700，信息文字 | `oklch(0.457 0.24 255)` | — |
+| `--uilo-color-blue-900` | 信息色 900，深色信息底 | `oklch(0.359 0.144 255)` | — |
 | `--uilo-color-border-default` | 默认描边色 | `var(--uilo-color-neutral-200)` | `var(--uilo-color-neutral-800)` |
 | `--uilo-color-border-input` | 输入框描边色 | `var(--uilo-color-neutral-300)` | `var(--uilo-color-neutral-700)` |
 | `--uilo-color-border-strong` | 强描边色，悬停与强调边界 | `var(--uilo-color-neutral-400)` | `var(--uilo-color-neutral-600)` |
@@ -48,11 +49,11 @@
 | `--uilo-color-brand-200` | 品牌色 200，深色按下 | `oklch(0.9 0.06 275)` | — |
 | `--uilo-color-brand-300` | 品牌色 300，深色悬停 | `oklch(0.82 0.1 275)` | — |
 | `--uilo-color-brand-400` | 品牌色 400，深色主操作 | `oklch(0.73 0.13 275)` | — |
-| `--uilo-color-brand-500` | 品牌色 500，强调辅助色 | `oklch(0.67 0.15 275)` | — |
-| `--uilo-color-brand-600` | 品牌色 600，主操作色 | `oklch(0.62 0.16 275)` | — |
-| `--uilo-color-brand-700` | 品牌色 700，主操作悬停 | `oklch(0.54 0.15 275)` | — |
-| `--uilo-color-brand-800` | 品牌色 800，主操作按下 | `oklch(0.46 0.13 275)` | — |
-| `--uilo-color-brand-900` | 品牌色 900，深色强调底 | `oklch(0.33 0.09 275)` | — |
+| `--uilo-color-brand-500` | 品牌色 500，焦点环与辅助强调 | `oklch(0.67 0.15 275)` | — |
+| `--uilo-color-brand-600` | 品牌色 600，中深品牌档 | `oklch(0.62 0.16 275)` | — |
+| `--uilo-color-brand-700` | 品牌色 700，浅色主操作 | `oklch(0.54 0.15 275)` | — |
+| `--uilo-color-brand-800` | 品牌色 800，浅色悬停与浅底文字 | `oklch(0.46 0.13 275)` | — |
+| `--uilo-color-brand-900` | 品牌色 900，浅色按下与深色强调底 | `oklch(0.33 0.09 275)` | — |
 | `--uilo-color-code-bg` | 代码块背景 | `var(--uilo-color-black)` | — |
 | `--uilo-color-focus-ring` | 焦点环颜色 | `var(--uilo-color-brand-500)` | `var(--uilo-color-brand-400)` |
 | `--uilo-color-green-100` | 成功色 100，浅色成功底 | `oklch(0.95 0.052 163.051)` | — |

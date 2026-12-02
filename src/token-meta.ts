@@ -71,7 +71,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-color-brand-500',
-    labelZh: '品牌色 500，强调辅助色',
+    labelZh: '品牌色 500，焦点环与辅助强调',
     labelEn: 'Color Brand 500',
     group: 'brand',
     isColor: true,
@@ -79,7 +79,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-color-brand-600',
-    labelZh: '品牌色 600，主操作色',
+    labelZh: '品牌色 600，中深品牌档',
     labelEn: 'Color Brand 600',
     group: 'brand',
     isColor: true,
@@ -87,7 +87,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-color-brand-700',
-    labelZh: '品牌色 700，主操作悬停',
+    labelZh: '品牌色 700，浅色主操作',
     labelEn: 'Color Brand 700',
     group: 'brand',
     isColor: true,
@@ -95,7 +95,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-color-brand-800',
-    labelZh: '品牌色 800，主操作按下',
+    labelZh: '品牌色 800，浅色悬停与浅底文字',
     labelEn: 'Color Brand 800',
     group: 'brand',
     isColor: true,
@@ -103,7 +103,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-color-brand-900',
-    labelZh: '品牌色 900，深色强调底',
+    labelZh: '品牌色 900，浅色按下与深色强调底',
     labelEn: 'Color Brand 900',
     group: 'brand',
     isColor: true,
@@ -219,7 +219,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 100',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.93 0.034 272.788)',
+    defaultValue: 'oklch(0.93 0.034 255)',
   },
   {
     name: '--uilo-color-blue-200',
@@ -227,7 +227,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 200',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.87 0.065 274.039)',
+    defaultValue: 'oklch(0.87 0.065 255)',
   },
   {
     name: '--uilo-color-blue-300',
@@ -235,7 +235,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 300',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.785 0.115 274.713)',
+    defaultValue: 'oklch(0.785 0.115 255)',
   },
   {
     name: '--uilo-color-blue-400',
@@ -243,7 +243,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 400',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.673 0.182 276.935)',
+    defaultValue: 'oklch(0.673 0.182 255)',
   },
   {
     name: '--uilo-color-blue-600',
@@ -251,7 +251,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 600',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.511 0.262 276.966)',
+    defaultValue: 'oklch(0.511 0.262 255)',
   },
   {
     name: '--uilo-color-blue-700',
@@ -259,7 +259,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 700',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.457 0.24 277.023)',
+    defaultValue: 'oklch(0.457 0.24 255)',
   },
   {
     name: '--uilo-color-blue-900',
@@ -267,7 +267,7 @@ export const tokenMeta = [
     labelEn: 'Color Blue 900',
     group: 'blue',
     isColor: true,
-    defaultValue: 'oklch(0.359 0.144 278.697)',
+    defaultValue: 'oklch(0.359 0.144 255)',
   },
   {
     name: '--uilo-color-green-100',
@@ -1053,7 +1053,7 @@ export const tokenMeta = [
     labelEn: 'Color Action Primary',
     group: 'action',
     isColor: true,
-    defaultValue: 'var(--uilo-color-brand-600)',
+    defaultValue: 'var(--uilo-color-brand-700)',
   },
   {
     name: '--uilo-color-action-primary-hover',
@@ -1061,7 +1061,7 @@ export const tokenMeta = [
     labelEn: 'Color Action Primary Hover',
     group: 'action',
     isColor: true,
-    defaultValue: 'var(--uilo-color-brand-700)',
+    defaultValue: 'var(--uilo-color-brand-800)',
   },
   {
     name: '--uilo-color-action-primary-pressed',
@@ -1069,7 +1069,7 @@ export const tokenMeta = [
     labelEn: 'Color Action Primary Pressed',
     group: 'action',
     isColor: true,
-    defaultValue: 'var(--uilo-color-brand-800)',
+    defaultValue: 'var(--uilo-color-brand-900)',
   },
   {
     name: '--uilo-color-action-primary-fg',
@@ -1086,6 +1086,14 @@ export const tokenMeta = [
     group: 'action',
     isColor: true,
     defaultValue: 'var(--uilo-color-brand-100)',
+  },
+  {
+    name: '--uilo-color-action-subtle-fg',
+    labelZh: '主操作浅底上的文字色',
+    labelEn: 'Color Action Subtle Fg',
+    group: 'action',
+    isColor: true,
+    defaultValue: 'var(--uilo-color-brand-800)',
   },
   {
     name: '--uilo-color-state-success',
@@ -1455,9 +1463,10 @@ export interface ActionColorLink {
 }
 
 export const actionColorLinks = [
-  { child: '--uilo-color-action-primary', parent: '--uilo-color-brand-600' },
-  { child: '--uilo-color-action-primary-hover', parent: '--uilo-color-brand-700' },
-  { child: '--uilo-color-action-primary-pressed', parent: '--uilo-color-brand-800' },
+  { child: '--uilo-color-action-primary', parent: '--uilo-color-brand-700' },
+  { child: '--uilo-color-action-primary-hover', parent: '--uilo-color-brand-800' },
+  { child: '--uilo-color-action-primary-pressed', parent: '--uilo-color-brand-900' },
   { child: '--uilo-color-action-subtle', parent: '--uilo-color-brand-100' },
+  { child: '--uilo-color-action-subtle-fg', parent: '--uilo-color-brand-800' },
   { child: '--uilo-color-focus-ring', parent: '--uilo-color-brand-500' },
 ] as const satisfies readonly ActionColorLink[];

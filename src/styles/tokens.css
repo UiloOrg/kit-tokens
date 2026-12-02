@@ -11,15 +11,15 @@
   --uilo-color-brand-300: oklch(0.82 0.1 275);
   /* 品牌色 400，深色主操作 */
   --uilo-color-brand-400: oklch(0.73 0.13 275);
-  /* 品牌色 500，强调辅助色 */
+  /* 品牌色 500，焦点环与辅助强调 */
   --uilo-color-brand-500: oklch(0.67 0.15 275);
-  /* 品牌色 600，主操作色 */
+  /* 品牌色 600，中深品牌档 */
   --uilo-color-brand-600: oklch(0.62 0.16 275);
-  /* 品牌色 700，主操作悬停 */
+  /* 品牌色 700，浅色主操作 */
   --uilo-color-brand-700: oklch(0.54 0.15 275);
-  /* 品牌色 800，主操作按下 */
+  /* 品牌色 800，浅色悬停与浅底文字 */
   --uilo-color-brand-800: oklch(0.46 0.13 275);
-  /* 品牌色 900，深色强调底 */
+  /* 品牌色 900，浅色按下与深色强调底 */
   --uilo-color-brand-900: oklch(0.33 0.09 275);
 
   /* Primitive: color (OKLCH) */
@@ -50,19 +50,19 @@
   /* 中性色 950，最深底色 */
   --uilo-color-neutral-950: oklch(0.145 0 0);
   /* 信息色 100，浅色信息底 */
-  --uilo-color-blue-100: oklch(0.93 0.034 272.788);
+  --uilo-color-blue-100: oklch(0.93 0.034 255);
   /* 信息色 200，浅色信息描边 */
-  --uilo-color-blue-200: oklch(0.87 0.065 274.039);
+  --uilo-color-blue-200: oklch(0.87 0.065 255);
   /* 信息色 300，深色信息悬停 */
-  --uilo-color-blue-300: oklch(0.785 0.115 274.713);
+  --uilo-color-blue-300: oklch(0.785 0.115 255);
   /* 信息色 400，深色信息主色 */
-  --uilo-color-blue-400: oklch(0.673 0.182 276.935);
+  --uilo-color-blue-400: oklch(0.673 0.182 255);
   /* 信息色 600，信息主色 */
-  --uilo-color-blue-600: oklch(0.511 0.262 276.966);
+  --uilo-color-blue-600: oklch(0.511 0.262 255);
   /* 信息色 700，信息文字 */
-  --uilo-color-blue-700: oklch(0.457 0.24 277.023);
+  --uilo-color-blue-700: oklch(0.457 0.24 255);
   /* 信息色 900，深色信息底 */
-  --uilo-color-blue-900: oklch(0.359 0.144 278.697);
+  --uilo-color-blue-900: oklch(0.359 0.144 255);
   /* 成功色 100，浅色成功底 */
   --uilo-color-green-100: oklch(0.95 0.052 163.051);
   /* 成功色 300，深色成功前景 */
@@ -288,15 +288,17 @@
 
   /* Semantic: action */
   /* 主操作色，主按钮与选中态 */
-  --uilo-color-action-primary: var(--uilo-color-brand-600);
+  --uilo-color-action-primary: var(--uilo-color-brand-700);
   /* 主操作悬停色 */
-  --uilo-color-action-primary-hover: var(--uilo-color-brand-700);
+  --uilo-color-action-primary-hover: var(--uilo-color-brand-800);
   /* 主操作按下色 */
-  --uilo-color-action-primary-pressed: var(--uilo-color-brand-800);
+  --uilo-color-action-primary-pressed: var(--uilo-color-brand-900);
   /* 主操作前景色，主色背景上的文字 */
   --uilo-color-action-primary-fg: var(--uilo-color-white);
   /* 主操作浅底色，次级按钮与标签 */
   --uilo-color-action-subtle: var(--uilo-color-brand-100);
+  /* 主操作浅底上的文字色 */
+  --uilo-color-action-subtle-fg: var(--uilo-color-brand-800);
 
   /* Semantic: state */
   /* 成功主色，图标与描边 */
@@ -439,6 +441,7 @@
   --uilo-color-action-primary-pressed: var(--uilo-color-brand-200);
   --uilo-color-action-primary-fg: var(--uilo-color-neutral-950);
   --uilo-color-action-subtle: var(--uilo-color-brand-900);
+  --uilo-color-action-subtle-fg: var(--uilo-color-brand-200);
 
   --uilo-color-state-success: var(--uilo-color-green-400);
   --uilo-color-state-warning: var(--uilo-color-amber-400);

@@ -144,10 +144,11 @@ const groupKeys = [...new Set([...tokens.values()].map((token) => groupOf(token.
 if (!groupKeys.includes('other')) groupKeys.push('other');
 
 const ACTION_COLOR_LINKS = [
-  { child: '--uilo-color-action-primary', parent: '--uilo-color-brand-600' },
-  { child: '--uilo-color-action-primary-hover', parent: '--uilo-color-brand-700' },
-  { child: '--uilo-color-action-primary-pressed', parent: '--uilo-color-brand-800' },
+  { child: '--uilo-color-action-primary', parent: '--uilo-color-brand-700' },
+  { child: '--uilo-color-action-primary-hover', parent: '--uilo-color-brand-800' },
+  { child: '--uilo-color-action-primary-pressed', parent: '--uilo-color-brand-900' },
   { child: '--uilo-color-action-subtle', parent: '--uilo-color-brand-100' },
+  { child: '--uilo-color-action-subtle-fg', parent: '--uilo-color-brand-800' },
   { child: '--uilo-color-focus-ring', parent: '--uilo-color-brand-500' },
 ];
 

@@ -9,6 +9,7 @@ export type TokenName =
   | '--uilo-color-action-primary-hover'
   | '--uilo-color-action-primary-pressed'
   | '--uilo-color-action-subtle'
+  | '--uilo-color-action-subtle-fg'
   | '--uilo-color-amber-100'
   | '--uilo-color-amber-300'
   | '--uilo-color-amber-400'

@@ -83,6 +83,8 @@ setBrand('acme');
 setBrand(null);
 ```
 
+The brand scale has two downstream targets: action colors and info colors. Light `action-primary` / `hover` / `pressed` use `brand-700` / `800` / `900`, and `action-subtle-fg` uses `brand-800`; dark mode uses `brand-400` / `300` / `200`. Info is independent by default and follows the brand only when project configuration enables it, keeping at least a 10° hue offset; success / warning / danger states never follow the brand. The theme customizer follows the project-level relations in `docs/.vitepress/components/theme-customizer/relations.ts`; relations are not user-configurable.
+
 ### Scoped overrides
 
 Override variables on a container to affect only that subtree:

@@ -52,7 +52,7 @@
       ],
       "description": "主操作色，主按钮与选中态",
       "examples": [
-        "oklch(0.62 0.16 275)"
+        "oklch(0.54 0.15 275)"
       ]
     },
     "color-action-primary-fg": {
@@ -72,7 +72,7 @@
       ],
       "description": "主操作悬停色",
       "examples": [
-        "oklch(0.54 0.15 275)"
+        "oklch(0.46 0.13 275)"
       ]
     },
     "color-action-primary-pressed": {
@@ -82,7 +82,7 @@
       ],
       "description": "主操作按下色",
       "examples": [
-        "oklch(0.46 0.13 275)"
+        "oklch(0.33 0.09 275)"
       ]
     },
     "color-action-subtle": {
@@ -93,6 +93,16 @@
       "description": "主操作浅底色，次级按钮与标签",
       "examples": [
         "oklch(0.95 0.03 275)"
+      ]
+    },
+    "color-action-subtle-fg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "主操作浅底上的文字色",
+      "examples": [
+        "oklch(0.46 0.13 275)"
       ]
     },
     "color-amber-100": {
@@ -262,7 +272,7 @@
       ],
       "description": "信息色 100，浅色信息底",
       "examples": [
-        "oklch(0.93 0.034 272.788)"
+        "oklch(0.93 0.034 255)"
       ]
     },
     "color-blue-200": {
@@ -272,7 +282,7 @@
       ],
       "description": "信息色 200，浅色信息描边",
       "examples": [
-        "oklch(0.87 0.065 274.039)"
+        "oklch(0.87 0.065 255)"
       ]
     },
     "color-blue-300": {
@@ -282,7 +292,7 @@
       ],
       "description": "信息色 300，深色信息悬停",
       "examples": [
-        "oklch(0.785 0.115 274.713)"
+        "oklch(0.785 0.115 255)"
       ]
     },
     "color-blue-400": {
@@ -292,7 +302,7 @@
       ],
       "description": "信息色 400，深色信息主色",
       "examples": [
-        "oklch(0.673 0.182 276.935)"
+        "oklch(0.673 0.182 255)"
       ]
     },
     "color-blue-600": {
@@ -302,7 +312,7 @@
       ],
       "description": "信息色 600，信息主色",
       "examples": [
-        "oklch(0.511 0.262 276.966)"
+        "oklch(0.511 0.262 255)"
       ]
     },
     "color-blue-700": {
@@ -312,7 +322,7 @@
       ],
       "description": "信息色 700，信息文字",
       "examples": [
-        "oklch(0.457 0.24 277.023)"
+        "oklch(0.457 0.24 255)"
       ]
     },
     "color-blue-900": {
@@ -322,7 +332,7 @@
       ],
       "description": "信息色 900，深色信息底",
       "examples": [
-        "oklch(0.359 0.144 278.697)"
+        "oklch(0.359 0.144 255)"
       ]
     },
     "color-border-default": {
@@ -410,7 +420,7 @@
         "string",
         "null"
       ],
-      "description": "品牌色 500，强调辅助色",
+      "description": "品牌色 500，焦点环与辅助强调",
       "examples": [
         "oklch(0.67 0.15 275)"
       ]
@@ -420,7 +430,7 @@
         "string",
         "null"
       ],
-      "description": "品牌色 600，主操作色",
+      "description": "品牌色 600，中深品牌档",
       "examples": [
         "oklch(0.62 0.16 275)"
       ]
@@ -430,7 +440,7 @@
         "string",
         "null"
       ],
-      "description": "品牌色 700，主操作悬停",
+      "description": "品牌色 700，浅色主操作",
       "examples": [
         "oklch(0.54 0.15 275)"
       ]
@@ -440,7 +450,7 @@
         "string",
         "null"
       ],
-      "description": "品牌色 800，主操作按下",
+      "description": "品牌色 800，浅色悬停与浅底文字",
       "examples": [
         "oklch(0.46 0.13 275)"
       ]
@@ -450,7 +460,7 @@
         "string",
         "null"
       ],
-      "description": "品牌色 900，深色强调底",
+      "description": "品牌色 900，浅色按下与深色强调底",
       "examples": [
         "oklch(0.33 0.09 275)"
       ]
@@ -882,7 +892,7 @@
       ],
       "description": "信息主色，提示与说明",
       "examples": [
-        "oklch(0.511 0.262 276.966)"
+        "oklch(0.511 0.262 255)"
       ]
     },
     "color-state-info-bg": {
@@ -892,7 +902,7 @@
       ],
       "description": "信息浅底，提示条背景",
       "examples": [
-        "oklch(0.93 0.034 272.788)"
+        "oklch(0.93 0.034 255)"
       ]
     },
     "color-state-info-fg": {
@@ -902,7 +912,7 @@
       ],
       "description": "信息文字色，浅底上的文本",
       "examples": [
-        "oklch(0.457 0.24 277.023)"
+        "oklch(0.457 0.24 255)"
       ]
     },
     "color-state-success": {
