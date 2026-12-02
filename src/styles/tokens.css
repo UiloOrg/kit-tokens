@@ -1,4 +1,5 @@
-:root {
+:root,
+[data-theme='light'] {
   color-scheme: light;
 
   /* Primitive: 品牌色（默认紫罗兰 Linear #5E6AD2，可整体替换为任意品牌色） */
@@ -56,14 +57,10 @@
   --uilo-color-blue-300: oklch(0.785 0.115 274.713);
   /* 信息色 400，深色信息主色 */
   --uilo-color-blue-400: oklch(0.673 0.182 276.935);
-  /* 信息色 500，信息辅助色 */
-  --uilo-color-blue-500: oklch(0.585 0.233 277.117);
   /* 信息色 600，信息主色 */
   --uilo-color-blue-600: oklch(0.511 0.262 276.966);
   /* 信息色 700，信息文字 */
   --uilo-color-blue-700: oklch(0.457 0.24 277.023);
-  /* 信息色 800，深色信息描边 */
-  --uilo-color-blue-800: oklch(0.398 0.195 277.366);
   /* 信息色 900，深色信息底 */
   --uilo-color-blue-900: oklch(0.359 0.144 278.697);
   /* 成功色 100，浅色成功底 */
@@ -140,8 +137,6 @@
   --uilo-radius-lg: 10px;
   /* 超大圆角，14px */
   --uilo-radius-xl: 14px;
-  /* 容器圆角，18px */
-  --uilo-radius-2xl: 18px;
   /* 胶囊圆角，9999px */
   --uilo-radius-full: 9999px;
 
@@ -169,8 +164,6 @@
   --uilo-font-size-32: 32px;
   /* 正文默认字号，引用 13px */
   --uilo-font-size-body: var(--uilo-font-size-13);
-  /* 舒适正文默认字号，引用 14px */
-  --uilo-font-size-body-comfortable: var(--uilo-font-size-14);
   /* 行高 1，单行居中元素 */
   --uilo-line-height-none: 1;
   /* 行高 1.4，紧凑排版 */
@@ -215,8 +208,6 @@
   --uilo-row-height-default: 40px;
 
   /* Primitive: shadow */
-  /* 内描边焦点环 */
-  --uilo-shadow-inset-ring: inset 0 0 0 4px var(--uilo-color-action-primary);
   /* 小阴影，卡片与输入 */
   --uilo-shadow-sm: 0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08);
   /* 中阴影，下拉与弹层 */
@@ -240,8 +231,6 @@
   --uilo-duration-slow: 250ms;
   /* 标准缓出曲线 */
   --uilo-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  /* 标准缓入曲线 */
-  --uilo-ease-in: cubic-bezier(0.7, 0, 0.84, 0);
 
   /* Semantic: text */
   /* 主文字色，正文与标题 */

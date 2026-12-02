@@ -56,6 +56,14 @@ Prevent the first-paint flash by setting the theme inline before the app script:
 </script>
 ```
 
+### Scoped themes
+
+`data-theme` can be placed on any container: components inside render with that theme while the rest of the page keeps its own, which is useful for side-by-side comparisons or local regions:
+
+```html
+<section data-theme="dark">...</section>
+```
+
 ### Brand themes
 
 Brands override semantic tokens only; do not touch primitives or target component selectors:
@@ -145,6 +153,10 @@ Attach the JSON Schema to a token config file for per-key descriptions, completi
 ```ts
 import schema from '@uilo/kit-tokens/schema/tokens.schema.json';
 ```
+
+### Token metadata
+
+`pnpm generate:tokens` also emits `src/token-meta.ts`: labels (zh/en), group, color flag, default value, and action-to-brand links for every token. The theme customizer consumes this file for its token list, groups, and sync suggestions; do not edit it by hand. Change tokens in `tokens.css` only, and update the generator's `GROUP_RULES` / `ACTION_COLOR_LINKS` when a new group or link is needed.
 
 ### Conventions
 

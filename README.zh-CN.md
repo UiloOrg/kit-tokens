@@ -58,6 +58,14 @@ dispose();
 </script>
 ```
 
+### 局部主题
+
+`data-theme` 可以挂在任意容器上：容器内的组件按该主题渲染，容器外的页面主题不受影响，适合并排对比或局部区域：
+
+```html
+<section data-theme="dark">...</section>
+```
+
 ### 品牌主题
 
 品牌只覆盖 semantic token，不改 primitive、不写组件选择器：
@@ -147,6 +155,10 @@ setTokens({ 'color-action-primary': null });
 ```ts
 import schema from '@uilo/kit-tokens/schema/tokens.schema.json';
 ```
+
+### Token 元数据
+
+`pnpm generate:tokens` 同时生成 `src/token-meta.ts`：每个 token 的中英文标签、分组、是否颜色、默认值，以及操作色到品牌色的联动关系。主题定制表单直接消费这份元数据来渲染列表、分组与联动建议，不要手改。新增或修改 token 只改 `tokens.css`；需要新分组或联动时再改生成器的 `GROUP_RULES` / `ACTION_COLOR_LINKS`。
 
 ### 约定
 
