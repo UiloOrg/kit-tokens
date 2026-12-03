@@ -1075,6 +1075,16 @@
         "44px"
       ]
     },
+    "control-height-touch-min": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "触控最小热区：桌面为 0，触屏提升到 44px",
+      "examples": [
+        "0px"
+      ]
+    },
     "drawer-height-lg": {
       "type": [
         "string",
@@ -1303,6 +1313,36 @@
       "description": "正文默认字号，引用 13px",
       "examples": [
         "13px"
+      ]
+    },
+    "font-size-input-lg": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "输入控件大号字号：桌面 14px，触屏 16px",
+      "examples": [
+        "14px"
+      ]
+    },
+    "font-size-input-md": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "输入控件中号字号：桌面 13px，触屏 16px",
+      "examples": [
+        "13px"
+      ]
+    },
+    "font-size-input-sm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "输入控件小号字号：桌面 12px，触屏 16px",
+      "examples": [
+        "12px"
       ]
     },
     "font-weight-medium": {
@@ -1595,6 +1635,26 @@
         "40px"
       ]
     },
+    "safe-area-bottom": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0",
+      "examples": [
+        "env(safe-area-inset-bottom, 0px)"
+      ]
+    },
+    "safe-area-top": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "顶部安全区，适配 iPhone 刘海；非安全区为 0",
+      "examples": [
+        "env(safe-area-inset-top, 0px)"
+      ]
+    },
     "scrollbar-radius": {
       "type": [
         "string",
@@ -1763,6 +1823,16 @@
       "description": "非模态浮层：下拉、Popover、Select 面板",
       "examples": [
         "2000"
+      ]
+    },
+    "z-layer-size": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "每层可用槽位数量，同层从基数起按 1 递增，超出即视为该层耗尽",
+      "examples": [
+        "1000"
       ]
     },
     "z-modal": {

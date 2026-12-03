@@ -115,6 +115,7 @@
 | `--uilo-control-height-md` | 中控件高度，34px（默认） | `34px` | — |
 | `--uilo-control-height-sm` | 小控件高度，30px | `30px` | — |
 | `--uilo-control-height-touch` | 触控最小高度，44px | `44px` | — |
+| `--uilo-control-height-touch-min` | 触控最小热区：桌面为 0，触屏提升到 44px | `0px` | — |
 | `--uilo-drawer-height-lg` | 抽屉大号高度（上下方向） | `400px` | — |
 | `--uilo-drawer-height-md` | 抽屉中号高度（上下方向） | `320px` | — |
 | `--uilo-drawer-height-sm` | 抽屉小号高度（上下方向） | `240px` | — |
@@ -138,6 +139,9 @@
 | `--uilo-font-size-24` | 字号 24px，页面标题 | `24px` | — |
 | `--uilo-font-size-32` | 字号 32px，大号展示标题 | `32px` | — |
 | `--uilo-font-size-body` | 正文默认字号，引用 13px | `var(--uilo-font-size-13)` | — |
+| `--uilo-font-size-input-lg` | 输入控件大号字号：桌面 14px，触屏 16px | `var(--uilo-font-size-14)` | — |
+| `--uilo-font-size-input-md` | 输入控件中号字号：桌面 13px，触屏 16px | `var(--uilo-font-size-13)` | — |
+| `--uilo-font-size-input-sm` | 输入控件小号字号：桌面 12px，触屏 16px | `var(--uilo-font-size-12)` | — |
 | `--uilo-font-weight-medium` | 中等字重 500，强调与按钮 | `500` | — |
 | `--uilo-font-weight-regular` | 常规字重 400 | `400` | — |
 | `--uilo-font-weight-semibold` | 半粗字重 600，标题 | `600` | — |
@@ -167,6 +171,8 @@
 | `--uilo-radius-xs` | 微圆角，4px，复选框等小控件 | `4px` | — |
 | `--uilo-row-height-compact` | 紧凑表格行高，36px | `36px` | — |
 | `--uilo-row-height-default` | 默认表格行高，40px | `40px` | — |
+| `--uilo-safe-area-bottom` | 底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0 | `env(safe-area-inset-bottom, 0px)` | — |
+| `--uilo-safe-area-top` | 顶部安全区，适配 iPhone 刘海；非安全区为 0 | `env(safe-area-inset-top, 0px)` | — |
 | `--uilo-scrollbar-radius` | 滚动条圆角 | `var(--uilo-radius-full)` | — |
 | `--uilo-scrollbar-size` | 滚动条宽高 | `var(--uilo-space-2)` | — |
 | `--uilo-shadow-lg` | 大阴影，模态框 | `0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14)` | `0 2px 8px oklch(0 0 0 / 0.4), 0 16px 40px oklch(0 0 0 / 0.55)` |
@@ -184,4 +190,5 @@
 | `--uilo-z-base` | 页面固定层：导航、Tabbar、Sticky、固定操作 | `1000` | — |
 | `--uilo-z-feedback` | 全局反馈层：Toast、Tooltip、Loading；同层从 4000 起按 1 递增 | `4000` | — |
 | `--uilo-z-floating` | 非模态浮层：下拉、Popover、Select 面板 | `2000` | — |
+| `--uilo-z-layer-size` | 每层可用槽位数量，同层从基数起按 1 递增，超出即视为该层耗尽 | `1000` | — |
 | `--uilo-z-modal` | 模态层：遮罩与面板同属一层，保证后开模态的遮罩能盖住前一个面板 | `3000` | — |

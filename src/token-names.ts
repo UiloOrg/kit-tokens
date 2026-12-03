@@ -107,6 +107,7 @@ export type TokenName =
   | '--uilo-control-height-md'
   | '--uilo-control-height-sm'
   | '--uilo-control-height-touch'
+  | '--uilo-control-height-touch-min'
   | '--uilo-drawer-height-lg'
   | '--uilo-drawer-height-md'
   | '--uilo-drawer-height-sm'
@@ -130,6 +131,9 @@ export type TokenName =
   | '--uilo-font-size-24'
   | '--uilo-font-size-32'
   | '--uilo-font-size-body'
+  | '--uilo-font-size-input-lg'
+  | '--uilo-font-size-input-md'
+  | '--uilo-font-size-input-sm'
   | '--uilo-font-weight-medium'
   | '--uilo-font-weight-regular'
   | '--uilo-font-weight-semibold'
@@ -159,6 +163,8 @@ export type TokenName =
   | '--uilo-radius-xs'
   | '--uilo-row-height-compact'
   | '--uilo-row-height-default'
+  | '--uilo-safe-area-bottom'
+  | '--uilo-safe-area-top'
   | '--uilo-scrollbar-radius'
   | '--uilo-scrollbar-size'
   | '--uilo-shadow-lg'
@@ -176,6 +182,7 @@ export type TokenName =
   | '--uilo-z-base'
   | '--uilo-z-feedback'
   | '--uilo-z-floating'
+  | '--uilo-z-layer-size'
   | '--uilo-z-modal';
 
 export type BareTokenName = TokenName extends `--uilo-${infer Rest}` ? Rest : never;

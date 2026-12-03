@@ -164,6 +164,12 @@
   --uilo-font-size-32: 32px;
   /* 正文默认字号，引用 13px */
   --uilo-font-size-body: var(--uilo-font-size-13);
+  /* 输入控件小号字号：桌面 12px，触屏 16px */
+  --uilo-font-size-input-sm: var(--uilo-font-size-12);
+  /* 输入控件中号字号：桌面 13px，触屏 16px */
+  --uilo-font-size-input-md: var(--uilo-font-size-13);
+  /* 输入控件大号字号：桌面 14px，触屏 16px */
+  --uilo-font-size-input-lg: var(--uilo-font-size-14);
   /* 行高 1，单行居中元素 */
   --uilo-line-height-none: 1;
   /* 行高 1.4，紧凑排版 */
@@ -202,6 +208,8 @@
   --uilo-control-height-lg: 38px;
   /* 触控最小高度，44px */
   --uilo-control-height-touch: 44px;
+  /* 触控最小热区：桌面为 0，触屏提升到 44px */
+  --uilo-control-height-touch-min: 0px;
   /* 紧凑表格行高，36px */
   --uilo-row-height-compact: 36px;
   /* 默认表格行高，40px */
@@ -329,6 +337,8 @@
   /* Semantic: z-index
      四层：1000 页面固定、2000 非模态浮层、3000 模态（遮罩+面板同层）、
      4000 全局反馈；同层内按 1 递增。 */
+  /* 每层可用槽位数量，同层从基数起按 1 递增，超出即视为该层耗尽 */
+  --uilo-z-layer-size: 1000;
   /* 页面固定层：导航、Tabbar、Sticky、固定操作 */
   --uilo-z-base: 1000;
   /* 非模态浮层：下拉、Popover、Select 面板 */
@@ -405,6 +415,11 @@
   --uilo-drawer-height-md: 320px;
   /* 抽屉大号高度（上下方向） */
   --uilo-drawer-height-lg: 400px;
+
+  /* 底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0 */
+  --uilo-safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  /* 顶部安全区，适配 iPhone 刘海；非安全区为 0 */
+  --uilo-safe-area-top: env(safe-area-inset-top, 0px);
 }
 
 [data-theme='dark'],
@@ -461,6 +476,24 @@
   --uilo-shadow-sm: 0 1px 2px oklch(0 0 0 / 0.4);
   --uilo-shadow-md: 0 2px 6px oklch(0 0 0 / 0.35), 0 8px 24px oklch(0 0 0 / 0.45);
   --uilo-shadow-lg: 0 2px 8px oklch(0 0 0 / 0.4), 0 16px 40px oklch(0 0 0 / 0.55);
+}
+
+/* 触屏设备：仅提升热区与输入字号，桌面（pointer: fine）不受影响 */
+@media (pointer: coarse) {
+  :root {
+    --uilo-control-height-touch-min: var(--uilo-control-height-touch);
+    --uilo-font-size-input-sm: var(--uilo-font-size-16);
+    --uilo-font-size-input-md: var(--uilo-font-size-16);
+    --uilo-font-size-input-lg: var(--uilo-font-size-16);
+  }
+
+  /* 显式关闭移动端增强时回到桌面尺寸 */
+  :root[data-uilo-mobile='off'] {
+    --uilo-control-height-touch-min: 0px;
+    --uilo-font-size-input-sm: var(--uilo-font-size-12);
+    --uilo-font-size-input-md: var(--uilo-font-size-13);
+    --uilo-font-size-input-lg: var(--uilo-font-size-14);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -647,6 +647,30 @@ export const tokenMeta = [
     defaultValue: 'var(--uilo-font-size-13)',
   },
   {
+    name: '--uilo-font-size-input-sm',
+    labelZh: '输入控件小号字号：桌面 12px，触屏 16px',
+    labelEn: 'Font Size Input Sm',
+    group: 'typography',
+    isColor: false,
+    defaultValue: 'var(--uilo-font-size-12)',
+  },
+  {
+    name: '--uilo-font-size-input-md',
+    labelZh: '输入控件中号字号：桌面 13px，触屏 16px',
+    labelEn: 'Font Size Input Md',
+    group: 'typography',
+    isColor: false,
+    defaultValue: 'var(--uilo-font-size-13)',
+  },
+  {
+    name: '--uilo-font-size-input-lg',
+    labelZh: '输入控件大号字号：桌面 14px，触屏 16px',
+    labelEn: 'Font Size Input Lg',
+    group: 'typography',
+    isColor: false,
+    defaultValue: 'var(--uilo-font-size-14)',
+  },
+  {
     name: '--uilo-line-height-none',
     labelZh: '行高 1，单行居中元素',
     labelEn: 'Line Height None',
@@ -781,6 +805,14 @@ export const tokenMeta = [
     group: 'density',
     isColor: false,
     defaultValue: '44px',
+  },
+  {
+    name: '--uilo-control-height-touch-min',
+    labelZh: '触控最小热区：桌面为 0，触屏提升到 44px',
+    labelEn: 'Control Height Touch Min',
+    group: 'density',
+    isColor: false,
+    defaultValue: '0px',
   },
   {
     name: '--uilo-row-height-compact',
@@ -1192,6 +1224,14 @@ export const tokenMeta = [
     defaultValue: 'var(--uilo-color-blue-700)',
   },
   {
+    name: '--uilo-z-layer-size',
+    labelZh: '每层可用槽位数量，同层从基数起按 1 递增，超出即视为该层耗尽',
+    labelEn: 'Z Layer Size',
+    group: 'z-index',
+    isColor: false,
+    defaultValue: '1000',
+  },
+  {
     name: '--uilo-z-base',
     labelZh: '页面固定层：导航、Tabbar、Sticky、固定操作',
     labelEn: 'Z Base',
@@ -1454,6 +1494,22 @@ export const tokenMeta = [
     group: 'component',
     isColor: false,
     defaultValue: '400px',
+  },
+  {
+    name: '--uilo-safe-area-bottom',
+    labelZh: '底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0',
+    labelEn: 'Safe Area Bottom',
+    group: 'other',
+    isColor: false,
+    defaultValue: 'env(safe-area-inset-bottom, 0px)',
+  },
+  {
+    name: '--uilo-safe-area-top',
+    labelZh: '顶部安全区，适配 iPhone 刘海；非安全区为 0',
+    labelEn: 'Safe Area Top',
+    group: 'other',
+    isColor: false,
+    defaultValue: 'env(safe-area-inset-top, 0px)',
   },
 ] as const satisfies readonly TokenMeta[];
 
