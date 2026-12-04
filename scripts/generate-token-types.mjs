@@ -6,6 +6,7 @@ import * as prettier from 'prettier';
 const cssUrl = new URL('../src/styles/tokens.css', import.meta.url);
 const outUrl = new URL('../src/token-names.ts', import.meta.url);
 const metaUrl = new URL('../src/token-meta.ts', import.meta.url);
+const zLayersUrl = new URL('../src/z-layers.ts', import.meta.url);
 const schemaUrl = new URL('../schema/tokens.schema.json', import.meta.url);
 const docsUrl = new URL('../docs/tokens.md', import.meta.url);
 const css = readFileSync(cssUrl, 'utf8');
@@ -210,6 +211,31 @@ ${ACTION_COLOR_LINKS.map(
 const metaConfig = await prettier.resolveConfig(fileURLToPath(metaUrl));
 const metaTypes = await prettier.format(metaRaw, { ...metaConfig, parser: 'typescript' });
 
+const Z_LAYER_KEYS = ['base', 'floating', 'modal', 'feedback'];
+const readIntToken = (name) => {
+  const token = tokens.get(name);
+  if (!token) {
+    console.error(`缺少 z-index token：${name}`);
+    process.exit(1);
+  }
+  const value = Number.parseInt(token.value, 10);
+  if (!Number.isInteger(value)) {
+    console.error(`z-index token 必须是整数：${name}=${token.value}`);
+    process.exit(1);
+  }
+  return value;
+};
+const zLayersRaw = `/* 自动生成，勿手改；来源 src/styles/tokens.css，运行 pnpm generate:tokens 更新。 */
+export const Z_LAYER_BASE = {
+${Z_LAYER_KEYS.map((key) => `  ${key}: ${readIntToken(`--uilo-z-${key}`)},`).join('\n')}
+} as const;
+
+export const Z_LAYER_SIZE = ${readIntToken('--uilo-z-layer-size')};
+
+export type ZLayerKey = keyof typeof Z_LAYER_BASE;
+`;
+const zLayers = await prettier.format(zLayersRaw, { ...metaConfig, parser: 'typescript' });
+
 const valueSchema = (key) => {
   const token = tokens.get(key.startsWith('--uilo-') ? key : `--uilo-${key}`);
   if (!token) return { type: ['string', 'null'] };
@@ -266,25 +292,28 @@ ${rows.join('\n')}
 if (process.argv.includes('--check')) {
   const typeCurrent = readFileSync(outUrl, 'utf8');
   const metaCurrent = readFileSync(metaUrl, 'utf8');
+  const zLayersCurrent = readFileSync(zLayersUrl, 'utf8');
   const schemaCurrent = readFileSync(schemaUrl, 'utf8');
   const docsCurrent = readFileSync(docsUrl, 'utf8');
   if (
     typeCurrent !== types ||
     metaCurrent !== metaTypes ||
+    zLayersCurrent !== zLayers ||
     schemaCurrent !== schemaText ||
     docsCurrent !== docs
   ) {
     console.error(
-      'token 类型、元数据、schema 或文档与 tokens.css 不同步；运行 pnpm generate:tokens 更新',
+      'token 类型、元数据、z-index 常量、schema 或文档与 tokens.css 不同步；运行 pnpm generate:tokens 更新',
     );
     process.exit(1);
   }
-  console.log(`token 类型、元数据、schema 与文档已同步：${keys.length} 个键`);
+  console.log(`token 类型、元数据、z-index 常量、schema 与文档已同步：${keys.length} 个键`);
   process.exit(0);
 }
 
 writeFileSync(outUrl, types);
 writeFileSync(metaUrl, metaTypes);
+writeFileSync(zLayersUrl, zLayers);
 mkdirSync(new URL('../schema/', import.meta.url), { recursive: true });
 mkdirSync(new URL('../docs/', import.meta.url), { recursive: true });
 writeFileSync(schemaUrl, schemaText);

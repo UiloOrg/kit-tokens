@@ -17,3 +17,5 @@ export {
 } from './theme';
 
 export type { BareTokenName, TokenKey, TokenName } from './token-names';
+
+export { Z_LAYER_BASE, Z_LAYER_SIZE, type ZLayerKey } from './z-layers';
