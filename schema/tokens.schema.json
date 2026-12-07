@@ -522,7 +522,7 @@
       ],
       "description": "焦点环颜色",
       "examples": [
-        "oklch(0.67 0.15 275)"
+        "oklch(0.62 0.16 275)"
       ]
     },
     "color-green-100": {

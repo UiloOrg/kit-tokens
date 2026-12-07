@@ -59,7 +59,7 @@
 | `--uilo-color-brand-800` | 品牌色 800，浅色悬停与浅底文字 | `oklch(0.46 0.13 275)` | — |
 | `--uilo-color-brand-900` | 品牌色 900，浅色按下与深色强调底 | `oklch(0.33 0.09 275)` | — |
 | `--uilo-color-code-bg` | 代码块背景 | `var(--uilo-color-black)` | — |
-| `--uilo-color-focus-ring` | 焦点环颜色 | `var(--uilo-color-brand-500)` | `var(--uilo-color-brand-400)` |
+| `--uilo-color-focus-ring` | 焦点环颜色 | `var(--uilo-color-brand-600)` | `var(--uilo-color-brand-400)` |
 | `--uilo-color-green-100` | 成功色 100，浅色成功底 | `oklch(0.95 0.052 163.051)` | — |
 | `--uilo-color-green-300` | 成功色 300，深色成功前景 | `oklch(0.845 0.143 164.978)` | — |
 | `--uilo-color-green-400` | 成功色 400，深色成功主色 | `oklch(0.765 0.177 163.223)` | — |

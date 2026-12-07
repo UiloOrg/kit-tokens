@@ -1597,7 +1597,7 @@ export const tokenMeta = [
     labelEn: 'Color Focus Ring',
     group: 'focus',
     isColor: true,
-    defaultValue: 'var(--uilo-color-brand-500)',
+    defaultValue: 'var(--uilo-color-brand-600)',
   },
   {
     name: '--uilo-focus-ring-width',

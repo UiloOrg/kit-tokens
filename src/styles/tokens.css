@@ -433,7 +433,7 @@
 
   /* Semantic: focus */
   /* 焦点环颜色 */
-  --uilo-color-focus-ring: var(--uilo-color-brand-500);
+  --uilo-color-focus-ring: var(--uilo-color-brand-600);
   /* 焦点环宽度 */
   --uilo-focus-ring-width: calc(2 * var(--uilo-unit));
   /* 焦点环与元素间距 */
