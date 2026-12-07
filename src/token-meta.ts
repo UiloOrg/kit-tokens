@@ -10,15 +10,15 @@ export type TokenGroupKey =
   | 'amber'
   | 'red'
   | 'space'
+  | 'border'
+  | 'density'
   | 'radius'
   | 'typography'
   | 'icon'
-  | 'density'
   | 'shadow'
   | 'motion'
   | 'text'
   | 'background'
-  | 'border'
   | 'scrollbar'
   | 'component'
   | 'action'
@@ -443,7 +443,7 @@ export const tokenMeta = [
     labelEn: 'Space 1',
     group: 'space',
     isColor: false,
-    defaultValue: '4px',
+    defaultValue: 'calc(4 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-2',
@@ -451,7 +451,7 @@ export const tokenMeta = [
     labelEn: 'Space 2',
     group: 'space',
     isColor: false,
-    defaultValue: '8px',
+    defaultValue: 'calc(8 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-3',
@@ -459,7 +459,7 @@ export const tokenMeta = [
     labelEn: 'Space 3',
     group: 'space',
     isColor: false,
-    defaultValue: '12px',
+    defaultValue: 'calc(12 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-4',
@@ -467,7 +467,7 @@ export const tokenMeta = [
     labelEn: 'Space 4',
     group: 'space',
     isColor: false,
-    defaultValue: '16px',
+    defaultValue: 'calc(16 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-6',
@@ -475,7 +475,7 @@ export const tokenMeta = [
     labelEn: 'Space 6',
     group: 'space',
     isColor: false,
-    defaultValue: '24px',
+    defaultValue: 'calc(24 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-8',
@@ -483,7 +483,7 @@ export const tokenMeta = [
     labelEn: 'Space 8',
     group: 'space',
     isColor: false,
-    defaultValue: '32px',
+    defaultValue: 'calc(32 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-10',
@@ -491,7 +491,7 @@ export const tokenMeta = [
     labelEn: 'Space 10',
     group: 'space',
     isColor: false,
-    defaultValue: '40px',
+    defaultValue: 'calc(40 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-12',
@@ -499,7 +499,7 @@ export const tokenMeta = [
     labelEn: 'Space 12',
     group: 'space',
     isColor: false,
-    defaultValue: '48px',
+    defaultValue: 'calc(48 * var(--uilo-unit))',
   },
   {
     name: '--uilo-space-16',
@@ -507,7 +507,335 @@ export const tokenMeta = [
     labelEn: 'Space 16',
     group: 'space',
     isColor: false,
-    defaultValue: '64px',
+    defaultValue: 'calc(64 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-border-width-hairline',
+    labelZh: '基础边框宽度，1px 描边',
+    labelEn: 'Border Width Hairline',
+    group: 'border',
+    isColor: false,
+    defaultValue: '1px',
+  },
+  {
+    name: '--uilo-border-width-medium',
+    labelZh: '中等边框宽度，1.5px 勾选与细线',
+    labelEn: 'Border Width Medium',
+    group: 'border',
+    isColor: false,
+    defaultValue: '1.5px',
+  },
+  {
+    name: '--uilo-border-width-strong',
+    labelZh: '强调边框宽度，2px 选中与描边',
+    labelEn: 'Border Width Strong',
+    group: 'border',
+    isColor: false,
+    defaultValue: '2px',
+  },
+  {
+    name: '--uilo-border-width-heavy',
+    labelZh: '粗边框宽度，3px 图形描边',
+    labelEn: 'Border Width Heavy',
+    group: 'border',
+    isColor: false,
+    defaultValue: '3px',
+  },
+  {
+    name: '--uilo-pixel-offset',
+    labelZh: '1px 像素对齐偏移，用于负边距与位置微调',
+    labelEn: 'Pixel Offset',
+    group: 'border',
+    isColor: false,
+    defaultValue: '1px',
+  },
+  {
+    name: '--uilo-unit',
+    labelZh: '设计像素单位：桌面 1px，触屏为 rem 基准',
+    labelEn: 'Unit',
+    group: 'density',
+    isColor: false,
+    defaultValue: '1px',
+  },
+  {
+    name: '--uilo-size-1',
+    labelZh: '组件内在尺寸档位：桌面为设计 px，触屏按单位换算为 rem',
+    labelEn: 'Size 1',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(1 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-1-5',
+    labelZh: '尺寸 1.5',
+    labelEn: 'Size 1 5',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(1.5 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-2',
+    labelZh: '尺寸 2',
+    labelEn: 'Size 2',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(2 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-3',
+    labelZh: '尺寸 3',
+    labelEn: 'Size 3',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(3 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-4',
+    labelZh: '尺寸 4',
+    labelEn: 'Size 4',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(4 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-6',
+    labelZh: '尺寸 6',
+    labelEn: 'Size 6',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(6 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-8',
+    labelZh: '尺寸 8',
+    labelEn: 'Size 8',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(8 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-10',
+    labelZh: '尺寸 10',
+    labelEn: 'Size 10',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(10 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-12',
+    labelZh: '尺寸 12',
+    labelEn: 'Size 12',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(12 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-14',
+    labelZh: '尺寸 14',
+    labelEn: 'Size 14',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(14 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-16',
+    labelZh: '尺寸 16',
+    labelEn: 'Size 16',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(16 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-18',
+    labelZh: '尺寸 18',
+    labelEn: 'Size 18',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(18 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-20',
+    labelZh: '尺寸 20',
+    labelEn: 'Size 20',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(20 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-22',
+    labelZh: '尺寸 22',
+    labelEn: 'Size 22',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(22 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-24',
+    labelZh: '尺寸 24',
+    labelEn: 'Size 24',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(24 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-26',
+    labelZh: '尺寸 26',
+    labelEn: 'Size 26',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(26 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-28',
+    labelZh: '尺寸 28',
+    labelEn: 'Size 28',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(28 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-32',
+    labelZh: '尺寸 32',
+    labelEn: 'Size 32',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(32 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-34',
+    labelZh: '尺寸 34',
+    labelEn: 'Size 34',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(34 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-40',
+    labelZh: '尺寸 40',
+    labelEn: 'Size 40',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(40 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-44',
+    labelZh: '尺寸 44',
+    labelEn: 'Size 44',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(44 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-48',
+    labelZh: '尺寸 48',
+    labelEn: 'Size 48',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(48 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-72',
+    labelZh: '尺寸 72',
+    labelEn: 'Size 72',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(72 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-96',
+    labelZh: '尺寸 96',
+    labelEn: 'Size 96',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(96 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-120',
+    labelZh: '尺寸 120',
+    labelEn: 'Size 120',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(120 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-132',
+    labelZh: '尺寸 132',
+    labelEn: 'Size 132',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(132 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-160',
+    labelZh: '尺寸 160',
+    labelEn: 'Size 160',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(160 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-220',
+    labelZh: '尺寸 220',
+    labelEn: 'Size 220',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(220 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-240',
+    labelZh: '尺寸 240',
+    labelEn: 'Size 240',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(240 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-280',
+    labelZh: '尺寸 280',
+    labelEn: 'Size 280',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(280 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-320',
+    labelZh: '尺寸 320',
+    labelEn: 'Size 320',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(320 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-360',
+    labelZh: '尺寸 360',
+    labelEn: 'Size 360',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(360 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-420',
+    labelZh: '尺寸 420',
+    labelEn: 'Size 420',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(420 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-480',
+    labelZh: '尺寸 480',
+    labelEn: 'Size 480',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(480 * var(--uilo-unit))',
+  },
+  {
+    name: '--uilo-size-640',
+    labelZh: '尺寸 640',
+    labelEn: 'Size 640',
+    group: 'density',
+    isColor: false,
+    defaultValue: 'calc(640 * var(--uilo-unit))',
   },
   {
     name: '--uilo-radius-xs',
@@ -515,7 +843,7 @@ export const tokenMeta = [
     labelEn: 'Radius Xs',
     group: 'radius',
     isColor: false,
-    defaultValue: '4px',
+    defaultValue: 'calc(4 * var(--uilo-unit))',
   },
   {
     name: '--uilo-radius-sm',
@@ -523,7 +851,7 @@ export const tokenMeta = [
     labelEn: 'Radius Sm',
     group: 'radius',
     isColor: false,
-    defaultValue: '6px',
+    defaultValue: 'calc(6 * var(--uilo-unit))',
   },
   {
     name: '--uilo-radius-md',
@@ -531,7 +859,7 @@ export const tokenMeta = [
     labelEn: 'Radius Md',
     group: 'radius',
     isColor: false,
-    defaultValue: '8px',
+    defaultValue: 'calc(8 * var(--uilo-unit))',
   },
   {
     name: '--uilo-radius-lg',
@@ -539,7 +867,7 @@ export const tokenMeta = [
     labelEn: 'Radius Lg',
     group: 'radius',
     isColor: false,
-    defaultValue: '10px',
+    defaultValue: 'calc(10 * var(--uilo-unit))',
   },
   {
     name: '--uilo-radius-xl',
@@ -547,7 +875,7 @@ export const tokenMeta = [
     labelEn: 'Radius Xl',
     group: 'radius',
     isColor: false,
-    defaultValue: '14px',
+    defaultValue: 'calc(14 * var(--uilo-unit))',
   },
   {
     name: '--uilo-radius-full',
@@ -580,7 +908,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 12',
     group: 'typography',
     isColor: false,
-    defaultValue: '12px',
+    defaultValue: 'calc(12 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-13',
@@ -588,7 +916,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 13',
     group: 'typography',
     isColor: false,
-    defaultValue: '13px',
+    defaultValue: 'calc(13 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-14',
@@ -596,7 +924,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 14',
     group: 'typography',
     isColor: false,
-    defaultValue: '14px',
+    defaultValue: 'calc(14 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-16',
@@ -604,7 +932,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 16',
     group: 'typography',
     isColor: false,
-    defaultValue: '16px',
+    defaultValue: 'calc(16 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-18',
@@ -612,7 +940,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 18',
     group: 'typography',
     isColor: false,
-    defaultValue: '18px',
+    defaultValue: 'calc(18 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-20',
@@ -620,7 +948,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 20',
     group: 'typography',
     isColor: false,
-    defaultValue: '20px',
+    defaultValue: 'calc(20 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-24',
@@ -628,7 +956,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 24',
     group: 'typography',
     isColor: false,
-    defaultValue: '24px',
+    defaultValue: 'calc(24 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-32',
@@ -636,7 +964,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 32',
     group: 'typography',
     isColor: false,
-    defaultValue: '32px',
+    defaultValue: 'calc(32 * var(--uilo-unit))',
   },
   {
     name: '--uilo-font-size-body',
@@ -756,7 +1084,7 @@ export const tokenMeta = [
     labelEn: 'Icon Size 16',
     group: 'icon',
     isColor: false,
-    defaultValue: '16px',
+    defaultValue: 'calc(16 * var(--uilo-unit))',
   },
   {
     name: '--uilo-icon-size-20',
@@ -764,7 +1092,7 @@ export const tokenMeta = [
     labelEn: 'Icon Size 20',
     group: 'icon',
     isColor: false,
-    defaultValue: '20px',
+    defaultValue: 'calc(20 * var(--uilo-unit))',
   },
   {
     name: '--uilo-icon-size-24',
@@ -772,7 +1100,7 @@ export const tokenMeta = [
     labelEn: 'Icon Size 24',
     group: 'icon',
     isColor: false,
-    defaultValue: '24px',
+    defaultValue: 'calc(24 * var(--uilo-unit))',
   },
   {
     name: '--uilo-control-height-sm',
@@ -780,7 +1108,7 @@ export const tokenMeta = [
     labelEn: 'Control Height Sm',
     group: 'density',
     isColor: false,
-    defaultValue: '30px',
+    defaultValue: 'calc(30 * var(--uilo-unit))',
   },
   {
     name: '--uilo-control-height-md',
@@ -788,7 +1116,7 @@ export const tokenMeta = [
     labelEn: 'Control Height Md',
     group: 'density',
     isColor: false,
-    defaultValue: '34px',
+    defaultValue: 'calc(34 * var(--uilo-unit))',
   },
   {
     name: '--uilo-control-height-lg',
@@ -796,7 +1124,7 @@ export const tokenMeta = [
     labelEn: 'Control Height Lg',
     group: 'density',
     isColor: false,
-    defaultValue: '38px',
+    defaultValue: 'calc(38 * var(--uilo-unit))',
   },
   {
     name: '--uilo-control-height-touch',
@@ -804,7 +1132,7 @@ export const tokenMeta = [
     labelEn: 'Control Height Touch',
     group: 'density',
     isColor: false,
-    defaultValue: '44px',
+    defaultValue: 'calc(44 * var(--uilo-unit))',
   },
   {
     name: '--uilo-control-height-touch-min',
@@ -812,7 +1140,7 @@ export const tokenMeta = [
     labelEn: 'Control Height Touch Min',
     group: 'density',
     isColor: false,
-    defaultValue: '0px',
+    defaultValue: 'calc(0 * var(--uilo-unit))',
   },
   {
     name: '--uilo-row-height-compact',
@@ -820,7 +1148,7 @@ export const tokenMeta = [
     labelEn: 'Row Height Compact',
     group: 'density',
     isColor: false,
-    defaultValue: '36px',
+    defaultValue: 'calc(36 * var(--uilo-unit))',
   },
   {
     name: '--uilo-row-height-default',
@@ -828,7 +1156,7 @@ export const tokenMeta = [
     labelEn: 'Row Height Default',
     group: 'density',
     isColor: false,
-    defaultValue: '40px',
+    defaultValue: 'calc(40 * var(--uilo-unit))',
   },
   {
     name: '--uilo-shadow-sm',
@@ -1277,7 +1605,7 @@ export const tokenMeta = [
     labelEn: 'Focus Ring Width',
     group: 'focus',
     isColor: false,
-    defaultValue: '2px',
+    defaultValue: 'calc(2 * var(--uilo-unit))',
   },
   {
     name: '--uilo-focus-ring-offset',
@@ -1285,7 +1613,7 @@ export const tokenMeta = [
     labelEn: 'Focus Ring Offset',
     group: 'focus',
     isColor: false,
-    defaultValue: '2px',
+    defaultValue: 'calc(2 * var(--uilo-unit))',
   },
   {
     name: '--uilo-color-media-backdrop',
@@ -1365,7 +1693,7 @@ export const tokenMeta = [
     labelEn: 'Media Control Size',
     group: 'media',
     isColor: false,
-    defaultValue: '40px',
+    defaultValue: 'calc(40 * var(--uilo-unit))',
   },
   {
     name: '--uilo-media-control-size-sm',
@@ -1373,7 +1701,7 @@ export const tokenMeta = [
     labelEn: 'Media Control Size Sm',
     group: 'media',
     isColor: false,
-    defaultValue: '36px',
+    defaultValue: 'calc(36 * var(--uilo-unit))',
   },
   {
     name: '--uilo-media-dot-size',
@@ -1381,7 +1709,7 @@ export const tokenMeta = [
     labelEn: 'Media Dot Size',
     group: 'media',
     isColor: false,
-    defaultValue: '6px',
+    defaultValue: 'calc(6 * var(--uilo-unit))',
   },
   {
     name: '--uilo-media-image-max-width',
@@ -1389,7 +1717,7 @@ export const tokenMeta = [
     labelEn: 'Media Image Max Width',
     group: 'media',
     isColor: false,
-    defaultValue: '1280px',
+    defaultValue: 'calc(1280 * var(--uilo-unit))',
   },
   {
     name: '--uilo-popup-width-sm',
@@ -1397,7 +1725,7 @@ export const tokenMeta = [
     labelEn: 'Popup Width Sm',
     group: 'component',
     isColor: false,
-    defaultValue: '360px',
+    defaultValue: 'calc(360 * var(--uilo-unit))',
   },
   {
     name: '--uilo-popup-width-md',
@@ -1405,7 +1733,7 @@ export const tokenMeta = [
     labelEn: 'Popup Width Md',
     group: 'component',
     isColor: false,
-    defaultValue: '480px',
+    defaultValue: 'calc(480 * var(--uilo-unit))',
   },
   {
     name: '--uilo-popup-width-lg',
@@ -1413,7 +1741,7 @@ export const tokenMeta = [
     labelEn: 'Popup Width Lg',
     group: 'component',
     isColor: false,
-    defaultValue: '640px',
+    defaultValue: 'calc(640 * var(--uilo-unit))',
   },
   {
     name: '--uilo-app-header-height',
@@ -1421,7 +1749,7 @@ export const tokenMeta = [
     labelEn: 'App Header Height',
     group: 'component',
     isColor: false,
-    defaultValue: '60px',
+    defaultValue: 'calc(60 * var(--uilo-unit))',
   },
   {
     name: '--uilo-app-footer-height',
@@ -1429,7 +1757,7 @@ export const tokenMeta = [
     labelEn: 'App Footer Height',
     group: 'component',
     isColor: false,
-    defaultValue: '60px',
+    defaultValue: 'calc(60 * var(--uilo-unit))',
   },
   {
     name: '--uilo-app-aside-width',
@@ -1437,7 +1765,7 @@ export const tokenMeta = [
     labelEn: 'App Aside Width',
     group: 'component',
     isColor: false,
-    defaultValue: '300px',
+    defaultValue: 'calc(300 * var(--uilo-unit))',
   },
   {
     name: '--uilo-app-aside-collapsed-width',
@@ -1445,7 +1773,7 @@ export const tokenMeta = [
     labelEn: 'App Aside Collapsed Width',
     group: 'component',
     isColor: false,
-    defaultValue: '64px',
+    defaultValue: 'calc(64 * var(--uilo-unit))',
   },
   {
     name: '--uilo-drawer-width-sm',
@@ -1453,7 +1781,7 @@ export const tokenMeta = [
     labelEn: 'Drawer Width Sm',
     group: 'component',
     isColor: false,
-    defaultValue: '320px',
+    defaultValue: 'calc(320 * var(--uilo-unit))',
   },
   {
     name: '--uilo-drawer-width-md',
@@ -1461,7 +1789,7 @@ export const tokenMeta = [
     labelEn: 'Drawer Width Md',
     group: 'component',
     isColor: false,
-    defaultValue: '420px',
+    defaultValue: 'calc(420 * var(--uilo-unit))',
   },
   {
     name: '--uilo-drawer-width-lg',
@@ -1469,7 +1797,7 @@ export const tokenMeta = [
     labelEn: 'Drawer Width Lg',
     group: 'component',
     isColor: false,
-    defaultValue: '560px',
+    defaultValue: 'calc(560 * var(--uilo-unit))',
   },
   {
     name: '--uilo-drawer-height-sm',
@@ -1477,7 +1805,7 @@ export const tokenMeta = [
     labelEn: 'Drawer Height Sm',
     group: 'component',
     isColor: false,
-    defaultValue: '240px',
+    defaultValue: 'calc(240 * var(--uilo-unit))',
   },
   {
     name: '--uilo-drawer-height-md',
@@ -1485,7 +1813,7 @@ export const tokenMeta = [
     labelEn: 'Drawer Height Md',
     group: 'component',
     isColor: false,
-    defaultValue: '320px',
+    defaultValue: 'calc(320 * var(--uilo-unit))',
   },
   {
     name: '--uilo-drawer-height-lg',
@@ -1493,7 +1821,7 @@ export const tokenMeta = [
     labelEn: 'Drawer Height Lg',
     group: 'component',
     isColor: false,
-    defaultValue: '400px',
+    defaultValue: 'calc(400 * var(--uilo-unit))',
   },
   {
     name: '--uilo-safe-area-bottom',

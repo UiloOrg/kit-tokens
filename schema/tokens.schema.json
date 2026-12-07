@@ -12,7 +12,7 @@
       ],
       "description": "侧栏折叠宽度",
       "examples": [
-        "64px"
+        "calc(64 * var(--uilo-unit))"
       ]
     },
     "app-aside-width": {
@@ -22,7 +22,7 @@
       ],
       "description": "侧栏宽度",
       "examples": [
-        "300px"
+        "calc(300 * var(--uilo-unit))"
       ]
     },
     "app-footer-height": {
@@ -32,7 +32,7 @@
       ],
       "description": "页脚高度",
       "examples": [
-        "60px"
+        "calc(60 * var(--uilo-unit))"
       ]
     },
     "app-header-height": {
@@ -42,7 +42,47 @@
       ],
       "description": "页头高度",
       "examples": [
-        "60px"
+        "calc(60 * var(--uilo-unit))"
+      ]
+    },
+    "border-width-hairline": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "基础边框宽度，1px 描边",
+      "examples": [
+        "1px"
+      ]
+    },
+    "border-width-heavy": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "粗边框宽度，3px 图形描边",
+      "examples": [
+        "3px"
+      ]
+    },
+    "border-width-medium": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "中等边框宽度，1.5px 勾选与细线",
+      "examples": [
+        "1.5px"
+      ]
+    },
+    "border-width-strong": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "强调边框宽度，2px 选中与描边",
+      "examples": [
+        "2px"
       ]
     },
     "color-action-primary": {
@@ -1042,7 +1082,7 @@
       ],
       "description": "大控件高度，38px",
       "examples": [
-        "38px"
+        "calc(38 * var(--uilo-unit))"
       ]
     },
     "control-height-md": {
@@ -1052,7 +1092,7 @@
       ],
       "description": "中控件高度，34px（默认）",
       "examples": [
-        "34px"
+        "calc(34 * var(--uilo-unit))"
       ]
     },
     "control-height-sm": {
@@ -1062,7 +1102,7 @@
       ],
       "description": "小控件高度，30px",
       "examples": [
-        "30px"
+        "calc(30 * var(--uilo-unit))"
       ]
     },
     "control-height-touch": {
@@ -1072,7 +1112,7 @@
       ],
       "description": "触控最小高度，44px",
       "examples": [
-        "44px"
+        "calc(44 * var(--uilo-unit))"
       ]
     },
     "control-height-touch-min": {
@@ -1082,7 +1122,7 @@
       ],
       "description": "触控最小热区：桌面为 0，触屏提升到 44px",
       "examples": [
-        "0px"
+        "calc(0 * var(--uilo-unit))"
       ]
     },
     "drawer-height-lg": {
@@ -1092,7 +1132,7 @@
       ],
       "description": "抽屉大号高度（上下方向）",
       "examples": [
-        "400px"
+        "calc(400 * var(--uilo-unit))"
       ]
     },
     "drawer-height-md": {
@@ -1102,7 +1142,7 @@
       ],
       "description": "抽屉中号高度（上下方向）",
       "examples": [
-        "320px"
+        "calc(320 * var(--uilo-unit))"
       ]
     },
     "drawer-height-sm": {
@@ -1112,7 +1152,7 @@
       ],
       "description": "抽屉小号高度（上下方向）",
       "examples": [
-        "240px"
+        "calc(240 * var(--uilo-unit))"
       ]
     },
     "drawer-width-lg": {
@@ -1122,7 +1162,7 @@
       ],
       "description": "抽屉大号宽度",
       "examples": [
-        "560px"
+        "calc(560 * var(--uilo-unit))"
       ]
     },
     "drawer-width-md": {
@@ -1132,7 +1172,7 @@
       ],
       "description": "抽屉中号宽度",
       "examples": [
-        "420px"
+        "calc(420 * var(--uilo-unit))"
       ]
     },
     "drawer-width-sm": {
@@ -1142,7 +1182,7 @@
       ],
       "description": "抽屉小号宽度",
       "examples": [
-        "320px"
+        "calc(320 * var(--uilo-unit))"
       ]
     },
     "duration-fast": {
@@ -1192,7 +1232,7 @@
       ],
       "description": "焦点环与元素间距",
       "examples": [
-        "2px"
+        "calc(2 * var(--uilo-unit))"
       ]
     },
     "focus-ring-width": {
@@ -1202,7 +1242,7 @@
       ],
       "description": "焦点环宽度",
       "examples": [
-        "2px"
+        "calc(2 * var(--uilo-unit))"
       ]
     },
     "font-mono": {
@@ -1232,7 +1272,7 @@
       ],
       "description": "字号 12px，辅助说明",
       "examples": [
-        "12px"
+        "calc(12 * var(--uilo-unit))"
       ]
     },
     "font-size-13": {
@@ -1242,7 +1282,7 @@
       ],
       "description": "字号 13px，默认正文",
       "examples": [
-        "13px"
+        "calc(13 * var(--uilo-unit))"
       ]
     },
     "font-size-14": {
@@ -1252,7 +1292,7 @@
       ],
       "description": "字号 14px，舒适正文",
       "examples": [
-        "14px"
+        "calc(14 * var(--uilo-unit))"
       ]
     },
     "font-size-16": {
@@ -1262,7 +1302,7 @@
       ],
       "description": "字号 16px，移动端输入最小字号",
       "examples": [
-        "16px"
+        "calc(16 * var(--uilo-unit))"
       ]
     },
     "font-size-18": {
@@ -1272,7 +1312,7 @@
       ],
       "description": "字号 18px，小标题",
       "examples": [
-        "18px"
+        "calc(18 * var(--uilo-unit))"
       ]
     },
     "font-size-20": {
@@ -1282,7 +1322,7 @@
       ],
       "description": "字号 20px，区块标题",
       "examples": [
-        "20px"
+        "calc(20 * var(--uilo-unit))"
       ]
     },
     "font-size-24": {
@@ -1292,7 +1332,7 @@
       ],
       "description": "字号 24px，页面标题",
       "examples": [
-        "24px"
+        "calc(24 * var(--uilo-unit))"
       ]
     },
     "font-size-32": {
@@ -1302,7 +1342,7 @@
       ],
       "description": "字号 32px，大号展示标题",
       "examples": [
-        "32px"
+        "calc(32 * var(--uilo-unit))"
       ]
     },
     "font-size-body": {
@@ -1312,7 +1352,7 @@
       ],
       "description": "正文默认字号，引用 13px",
       "examples": [
-        "13px"
+        "calc(13 * var(--uilo-unit))"
       ]
     },
     "font-size-input-lg": {
@@ -1322,7 +1362,7 @@
       ],
       "description": "输入控件大号字号：桌面 14px，触屏 16px",
       "examples": [
-        "14px"
+        "calc(14 * var(--uilo-unit))"
       ]
     },
     "font-size-input-md": {
@@ -1332,7 +1372,7 @@
       ],
       "description": "输入控件中号字号：桌面 13px，触屏 16px",
       "examples": [
-        "13px"
+        "calc(13 * var(--uilo-unit))"
       ]
     },
     "font-size-input-sm": {
@@ -1342,7 +1382,7 @@
       ],
       "description": "输入控件小号字号：桌面 12px，触屏 16px",
       "examples": [
-        "12px"
+        "calc(12 * var(--uilo-unit))"
       ]
     },
     "font-weight-medium": {
@@ -1392,7 +1432,7 @@
       ],
       "description": "小图标尺寸，16px",
       "examples": [
-        "16px"
+        "calc(16 * var(--uilo-unit))"
       ]
     },
     "icon-size-20": {
@@ -1402,7 +1442,7 @@
       ],
       "description": "默认图标尺寸，20px",
       "examples": [
-        "20px"
+        "calc(20 * var(--uilo-unit))"
       ]
     },
     "icon-size-24": {
@@ -1412,7 +1452,7 @@
       ],
       "description": "大图标尺寸，24px",
       "examples": [
-        "24px"
+        "calc(24 * var(--uilo-unit))"
       ]
     },
     "letter-spacing-tight": {
@@ -1492,7 +1532,7 @@
       ],
       "description": "媒体工具条按钮尺寸",
       "examples": [
-        "40px"
+        "calc(40 * var(--uilo-unit))"
       ]
     },
     "media-control-size-sm": {
@@ -1502,7 +1542,7 @@
       ],
       "description": "媒体工具条按钮小屏尺寸",
       "examples": [
-        "36px"
+        "calc(36 * var(--uilo-unit))"
       ]
     },
     "media-dot-size": {
@@ -1512,7 +1552,7 @@
       ],
       "description": "媒体指示点尺寸",
       "examples": [
-        "6px"
+        "calc(6 * var(--uilo-unit))"
       ]
     },
     "media-image-max-width": {
@@ -1522,7 +1562,17 @@
       ],
       "description": "媒体图片最大展示宽度",
       "examples": [
-        "1280px"
+        "calc(1280 * var(--uilo-unit))"
+      ]
+    },
+    "pixel-offset": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "1px 像素对齐偏移，用于负边距与位置微调",
+      "examples": [
+        "1px"
       ]
     },
     "popup-width-lg": {
@@ -1532,7 +1582,7 @@
       ],
       "description": "浮层大号宽度",
       "examples": [
-        "640px"
+        "calc(640 * var(--uilo-unit))"
       ]
     },
     "popup-width-md": {
@@ -1542,7 +1592,7 @@
       ],
       "description": "浮层中号宽度",
       "examples": [
-        "480px"
+        "calc(480 * var(--uilo-unit))"
       ]
     },
     "popup-width-sm": {
@@ -1552,7 +1602,7 @@
       ],
       "description": "浮层小号宽度",
       "examples": [
-        "360px"
+        "calc(360 * var(--uilo-unit))"
       ]
     },
     "radius-full": {
@@ -1572,7 +1622,7 @@
       ],
       "description": "大圆角，10px",
       "examples": [
-        "10px"
+        "calc(10 * var(--uilo-unit))"
       ]
     },
     "radius-md": {
@@ -1582,7 +1632,7 @@
       ],
       "description": "中圆角，8px",
       "examples": [
-        "8px"
+        "calc(8 * var(--uilo-unit))"
       ]
     },
     "radius-sm": {
@@ -1592,7 +1642,7 @@
       ],
       "description": "小圆角，6px",
       "examples": [
-        "6px"
+        "calc(6 * var(--uilo-unit))"
       ]
     },
     "radius-xl": {
@@ -1602,7 +1652,7 @@
       ],
       "description": "超大圆角，14px",
       "examples": [
-        "14px"
+        "calc(14 * var(--uilo-unit))"
       ]
     },
     "radius-xs": {
@@ -1612,7 +1662,7 @@
       ],
       "description": "微圆角，4px，复选框等小控件",
       "examples": [
-        "4px"
+        "calc(4 * var(--uilo-unit))"
       ]
     },
     "row-height-compact": {
@@ -1622,7 +1672,7 @@
       ],
       "description": "紧凑表格行高，36px",
       "examples": [
-        "36px"
+        "calc(36 * var(--uilo-unit))"
       ]
     },
     "row-height-default": {
@@ -1632,7 +1682,7 @@
       ],
       "description": "默认表格行高，40px",
       "examples": [
-        "40px"
+        "calc(40 * var(--uilo-unit))"
       ]
     },
     "safe-area-bottom": {
@@ -1672,7 +1722,7 @@
       ],
       "description": "滚动条宽高",
       "examples": [
-        "8px"
+        "calc(8 * var(--uilo-unit))"
       ]
     },
     "shadow-lg": {
@@ -1705,6 +1755,356 @@
         "0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08)"
       ]
     },
+    "size-1": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "组件内在尺寸档位：桌面为设计 px，触屏按单位换算为 rem",
+      "examples": [
+        "calc(1 * var(--uilo-unit))"
+      ]
+    },
+    "size-1-5": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 1.5",
+      "examples": [
+        "calc(1.5 * var(--uilo-unit))"
+      ]
+    },
+    "size-10": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 10",
+      "examples": [
+        "calc(10 * var(--uilo-unit))"
+      ]
+    },
+    "size-12": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 12",
+      "examples": [
+        "calc(12 * var(--uilo-unit))"
+      ]
+    },
+    "size-120": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 120",
+      "examples": [
+        "calc(120 * var(--uilo-unit))"
+      ]
+    },
+    "size-132": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 132",
+      "examples": [
+        "calc(132 * var(--uilo-unit))"
+      ]
+    },
+    "size-14": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 14",
+      "examples": [
+        "calc(14 * var(--uilo-unit))"
+      ]
+    },
+    "size-16": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 16",
+      "examples": [
+        "calc(16 * var(--uilo-unit))"
+      ]
+    },
+    "size-160": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 160",
+      "examples": [
+        "calc(160 * var(--uilo-unit))"
+      ]
+    },
+    "size-18": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 18",
+      "examples": [
+        "calc(18 * var(--uilo-unit))"
+      ]
+    },
+    "size-2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 2",
+      "examples": [
+        "calc(2 * var(--uilo-unit))"
+      ]
+    },
+    "size-20": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 20",
+      "examples": [
+        "calc(20 * var(--uilo-unit))"
+      ]
+    },
+    "size-22": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 22",
+      "examples": [
+        "calc(22 * var(--uilo-unit))"
+      ]
+    },
+    "size-220": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 220",
+      "examples": [
+        "calc(220 * var(--uilo-unit))"
+      ]
+    },
+    "size-24": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 24",
+      "examples": [
+        "calc(24 * var(--uilo-unit))"
+      ]
+    },
+    "size-240": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 240",
+      "examples": [
+        "calc(240 * var(--uilo-unit))"
+      ]
+    },
+    "size-26": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 26",
+      "examples": [
+        "calc(26 * var(--uilo-unit))"
+      ]
+    },
+    "size-28": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 28",
+      "examples": [
+        "calc(28 * var(--uilo-unit))"
+      ]
+    },
+    "size-280": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 280",
+      "examples": [
+        "calc(280 * var(--uilo-unit))"
+      ]
+    },
+    "size-3": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 3",
+      "examples": [
+        "calc(3 * var(--uilo-unit))"
+      ]
+    },
+    "size-32": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 32",
+      "examples": [
+        "calc(32 * var(--uilo-unit))"
+      ]
+    },
+    "size-320": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 320",
+      "examples": [
+        "calc(320 * var(--uilo-unit))"
+      ]
+    },
+    "size-34": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 34",
+      "examples": [
+        "calc(34 * var(--uilo-unit))"
+      ]
+    },
+    "size-360": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 360",
+      "examples": [
+        "calc(360 * var(--uilo-unit))"
+      ]
+    },
+    "size-4": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 4",
+      "examples": [
+        "calc(4 * var(--uilo-unit))"
+      ]
+    },
+    "size-40": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 40",
+      "examples": [
+        "calc(40 * var(--uilo-unit))"
+      ]
+    },
+    "size-420": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 420",
+      "examples": [
+        "calc(420 * var(--uilo-unit))"
+      ]
+    },
+    "size-44": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 44",
+      "examples": [
+        "calc(44 * var(--uilo-unit))"
+      ]
+    },
+    "size-48": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 48",
+      "examples": [
+        "calc(48 * var(--uilo-unit))"
+      ]
+    },
+    "size-480": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 480",
+      "examples": [
+        "calc(480 * var(--uilo-unit))"
+      ]
+    },
+    "size-6": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 6",
+      "examples": [
+        "calc(6 * var(--uilo-unit))"
+      ]
+    },
+    "size-640": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 640",
+      "examples": [
+        "calc(640 * var(--uilo-unit))"
+      ]
+    },
+    "size-72": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 72",
+      "examples": [
+        "calc(72 * var(--uilo-unit))"
+      ]
+    },
+    "size-8": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 8",
+      "examples": [
+        "calc(8 * var(--uilo-unit))"
+      ]
+    },
+    "size-96": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "尺寸 96",
+      "examples": [
+        "calc(96 * var(--uilo-unit))"
+      ]
+    },
     "space-1": {
       "type": [
         "string",
@@ -1712,7 +2112,7 @@
       ],
       "description": "间距 1 档，4px",
       "examples": [
-        "4px"
+        "calc(4 * var(--uilo-unit))"
       ]
     },
     "space-10": {
@@ -1722,7 +2122,7 @@
       ],
       "description": "间距 10 档，40px",
       "examples": [
-        "40px"
+        "calc(40 * var(--uilo-unit))"
       ]
     },
     "space-12": {
@@ -1732,7 +2132,7 @@
       ],
       "description": "间距 12 档，48px",
       "examples": [
-        "48px"
+        "calc(48 * var(--uilo-unit))"
       ]
     },
     "space-16": {
@@ -1742,7 +2142,7 @@
       ],
       "description": "间距 16 档，64px",
       "examples": [
-        "64px"
+        "calc(64 * var(--uilo-unit))"
       ]
     },
     "space-2": {
@@ -1752,7 +2152,7 @@
       ],
       "description": "间距 2 档，8px",
       "examples": [
-        "8px"
+        "calc(8 * var(--uilo-unit))"
       ]
     },
     "space-3": {
@@ -1762,7 +2162,7 @@
       ],
       "description": "间距 3 档，12px",
       "examples": [
-        "12px"
+        "calc(12 * var(--uilo-unit))"
       ]
     },
     "space-4": {
@@ -1772,7 +2172,7 @@
       ],
       "description": "间距 4 档，16px",
       "examples": [
-        "16px"
+        "calc(16 * var(--uilo-unit))"
       ]
     },
     "space-6": {
@@ -1782,7 +2182,7 @@
       ],
       "description": "间距 6 档，24px",
       "examples": [
-        "24px"
+        "calc(24 * var(--uilo-unit))"
       ]
     },
     "space-8": {
@@ -1792,7 +2192,17 @@
       ],
       "description": "间距 8 档，32px",
       "examples": [
-        "32px"
+        "calc(32 * var(--uilo-unit))"
+      ]
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "设计像素单位：桌面 1px，触屏为 rem 基准",
+      "examples": [
+        "1px"
       ]
     },
     "z-base": {

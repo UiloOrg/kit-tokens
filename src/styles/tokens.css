@@ -108,35 +108,118 @@
 
   /* Primitive: spacing (4px base) */
   /* 间距 1 档，4px */
-  --uilo-space-1: 4px;
+  --uilo-space-1: calc(4 * var(--uilo-unit));
   /* 间距 2 档，8px */
-  --uilo-space-2: 8px;
+  --uilo-space-2: calc(8 * var(--uilo-unit));
   /* 间距 3 档，12px */
-  --uilo-space-3: 12px;
+  --uilo-space-3: calc(12 * var(--uilo-unit));
   /* 间距 4 档，16px */
-  --uilo-space-4: 16px;
+  --uilo-space-4: calc(16 * var(--uilo-unit));
   /* 间距 6 档，24px */
-  --uilo-space-6: 24px;
+  --uilo-space-6: calc(24 * var(--uilo-unit));
   /* 间距 8 档，32px */
-  --uilo-space-8: 32px;
+  --uilo-space-8: calc(32 * var(--uilo-unit));
   /* 间距 10 档，40px */
-  --uilo-space-10: 40px;
+  --uilo-space-10: calc(40 * var(--uilo-unit));
   /* 间距 12 档，48px */
-  --uilo-space-12: 48px;
+  --uilo-space-12: calc(48 * var(--uilo-unit));
   /* 间距 16 档，64px */
-  --uilo-space-16: 64px;
+  --uilo-space-16: calc(64 * var(--uilo-unit));
+
+  /* 基础边框宽度，1px 描边 */
+  --uilo-border-width-hairline: 1px;
+  /* 中等边框宽度，1.5px 勾选与细线 */
+  --uilo-border-width-medium: 1.5px;
+  /* 强调边框宽度，2px 选中与描边 */
+  --uilo-border-width-strong: 2px;
+  /* 粗边框宽度，3px 图形描边 */
+  --uilo-border-width-heavy: 3px;
+  /* 1px 像素对齐偏移，用于负边距与位置微调 */
+  --uilo-pixel-offset: 1px;
+  /* 设计像素单位：桌面 1px，触屏为 rem 基准 */
+  --uilo-unit: 1px;
+  /* 组件内在尺寸档位：桌面为设计 px，触屏按单位换算为 rem */
+  --uilo-size-1: calc(1 * var(--uilo-unit));
+  /* 尺寸 1.5 */
+  --uilo-size-1-5: calc(1.5 * var(--uilo-unit));
+  /* 尺寸 2 */
+  --uilo-size-2: calc(2 * var(--uilo-unit));
+  /* 尺寸 3 */
+  --uilo-size-3: calc(3 * var(--uilo-unit));
+  /* 尺寸 4 */
+  --uilo-size-4: calc(4 * var(--uilo-unit));
+  /* 尺寸 6 */
+  --uilo-size-6: calc(6 * var(--uilo-unit));
+  /* 尺寸 8 */
+  --uilo-size-8: calc(8 * var(--uilo-unit));
+  /* 尺寸 10 */
+  --uilo-size-10: calc(10 * var(--uilo-unit));
+  /* 尺寸 12 */
+  --uilo-size-12: calc(12 * var(--uilo-unit));
+  /* 尺寸 14 */
+  --uilo-size-14: calc(14 * var(--uilo-unit));
+  /* 尺寸 16 */
+  --uilo-size-16: calc(16 * var(--uilo-unit));
+  /* 尺寸 18 */
+  --uilo-size-18: calc(18 * var(--uilo-unit));
+  /* 尺寸 20 */
+  --uilo-size-20: calc(20 * var(--uilo-unit));
+  /* 尺寸 22 */
+  --uilo-size-22: calc(22 * var(--uilo-unit));
+  /* 尺寸 24 */
+  --uilo-size-24: calc(24 * var(--uilo-unit));
+  /* 尺寸 26 */
+  --uilo-size-26: calc(26 * var(--uilo-unit));
+  /* 尺寸 28 */
+  --uilo-size-28: calc(28 * var(--uilo-unit));
+  /* 尺寸 32 */
+  --uilo-size-32: calc(32 * var(--uilo-unit));
+  /* 尺寸 34 */
+  --uilo-size-34: calc(34 * var(--uilo-unit));
+  /* 尺寸 40 */
+  --uilo-size-40: calc(40 * var(--uilo-unit));
+  /* 尺寸 44 */
+  --uilo-size-44: calc(44 * var(--uilo-unit));
+  /* 尺寸 48 */
+  --uilo-size-48: calc(48 * var(--uilo-unit));
+  /* 尺寸 72 */
+  --uilo-size-72: calc(72 * var(--uilo-unit));
+  /* 尺寸 96 */
+  --uilo-size-96: calc(96 * var(--uilo-unit));
+  /* 尺寸 120 */
+  --uilo-size-120: calc(120 * var(--uilo-unit));
+  /* 尺寸 132 */
+  --uilo-size-132: calc(132 * var(--uilo-unit));
+  /* 尺寸 160 */
+  --uilo-size-160: calc(160 * var(--uilo-unit));
+  /* 尺寸 220 */
+  --uilo-size-220: calc(220 * var(--uilo-unit));
+  /* 尺寸 240 */
+  --uilo-size-240: calc(240 * var(--uilo-unit));
+  /* 尺寸 280 */
+  --uilo-size-280: calc(280 * var(--uilo-unit));
+  /* 尺寸 320 */
+  --uilo-size-320: calc(320 * var(--uilo-unit));
+  /* 尺寸 360 */
+  --uilo-size-360: calc(360 * var(--uilo-unit));
+  /* 尺寸 420 */
+  --uilo-size-420: calc(420 * var(--uilo-unit));
+  /* 尺寸 480 */
+  --uilo-size-480: calc(480 * var(--uilo-unit));
+  /* 尺寸 640 */
+  --uilo-size-640: calc(640 * var(--uilo-unit));
 
   /* Primitive: radius */
   /* 微圆角，4px，复选框等小控件 */
-  --uilo-radius-xs: 4px;
+  --uilo-radius-xs: calc(4 * var(--uilo-unit));
   /* 小圆角，6px */
-  --uilo-radius-sm: 6px;
+  --uilo-radius-sm: calc(6 * var(--uilo-unit));
   /* 中圆角，8px */
-  --uilo-radius-md: 8px;
+  --uilo-radius-md: calc(8 * var(--uilo-unit));
   /* 大圆角，10px */
-  --uilo-radius-lg: 10px;
+  --uilo-radius-lg: calc(10 * var(--uilo-unit));
   /* 超大圆角，14px */
-  --uilo-radius-xl: 14px;
+  --uilo-radius-xl: calc(14 * var(--uilo-unit));
   /* 胶囊圆角，9999px */
   --uilo-radius-full: 9999px;
 
@@ -147,21 +230,21 @@
   /* 等宽字体栈（代码与数字） */
   --uilo-font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   /* 字号 12px，辅助说明 */
-  --uilo-font-size-12: 12px;
+  --uilo-font-size-12: calc(12 * var(--uilo-unit));
   /* 字号 13px，默认正文 */
-  --uilo-font-size-13: 13px;
+  --uilo-font-size-13: calc(13 * var(--uilo-unit));
   /* 字号 14px，舒适正文 */
-  --uilo-font-size-14: 14px;
+  --uilo-font-size-14: calc(14 * var(--uilo-unit));
   /* 字号 16px，移动端输入最小字号 */
-  --uilo-font-size-16: 16px;
+  --uilo-font-size-16: calc(16 * var(--uilo-unit));
   /* 字号 18px，小标题 */
-  --uilo-font-size-18: 18px;
+  --uilo-font-size-18: calc(18 * var(--uilo-unit));
   /* 字号 20px，区块标题 */
-  --uilo-font-size-20: 20px;
+  --uilo-font-size-20: calc(20 * var(--uilo-unit));
   /* 字号 24px，页面标题 */
-  --uilo-font-size-24: 24px;
+  --uilo-font-size-24: calc(24 * var(--uilo-unit));
   /* 字号 32px，大号展示标题 */
-  --uilo-font-size-32: 32px;
+  --uilo-font-size-32: calc(32 * var(--uilo-unit));
   /* 正文默认字号，引用 13px */
   --uilo-font-size-body: var(--uilo-font-size-13);
   /* 输入控件小号字号：桌面 12px，触屏 16px */
@@ -193,27 +276,27 @@
 
   /* Primitive: icon size */
   /* 小图标尺寸，16px */
-  --uilo-icon-size-16: 16px;
+  --uilo-icon-size-16: calc(16 * var(--uilo-unit));
   /* 默认图标尺寸，20px */
-  --uilo-icon-size-20: 20px;
+  --uilo-icon-size-20: calc(20 * var(--uilo-unit));
   /* 大图标尺寸，24px */
-  --uilo-icon-size-24: 24px;
+  --uilo-icon-size-24: calc(24 * var(--uilo-unit));
 
   /* Primitive: density */
   /* 小控件高度，30px */
-  --uilo-control-height-sm: 30px;
+  --uilo-control-height-sm: calc(30 * var(--uilo-unit));
   /* 中控件高度，34px（默认） */
-  --uilo-control-height-md: 34px;
+  --uilo-control-height-md: calc(34 * var(--uilo-unit));
   /* 大控件高度，38px */
-  --uilo-control-height-lg: 38px;
+  --uilo-control-height-lg: calc(38 * var(--uilo-unit));
   /* 触控最小高度，44px */
-  --uilo-control-height-touch: 44px;
+  --uilo-control-height-touch: calc(44 * var(--uilo-unit));
   /* 触控最小热区：桌面为 0，触屏提升到 44px */
-  --uilo-control-height-touch-min: 0px;
+  --uilo-control-height-touch-min: calc(0 * var(--uilo-unit));
   /* 紧凑表格行高，36px */
-  --uilo-row-height-compact: 36px;
+  --uilo-row-height-compact: calc(36 * var(--uilo-unit));
   /* 默认表格行高，40px */
-  --uilo-row-height-default: 40px;
+  --uilo-row-height-default: calc(40 * var(--uilo-unit));
 
   /* Primitive: shadow */
   /* 小阴影，卡片与输入 */
@@ -352,9 +435,9 @@
   /* 焦点环颜色 */
   --uilo-color-focus-ring: var(--uilo-color-brand-500);
   /* 焦点环宽度 */
-  --uilo-focus-ring-width: 2px;
+  --uilo-focus-ring-width: calc(2 * var(--uilo-unit));
   /* 焦点环与元素间距 */
-  --uilo-focus-ring-offset: 2px;
+  --uilo-focus-ring-offset: calc(2 * var(--uilo-unit));
 
   /* Component: media（图片查看器与轮播的深色媒体层，固定在深色背景上使用，不随主题切换） */
   /* 媒体全屏遮罩色 */
@@ -376,45 +459,45 @@
   /* 媒体箭头背景色 */
   --uilo-color-media-arrow-bg: oklch(0 0 0 / 0.32);
   /* 媒体工具条按钮尺寸 */
-  --uilo-media-control-size: 40px;
+  --uilo-media-control-size: calc(40 * var(--uilo-unit));
   /* 媒体工具条按钮小屏尺寸 */
-  --uilo-media-control-size-sm: 36px;
+  --uilo-media-control-size-sm: calc(36 * var(--uilo-unit));
   /* 媒体指示点尺寸 */
-  --uilo-media-dot-size: 6px;
+  --uilo-media-dot-size: calc(6 * var(--uilo-unit));
   /* 媒体图片最大展示宽度 */
-  --uilo-media-image-max-width: 1280px;
+  --uilo-media-image-max-width: calc(1280 * var(--uilo-unit));
 
   /* Component: popup 宽度档位 */
   /* 浮层小号宽度 */
-  --uilo-popup-width-sm: 360px;
+  --uilo-popup-width-sm: calc(360 * var(--uilo-unit));
   /* 浮层中号宽度 */
-  --uilo-popup-width-md: 480px;
+  --uilo-popup-width-md: calc(480 * var(--uilo-unit));
   /* 浮层大号宽度 */
-  --uilo-popup-width-lg: 640px;
+  --uilo-popup-width-lg: calc(640 * var(--uilo-unit));
 
   /* Component: app shell 默认尺寸 */
   /* 页头高度 */
-  --uilo-app-header-height: 60px;
+  --uilo-app-header-height: calc(60 * var(--uilo-unit));
   /* 页脚高度 */
-  --uilo-app-footer-height: 60px;
+  --uilo-app-footer-height: calc(60 * var(--uilo-unit));
   /* 侧栏宽度 */
-  --uilo-app-aside-width: 300px;
+  --uilo-app-aside-width: calc(300 * var(--uilo-unit));
   /* 侧栏折叠宽度 */
-  --uilo-app-aside-collapsed-width: 64px;
+  --uilo-app-aside-collapsed-width: calc(64 * var(--uilo-unit));
 
   /* Component: drawer 尺寸档位 */
   /* 抽屉小号宽度 */
-  --uilo-drawer-width-sm: 320px;
+  --uilo-drawer-width-sm: calc(320 * var(--uilo-unit));
   /* 抽屉中号宽度 */
-  --uilo-drawer-width-md: 420px;
+  --uilo-drawer-width-md: calc(420 * var(--uilo-unit));
   /* 抽屉大号宽度 */
-  --uilo-drawer-width-lg: 560px;
+  --uilo-drawer-width-lg: calc(560 * var(--uilo-unit));
   /* 抽屉小号高度（上下方向） */
-  --uilo-drawer-height-sm: 240px;
+  --uilo-drawer-height-sm: calc(240 * var(--uilo-unit));
   /* 抽屉中号高度（上下方向） */
-  --uilo-drawer-height-md: 320px;
+  --uilo-drawer-height-md: calc(320 * var(--uilo-unit));
   /* 抽屉大号高度（上下方向） */
-  --uilo-drawer-height-lg: 400px;
+  --uilo-drawer-height-lg: calc(400 * var(--uilo-unit));
 
   /* 底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0 */
   --uilo-safe-area-bottom: env(safe-area-inset-bottom, 0px);
@@ -481,19 +564,40 @@
 /* 触屏设备：仅提升热区与输入字号，桌面（pointer: fine）不受影响 */
 @media (pointer: coarse) {
   :root {
+    --uilo-unit: 0.0625rem;
+    --uilo-control-height-touch: 2.75rem;
     --uilo-control-height-touch-min: var(--uilo-control-height-touch);
-    --uilo-font-size-input-sm: var(--uilo-font-size-16);
-    --uilo-font-size-input-md: var(--uilo-font-size-16);
-    --uilo-font-size-input-lg: var(--uilo-font-size-16);
+    --uilo-font-size-input-sm: 1rem;
+    --uilo-font-size-input-md: 1rem;
+    --uilo-font-size-input-lg: 1rem;
   }
 
   /* 显式关闭移动端增强时回到桌面尺寸 */
   :root[data-uilo-mobile='off'] {
-    --uilo-control-height-touch-min: 0px;
+    --uilo-unit: 1px;
+    --uilo-control-height-touch-min: calc(0 * var(--uilo-unit));
     --uilo-font-size-input-sm: var(--uilo-font-size-12);
     --uilo-font-size-input-md: var(--uilo-font-size-13);
     --uilo-font-size-input-lg: var(--uilo-font-size-14);
   }
+}
+
+/* 文档站移动预览：iframe 为桌面上下文，用 data 属性模拟触控设备 */
+:root[data-uilo-touch] {
+  --uilo-unit: 0.0625rem;
+  --uilo-control-height-touch: 2.75rem;
+  --uilo-control-height-touch-min: var(--uilo-control-height-touch);
+  --uilo-font-size-input-sm: 1rem;
+  --uilo-font-size-input-md: 1rem;
+  --uilo-font-size-input-lg: 1rem;
+}
+
+:root[data-uilo-touch][data-uilo-mobile='off'] {
+  --uilo-unit: 1px;
+  --uilo-control-height-touch-min: calc(0 * var(--uilo-unit));
+  --uilo-font-size-input-sm: var(--uilo-font-size-12);
+  --uilo-font-size-input-md: var(--uilo-font-size-13);
+  --uilo-font-size-input-lg: var(--uilo-font-size-14);
 }
 
 @media (prefers-reduced-motion: reduce) {

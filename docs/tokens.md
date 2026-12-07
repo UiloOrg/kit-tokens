@@ -8,10 +8,14 @@
 
 | Token | 说明 | 浅色默认 | 深色覆盖 |
 | --- | --- | --- | --- |
-| `--uilo-app-aside-collapsed-width` | 侧栏折叠宽度 | `64px` | — |
-| `--uilo-app-aside-width` | 侧栏宽度 | `300px` | — |
-| `--uilo-app-footer-height` | 页脚高度 | `60px` | — |
-| `--uilo-app-header-height` | 页头高度 | `60px` | — |
+| `--uilo-app-aside-collapsed-width` | 侧栏折叠宽度 | `calc(64 * var(--uilo-unit))` | — |
+| `--uilo-app-aside-width` | 侧栏宽度 | `calc(300 * var(--uilo-unit))` | — |
+| `--uilo-app-footer-height` | 页脚高度 | `calc(60 * var(--uilo-unit))` | — |
+| `--uilo-app-header-height` | 页头高度 | `calc(60 * var(--uilo-unit))` | — |
+| `--uilo-border-width-hairline` | 基础边框宽度，1px 描边 | `1px` | — |
+| `--uilo-border-width-heavy` | 粗边框宽度，3px 图形描边 | `3px` | — |
+| `--uilo-border-width-medium` | 中等边框宽度，1.5px 勾选与细线 | `1.5px` | — |
+| `--uilo-border-width-strong` | 强调边框宽度，2px 选中与描边 | `2px` | — |
 | `--uilo-color-action-primary` | 主操作色，主按钮与选中态 | `var(--uilo-color-brand-700)` | `var(--uilo-color-brand-400)` |
 | `--uilo-color-action-primary-fg` | 主操作前景色，主色背景上的文字 | `var(--uilo-color-white)` | `var(--uilo-color-neutral-950)` |
 | `--uilo-color-action-primary-hover` | 主操作悬停色 | `var(--uilo-color-brand-800)` | `var(--uilo-color-brand-300)` |
@@ -111,33 +115,33 @@
 | `--uilo-color-text-primary` | 主文字色，正文与标题 | `var(--uilo-color-neutral-900)` | `var(--uilo-color-neutral-50)` |
 | `--uilo-color-text-secondary` | 次级文字色，说明与标签 | `var(--uilo-color-neutral-700)` | `var(--uilo-color-neutral-300)` |
 | `--uilo-color-white` | 纯白基础色 | `oklch(1 0 0)` | — |
-| `--uilo-control-height-lg` | 大控件高度，38px | `38px` | — |
-| `--uilo-control-height-md` | 中控件高度，34px（默认） | `34px` | — |
-| `--uilo-control-height-sm` | 小控件高度，30px | `30px` | — |
-| `--uilo-control-height-touch` | 触控最小高度，44px | `44px` | — |
-| `--uilo-control-height-touch-min` | 触控最小热区：桌面为 0，触屏提升到 44px | `0px` | — |
-| `--uilo-drawer-height-lg` | 抽屉大号高度（上下方向） | `400px` | — |
-| `--uilo-drawer-height-md` | 抽屉中号高度（上下方向） | `320px` | — |
-| `--uilo-drawer-height-sm` | 抽屉小号高度（上下方向） | `240px` | — |
-| `--uilo-drawer-width-lg` | 抽屉大号宽度 | `560px` | — |
-| `--uilo-drawer-width-md` | 抽屉中号宽度 | `420px` | — |
-| `--uilo-drawer-width-sm` | 抽屉小号宽度 | `320px` | — |
+| `--uilo-control-height-lg` | 大控件高度，38px | `calc(38 * var(--uilo-unit))` | — |
+| `--uilo-control-height-md` | 中控件高度，34px（默认） | `calc(34 * var(--uilo-unit))` | — |
+| `--uilo-control-height-sm` | 小控件高度，30px | `calc(30 * var(--uilo-unit))` | — |
+| `--uilo-control-height-touch` | 触控最小高度，44px | `calc(44 * var(--uilo-unit))` | — |
+| `--uilo-control-height-touch-min` | 触控最小热区：桌面为 0，触屏提升到 44px | `calc(0 * var(--uilo-unit))` | — |
+| `--uilo-drawer-height-lg` | 抽屉大号高度（上下方向） | `calc(400 * var(--uilo-unit))` | — |
+| `--uilo-drawer-height-md` | 抽屉中号高度（上下方向） | `calc(320 * var(--uilo-unit))` | — |
+| `--uilo-drawer-height-sm` | 抽屉小号高度（上下方向） | `calc(240 * var(--uilo-unit))` | — |
+| `--uilo-drawer-width-lg` | 抽屉大号宽度 | `calc(560 * var(--uilo-unit))` | — |
+| `--uilo-drawer-width-md` | 抽屉中号宽度 | `calc(420 * var(--uilo-unit))` | — |
+| `--uilo-drawer-width-sm` | 抽屉小号宽度 | `calc(320 * var(--uilo-unit))` | — |
 | `--uilo-duration-fast` | 快速过渡，150ms | `150ms` | — |
 | `--uilo-duration-normal` | 默认过渡，200ms | `200ms` | — |
 | `--uilo-duration-slow` | 慢速过渡，250ms（展开与关闭） | `250ms` | — |
 | `--uilo-ease-out` | 标准缓出曲线 | `cubic-bezier(0.16, 1, 0.3, 1)` | — |
-| `--uilo-focus-ring-offset` | 焦点环与元素间距 | `2px` | — |
-| `--uilo-focus-ring-width` | 焦点环宽度 | `2px` | — |
+| `--uilo-focus-ring-offset` | 焦点环与元素间距 | `calc(2 * var(--uilo-unit))` | — |
+| `--uilo-focus-ring-width` | 焦点环宽度 | `calc(2 * var(--uilo-unit))` | — |
 | `--uilo-font-mono` | 等宽字体栈（代码与数字） | `ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace` | — |
 | `--uilo-font-sans` | 无衬线字体栈（界面正文） | `system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif` | — |
-| `--uilo-font-size-12` | 字号 12px，辅助说明 | `12px` | — |
-| `--uilo-font-size-13` | 字号 13px，默认正文 | `13px` | — |
-| `--uilo-font-size-14` | 字号 14px，舒适正文 | `14px` | — |
-| `--uilo-font-size-16` | 字号 16px，移动端输入最小字号 | `16px` | — |
-| `--uilo-font-size-18` | 字号 18px，小标题 | `18px` | — |
-| `--uilo-font-size-20` | 字号 20px，区块标题 | `20px` | — |
-| `--uilo-font-size-24` | 字号 24px，页面标题 | `24px` | — |
-| `--uilo-font-size-32` | 字号 32px，大号展示标题 | `32px` | — |
+| `--uilo-font-size-12` | 字号 12px，辅助说明 | `calc(12 * var(--uilo-unit))` | — |
+| `--uilo-font-size-13` | 字号 13px，默认正文 | `calc(13 * var(--uilo-unit))` | — |
+| `--uilo-font-size-14` | 字号 14px，舒适正文 | `calc(14 * var(--uilo-unit))` | — |
+| `--uilo-font-size-16` | 字号 16px，移动端输入最小字号 | `calc(16 * var(--uilo-unit))` | — |
+| `--uilo-font-size-18` | 字号 18px，小标题 | `calc(18 * var(--uilo-unit))` | — |
+| `--uilo-font-size-20` | 字号 20px，区块标题 | `calc(20 * var(--uilo-unit))` | — |
+| `--uilo-font-size-24` | 字号 24px，页面标题 | `calc(24 * var(--uilo-unit))` | — |
+| `--uilo-font-size-32` | 字号 32px，大号展示标题 | `calc(32 * var(--uilo-unit))` | — |
 | `--uilo-font-size-body` | 正文默认字号，引用 13px | `var(--uilo-font-size-13)` | — |
 | `--uilo-font-size-input-lg` | 输入控件大号字号：桌面 14px，触屏 16px | `var(--uilo-font-size-14)` | — |
 | `--uilo-font-size-input-md` | 输入控件中号字号：桌面 13px，触屏 16px | `var(--uilo-font-size-13)` | — |
@@ -146,9 +150,9 @@
 | `--uilo-font-weight-regular` | 常规字重 400 | `400` | — |
 | `--uilo-font-weight-semibold` | 半粗字重 600，标题 | `600` | — |
 | `--uilo-gradient-shimmer` | 骨架屏微光渐变 | `linear-gradient( 90deg, var(--uilo-color-bg-skeleton) 25%, var(--uilo-color-bg-skeleton-highlight) 50%, var(--uilo-color-bg-skeleton) 75% )` | — |
-| `--uilo-icon-size-16` | 小图标尺寸，16px | `16px` | — |
-| `--uilo-icon-size-20` | 默认图标尺寸，20px | `20px` | — |
-| `--uilo-icon-size-24` | 大图标尺寸，24px | `24px` | — |
+| `--uilo-icon-size-16` | 小图标尺寸，16px | `calc(16 * var(--uilo-unit))` | — |
+| `--uilo-icon-size-20` | 默认图标尺寸，20px | `calc(20 * var(--uilo-unit))` | — |
+| `--uilo-icon-size-24` | 大图标尺寸，24px | `calc(24 * var(--uilo-unit))` | — |
 | `--uilo-letter-spacing-tight` | 紧凑字距 -0.01em，大字号标题 | `-0.01em` | — |
 | `--uilo-line-height-body` | 行高 1.45，正文 | `1.45` | — |
 | `--uilo-line-height-none` | 行高 1，单行居中元素 | `1` | — |
@@ -156,21 +160,22 @@
 | `--uilo-line-height-relaxed` | 行高 1.6，长文阅读 | `1.6` | — |
 | `--uilo-line-height-snug` | 行高 1.35，表单控件 | `1.35` | — |
 | `--uilo-line-height-tight` | 行高 1.4，紧凑排版 | `1.4` | — |
-| `--uilo-media-control-size` | 媒体工具条按钮尺寸 | `40px` | — |
-| `--uilo-media-control-size-sm` | 媒体工具条按钮小屏尺寸 | `36px` | — |
-| `--uilo-media-dot-size` | 媒体指示点尺寸 | `6px` | — |
-| `--uilo-media-image-max-width` | 媒体图片最大展示宽度 | `1280px` | — |
-| `--uilo-popup-width-lg` | 浮层大号宽度 | `640px` | — |
-| `--uilo-popup-width-md` | 浮层中号宽度 | `480px` | — |
-| `--uilo-popup-width-sm` | 浮层小号宽度 | `360px` | — |
+| `--uilo-media-control-size` | 媒体工具条按钮尺寸 | `calc(40 * var(--uilo-unit))` | — |
+| `--uilo-media-control-size-sm` | 媒体工具条按钮小屏尺寸 | `calc(36 * var(--uilo-unit))` | — |
+| `--uilo-media-dot-size` | 媒体指示点尺寸 | `calc(6 * var(--uilo-unit))` | — |
+| `--uilo-media-image-max-width` | 媒体图片最大展示宽度 | `calc(1280 * var(--uilo-unit))` | — |
+| `--uilo-pixel-offset` | 1px 像素对齐偏移，用于负边距与位置微调 | `1px` | — |
+| `--uilo-popup-width-lg` | 浮层大号宽度 | `calc(640 * var(--uilo-unit))` | — |
+| `--uilo-popup-width-md` | 浮层中号宽度 | `calc(480 * var(--uilo-unit))` | — |
+| `--uilo-popup-width-sm` | 浮层小号宽度 | `calc(360 * var(--uilo-unit))` | — |
 | `--uilo-radius-full` | 胶囊圆角，9999px | `9999px` | — |
-| `--uilo-radius-lg` | 大圆角，10px | `10px` | — |
-| `--uilo-radius-md` | 中圆角，8px | `8px` | — |
-| `--uilo-radius-sm` | 小圆角，6px | `6px` | — |
-| `--uilo-radius-xl` | 超大圆角，14px | `14px` | — |
-| `--uilo-radius-xs` | 微圆角，4px，复选框等小控件 | `4px` | — |
-| `--uilo-row-height-compact` | 紧凑表格行高，36px | `36px` | — |
-| `--uilo-row-height-default` | 默认表格行高，40px | `40px` | — |
+| `--uilo-radius-lg` | 大圆角，10px | `calc(10 * var(--uilo-unit))` | — |
+| `--uilo-radius-md` | 中圆角，8px | `calc(8 * var(--uilo-unit))` | — |
+| `--uilo-radius-sm` | 小圆角，6px | `calc(6 * var(--uilo-unit))` | — |
+| `--uilo-radius-xl` | 超大圆角，14px | `calc(14 * var(--uilo-unit))` | — |
+| `--uilo-radius-xs` | 微圆角，4px，复选框等小控件 | `calc(4 * var(--uilo-unit))` | — |
+| `--uilo-row-height-compact` | 紧凑表格行高，36px | `calc(36 * var(--uilo-unit))` | — |
+| `--uilo-row-height-default` | 默认表格行高，40px | `calc(40 * var(--uilo-unit))` | — |
 | `--uilo-safe-area-bottom` | 底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0 | `env(safe-area-inset-bottom, 0px)` | — |
 | `--uilo-safe-area-top` | 顶部安全区，适配 iPhone 刘海；非安全区为 0 | `env(safe-area-inset-top, 0px)` | — |
 | `--uilo-scrollbar-radius` | 滚动条圆角 | `var(--uilo-radius-full)` | — |
@@ -178,15 +183,51 @@
 | `--uilo-shadow-lg` | 大阴影，模态框 | `0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14)` | `0 2px 8px oklch(0 0 0 / 0.4), 0 16px 40px oklch(0 0 0 / 0.55)` |
 | `--uilo-shadow-md` | 中阴影，下拉与弹层 | `0 2px 6px oklch(0.2 0.02 260 / 0.05), 0 8px 24px oklch(0.2 0.02 260 / 0.1)` | `0 2px 6px oklch(0 0 0 / 0.35), 0 8px 24px oklch(0 0 0 / 0.45)` |
 | `--uilo-shadow-sm` | 小阴影，卡片与输入 | `0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08)` | `0 1px 2px oklch(0 0 0 / 0.4)` |
-| `--uilo-space-1` | 间距 1 档，4px | `4px` | — |
-| `--uilo-space-10` | 间距 10 档，40px | `40px` | — |
-| `--uilo-space-12` | 间距 12 档，48px | `48px` | — |
-| `--uilo-space-16` | 间距 16 档，64px | `64px` | — |
-| `--uilo-space-2` | 间距 2 档，8px | `8px` | — |
-| `--uilo-space-3` | 间距 3 档，12px | `12px` | — |
-| `--uilo-space-4` | 间距 4 档，16px | `16px` | — |
-| `--uilo-space-6` | 间距 6 档，24px | `24px` | — |
-| `--uilo-space-8` | 间距 8 档，32px | `32px` | — |
+| `--uilo-size-1` | 组件内在尺寸档位：桌面为设计 px，触屏按单位换算为 rem | `calc(1 * var(--uilo-unit))` | — |
+| `--uilo-size-1-5` | 尺寸 1.5 | `calc(1.5 * var(--uilo-unit))` | — |
+| `--uilo-size-10` | 尺寸 10 | `calc(10 * var(--uilo-unit))` | — |
+| `--uilo-size-12` | 尺寸 12 | `calc(12 * var(--uilo-unit))` | — |
+| `--uilo-size-120` | 尺寸 120 | `calc(120 * var(--uilo-unit))` | — |
+| `--uilo-size-132` | 尺寸 132 | `calc(132 * var(--uilo-unit))` | — |
+| `--uilo-size-14` | 尺寸 14 | `calc(14 * var(--uilo-unit))` | — |
+| `--uilo-size-16` | 尺寸 16 | `calc(16 * var(--uilo-unit))` | — |
+| `--uilo-size-160` | 尺寸 160 | `calc(160 * var(--uilo-unit))` | — |
+| `--uilo-size-18` | 尺寸 18 | `calc(18 * var(--uilo-unit))` | — |
+| `--uilo-size-2` | 尺寸 2 | `calc(2 * var(--uilo-unit))` | — |
+| `--uilo-size-20` | 尺寸 20 | `calc(20 * var(--uilo-unit))` | — |
+| `--uilo-size-22` | 尺寸 22 | `calc(22 * var(--uilo-unit))` | — |
+| `--uilo-size-220` | 尺寸 220 | `calc(220 * var(--uilo-unit))` | — |
+| `--uilo-size-24` | 尺寸 24 | `calc(24 * var(--uilo-unit))` | — |
+| `--uilo-size-240` | 尺寸 240 | `calc(240 * var(--uilo-unit))` | — |
+| `--uilo-size-26` | 尺寸 26 | `calc(26 * var(--uilo-unit))` | — |
+| `--uilo-size-28` | 尺寸 28 | `calc(28 * var(--uilo-unit))` | — |
+| `--uilo-size-280` | 尺寸 280 | `calc(280 * var(--uilo-unit))` | — |
+| `--uilo-size-3` | 尺寸 3 | `calc(3 * var(--uilo-unit))` | — |
+| `--uilo-size-32` | 尺寸 32 | `calc(32 * var(--uilo-unit))` | — |
+| `--uilo-size-320` | 尺寸 320 | `calc(320 * var(--uilo-unit))` | — |
+| `--uilo-size-34` | 尺寸 34 | `calc(34 * var(--uilo-unit))` | — |
+| `--uilo-size-360` | 尺寸 360 | `calc(360 * var(--uilo-unit))` | — |
+| `--uilo-size-4` | 尺寸 4 | `calc(4 * var(--uilo-unit))` | — |
+| `--uilo-size-40` | 尺寸 40 | `calc(40 * var(--uilo-unit))` | — |
+| `--uilo-size-420` | 尺寸 420 | `calc(420 * var(--uilo-unit))` | — |
+| `--uilo-size-44` | 尺寸 44 | `calc(44 * var(--uilo-unit))` | — |
+| `--uilo-size-48` | 尺寸 48 | `calc(48 * var(--uilo-unit))` | — |
+| `--uilo-size-480` | 尺寸 480 | `calc(480 * var(--uilo-unit))` | — |
+| `--uilo-size-6` | 尺寸 6 | `calc(6 * var(--uilo-unit))` | — |
+| `--uilo-size-640` | 尺寸 640 | `calc(640 * var(--uilo-unit))` | — |
+| `--uilo-size-72` | 尺寸 72 | `calc(72 * var(--uilo-unit))` | — |
+| `--uilo-size-8` | 尺寸 8 | `calc(8 * var(--uilo-unit))` | — |
+| `--uilo-size-96` | 尺寸 96 | `calc(96 * var(--uilo-unit))` | — |
+| `--uilo-space-1` | 间距 1 档，4px | `calc(4 * var(--uilo-unit))` | — |
+| `--uilo-space-10` | 间距 10 档，40px | `calc(40 * var(--uilo-unit))` | — |
+| `--uilo-space-12` | 间距 12 档，48px | `calc(48 * var(--uilo-unit))` | — |
+| `--uilo-space-16` | 间距 16 档，64px | `calc(64 * var(--uilo-unit))` | — |
+| `--uilo-space-2` | 间距 2 档，8px | `calc(8 * var(--uilo-unit))` | — |
+| `--uilo-space-3` | 间距 3 档，12px | `calc(12 * var(--uilo-unit))` | — |
+| `--uilo-space-4` | 间距 4 档，16px | `calc(16 * var(--uilo-unit))` | — |
+| `--uilo-space-6` | 间距 6 档，24px | `calc(24 * var(--uilo-unit))` | — |
+| `--uilo-space-8` | 间距 8 档，32px | `calc(32 * var(--uilo-unit))` | — |
+| `--uilo-unit` | 设计像素单位：桌面 1px，触屏为 rem 基准 | `1px` | — |
 | `--uilo-z-base` | 页面固定层：导航、Tabbar、Sticky、固定操作 | `1000` | — |
 | `--uilo-z-feedback` | 全局反馈层：Toast、Tooltip、Loading；同层从 4000 起按 1 递增 | `4000` | — |
 | `--uilo-z-floating` | 非模态浮层：下拉、Popover、Select 面板 | `2000` | — |
