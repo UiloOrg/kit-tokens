@@ -1,0 +1,4 @@
+{
+  "meta.title": "Design tokens",
+  "meta.description": "Uilo design tokens: colors, spacing, typography, radii, shadows, and theme variables exposed as CSS custom properties (`--uilo-*`)."
+}

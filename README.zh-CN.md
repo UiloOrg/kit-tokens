@@ -1,10 +1,17 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # @uilo/kit-tokens
 
 [English](https://github.com/UiloOrg/kit-tokens/blob/main/README.md) | 简体中文
 
 Uilo 的 design tokens：颜色、间距、字号、圆角、阴影与主题变量，统一以 CSS 自定义属性 `--uilo-*` 暴露。
 
-- 文档：[uilo.dev/zh-CN/components/kit-tokens](https://uilo.dev/zh-CN/components/kit-tokens)
+- 文档：[uilo.dev/zh-CN/components/theme-customize](https://uilo.dev/zh-CN/components/theme-customize)
 
 ## 安装
 

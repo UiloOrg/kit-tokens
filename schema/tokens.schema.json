@@ -1240,9 +1240,9 @@
         "string",
         "null"
       ],
-      "description": "焦点环宽度",
+      "description": "焦点环宽度；默认 0 关闭 outline 焦点环，焦点提示由组件内部状态表达",
       "examples": [
-        "calc(2 * var(--uilo-unit))"
+        "0"
       ]
     },
     "font-mono": {
@@ -1270,9 +1270,9 @@
         "string",
         "null"
       ],
-      "description": "字号 12px，辅助说明",
+      "description": "字号 12px，辅助说明；触屏提升到 13px",
       "examples": [
-        "calc(12 * var(--uilo-unit))"
+        "calc(12 * var(--uilo-font-unit))"
       ]
     },
     "font-size-13": {
@@ -1280,9 +1280,9 @@
         "string",
         "null"
       ],
-      "description": "字号 13px，默认正文",
+      "description": "字号 13px，默认正文；触屏提升到 14px",
       "examples": [
-        "calc(13 * var(--uilo-unit))"
+        "calc(13 * var(--uilo-font-unit))"
       ]
     },
     "font-size-14": {
@@ -1290,9 +1290,9 @@
         "string",
         "null"
       ],
-      "description": "字号 14px，舒适正文",
+      "description": "字号 14px，舒适正文；触屏提升到 16px",
       "examples": [
-        "calc(14 * var(--uilo-unit))"
+        "calc(14 * var(--uilo-font-unit))"
       ]
     },
     "font-size-16": {
@@ -1302,7 +1302,7 @@
       ],
       "description": "字号 16px，移动端输入最小字号",
       "examples": [
-        "calc(16 * var(--uilo-unit))"
+        "calc(16 * var(--uilo-font-unit))"
       ]
     },
     "font-size-18": {
@@ -1312,7 +1312,7 @@
       ],
       "description": "字号 18px，小标题",
       "examples": [
-        "calc(18 * var(--uilo-unit))"
+        "calc(18 * var(--uilo-font-unit))"
       ]
     },
     "font-size-20": {
@@ -1322,7 +1322,7 @@
       ],
       "description": "字号 20px，区块标题",
       "examples": [
-        "calc(20 * var(--uilo-unit))"
+        "calc(20 * var(--uilo-font-unit))"
       ]
     },
     "font-size-24": {
@@ -1332,7 +1332,7 @@
       ],
       "description": "字号 24px，页面标题",
       "examples": [
-        "calc(24 * var(--uilo-unit))"
+        "calc(24 * var(--uilo-font-unit))"
       ]
     },
     "font-size-32": {
@@ -1342,7 +1342,7 @@
       ],
       "description": "字号 32px，大号展示标题",
       "examples": [
-        "calc(32 * var(--uilo-unit))"
+        "calc(32 * var(--uilo-font-unit))"
       ]
     },
     "font-size-body": {
@@ -1352,7 +1352,7 @@
       ],
       "description": "正文默认字号，引用 13px",
       "examples": [
-        "calc(13 * var(--uilo-unit))"
+        "calc(13 * var(--uilo-font-unit))"
       ]
     },
     "font-size-input-lg": {
@@ -1360,9 +1360,9 @@
         "string",
         "null"
       ],
-      "description": "输入控件大号字号：桌面 14px，触屏 16px",
+      "description": "输入控件大号字号：桌面 14px，触屏 ≥16px",
       "examples": [
-        "calc(14 * var(--uilo-unit))"
+        "calc(14 * var(--uilo-font-unit))"
       ]
     },
     "font-size-input-md": {
@@ -1370,9 +1370,9 @@
         "string",
         "null"
       ],
-      "description": "输入控件中号字号：桌面 13px，触屏 16px",
+      "description": "输入控件中号字号：桌面 13px，触屏 ≥16px",
       "examples": [
-        "calc(13 * var(--uilo-unit))"
+        "calc(13 * var(--uilo-font-unit))"
       ]
     },
     "font-size-input-sm": {
@@ -1380,9 +1380,19 @@
         "string",
         "null"
       ],
-      "description": "输入控件小号字号：桌面 12px，触屏 16px",
+      "description": "输入控件小号字号：桌面 12px，触屏 ≥16px",
       "examples": [
-        "calc(12 * var(--uilo-unit))"
+        "calc(12 * var(--uilo-font-unit))"
+      ]
+    },
+    "font-unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "字号单位：默认 16px 根字号下为 1px，随用户字体设置缩放",
+      "examples": [
+        "0.0625rem"
       ]
     },
     "font-weight-medium": {
@@ -1720,9 +1730,9 @@
         "string",
         "null"
       ],
-      "description": "滚动条宽高",
+      "description": "可选细滚动条宽度；默认不接管滚动条，避免影响滚动容器布局",
       "examples": [
-        "calc(8 * var(--uilo-unit))"
+        "6px"
       ]
     },
     "shadow-lg": {
@@ -2200,7 +2210,7 @@
         "string",
         "null"
       ],
-      "description": "设计像素单位：桌面 1px，触屏为 rem 基准",
+      "description": "设计像素单位：布局专用，桌面与触屏都保持 1px",
       "examples": [
         "1px"
       ]

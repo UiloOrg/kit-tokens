@@ -131,21 +131,22 @@
 | `--uilo-duration-slow` | 慢速过渡，250ms（展开与关闭） | `250ms` | — |
 | `--uilo-ease-out` | 标准缓出曲线 | `cubic-bezier(0.16, 1, 0.3, 1)` | — |
 | `--uilo-focus-ring-offset` | 焦点环与元素间距 | `calc(2 * var(--uilo-unit))` | — |
-| `--uilo-focus-ring-width` | 焦点环宽度 | `calc(2 * var(--uilo-unit))` | — |
+| `--uilo-focus-ring-width` | 焦点环宽度；默认 0 关闭 outline 焦点环，焦点提示由组件内部状态表达 | `0` | — |
 | `--uilo-font-mono` | 等宽字体栈（代码与数字） | `ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace` | — |
 | `--uilo-font-sans` | 无衬线字体栈（界面正文） | `system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif` | — |
-| `--uilo-font-size-12` | 字号 12px，辅助说明 | `calc(12 * var(--uilo-unit))` | — |
-| `--uilo-font-size-13` | 字号 13px，默认正文 | `calc(13 * var(--uilo-unit))` | — |
-| `--uilo-font-size-14` | 字号 14px，舒适正文 | `calc(14 * var(--uilo-unit))` | — |
-| `--uilo-font-size-16` | 字号 16px，移动端输入最小字号 | `calc(16 * var(--uilo-unit))` | — |
-| `--uilo-font-size-18` | 字号 18px，小标题 | `calc(18 * var(--uilo-unit))` | — |
-| `--uilo-font-size-20` | 字号 20px，区块标题 | `calc(20 * var(--uilo-unit))` | — |
-| `--uilo-font-size-24` | 字号 24px，页面标题 | `calc(24 * var(--uilo-unit))` | — |
-| `--uilo-font-size-32` | 字号 32px，大号展示标题 | `calc(32 * var(--uilo-unit))` | — |
+| `--uilo-font-size-12` | 字号 12px，辅助说明；触屏提升到 13px | `calc(12 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-13` | 字号 13px，默认正文；触屏提升到 14px | `calc(13 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-14` | 字号 14px，舒适正文；触屏提升到 16px | `calc(14 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-16` | 字号 16px，移动端输入最小字号 | `calc(16 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-18` | 字号 18px，小标题 | `calc(18 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-20` | 字号 20px，区块标题 | `calc(20 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-24` | 字号 24px，页面标题 | `calc(24 * var(--uilo-font-unit))` | — |
+| `--uilo-font-size-32` | 字号 32px，大号展示标题 | `calc(32 * var(--uilo-font-unit))` | — |
 | `--uilo-font-size-body` | 正文默认字号，引用 13px | `var(--uilo-font-size-13)` | — |
-| `--uilo-font-size-input-lg` | 输入控件大号字号：桌面 14px，触屏 16px | `var(--uilo-font-size-14)` | — |
-| `--uilo-font-size-input-md` | 输入控件中号字号：桌面 13px，触屏 16px | `var(--uilo-font-size-13)` | — |
-| `--uilo-font-size-input-sm` | 输入控件小号字号：桌面 12px，触屏 16px | `var(--uilo-font-size-12)` | — |
+| `--uilo-font-size-input-lg` | 输入控件大号字号：桌面 14px，触屏 ≥16px | `var(--uilo-font-size-14)` | — |
+| `--uilo-font-size-input-md` | 输入控件中号字号：桌面 13px，触屏 ≥16px | `var(--uilo-font-size-13)` | — |
+| `--uilo-font-size-input-sm` | 输入控件小号字号：桌面 12px，触屏 ≥16px | `var(--uilo-font-size-12)` | — |
+| `--uilo-font-unit` | 字号单位：默认 16px 根字号下为 1px，随用户字体设置缩放 | `0.0625rem` | — |
 | `--uilo-font-weight-medium` | 中等字重 500，强调与按钮 | `500` | — |
 | `--uilo-font-weight-regular` | 常规字重 400 | `400` | — |
 | `--uilo-font-weight-semibold` | 半粗字重 600，标题 | `600` | — |
@@ -179,7 +180,7 @@
 | `--uilo-safe-area-bottom` | 底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0 | `env(safe-area-inset-bottom, 0px)` | — |
 | `--uilo-safe-area-top` | 顶部安全区，适配 iPhone 刘海；非安全区为 0 | `env(safe-area-inset-top, 0px)` | — |
 | `--uilo-scrollbar-radius` | 滚动条圆角 | `var(--uilo-radius-full)` | — |
-| `--uilo-scrollbar-size` | 滚动条宽高 | `var(--uilo-space-2)` | — |
+| `--uilo-scrollbar-size` | 可选细滚动条宽度；默认不接管滚动条，避免影响滚动容器布局 | `6px` | — |
 | `--uilo-shadow-lg` | 大阴影，模态框 | `0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14)` | `0 2px 8px oklch(0 0 0 / 0.4), 0 16px 40px oklch(0 0 0 / 0.55)` |
 | `--uilo-shadow-md` | 中阴影，下拉与弹层 | `0 2px 6px oklch(0.2 0.02 260 / 0.05), 0 8px 24px oklch(0.2 0.02 260 / 0.1)` | `0 2px 6px oklch(0 0 0 / 0.35), 0 8px 24px oklch(0 0 0 / 0.45)` |
 | `--uilo-shadow-sm` | 小阴影，卡片与输入 | `0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08)` | `0 1px 2px oklch(0 0 0 / 0.4)` |
@@ -227,7 +228,7 @@
 | `--uilo-space-4` | 间距 4 档，16px | `calc(16 * var(--uilo-unit))` | — |
 | `--uilo-space-6` | 间距 6 档，24px | `calc(24 * var(--uilo-unit))` | — |
 | `--uilo-space-8` | 间距 8 档，32px | `calc(32 * var(--uilo-unit))` | — |
-| `--uilo-unit` | 设计像素单位：桌面 1px，触屏为 rem 基准 | `1px` | — |
+| `--uilo-unit` | 设计像素单位：布局专用，桌面与触屏都保持 1px | `1px` | — |
 | `--uilo-z-base` | 页面固定层：导航、Tabbar、Sticky、固定操作 | `1000` | — |
 | `--uilo-z-feedback` | 全局反馈层：Toast、Tooltip、Loading；同层从 4000 起按 1 递增 | `4000` | — |
 | `--uilo-z-floating` | 非模态浮层：下拉、Popover、Select 面板 | `2000` | — |

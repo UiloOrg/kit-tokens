@@ -138,6 +138,7 @@ export type TokenName =
   | '--uilo-font-size-input-lg'
   | '--uilo-font-size-input-md'
   | '--uilo-font-size-input-sm'
+  | '--uilo-font-unit'
   | '--uilo-font-weight-medium'
   | '--uilo-font-weight-regular'
   | '--uilo-font-weight-semibold'

@@ -1,10 +1,17 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # @uilo/kit-tokens
 
 English | [简体中文](https://github.com/UiloOrg/kit-tokens/blob/main/README.zh-CN.md)
 
 Uilo design tokens: colors, spacing, typography, radii, shadows, and theme variables exposed as CSS custom properties (`--uilo-*`).
 
-- Documentation: [uilo.dev/components/kit-tokens](https://uilo.dev/components/kit-tokens)
+- Documentation: [uilo.dev/components/theme-customize](https://uilo.dev/components/theme-customize)
 
 ## Install
 

@@ -12,8 +12,8 @@ export type TokenGroupKey =
   | 'space'
   | 'border'
   | 'density'
-  | 'radius'
   | 'typography'
+  | 'radius'
   | 'icon'
   | 'shadow'
   | 'motion'
@@ -551,11 +551,19 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-unit',
-    labelZh: '设计像素单位：桌面 1px，触屏为 rem 基准',
+    labelZh: '设计像素单位：布局专用，桌面与触屏都保持 1px',
     labelEn: 'Unit',
     group: 'density',
     isColor: false,
     defaultValue: '1px',
+  },
+  {
+    name: '--uilo-font-unit',
+    labelZh: '字号单位：默认 16px 根字号下为 1px，随用户字体设置缩放',
+    labelEn: 'Font Unit',
+    group: 'typography',
+    isColor: false,
+    defaultValue: '0.0625rem',
   },
   {
     name: '--uilo-size-1',
@@ -904,27 +912,27 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-font-size-12',
-    labelZh: '字号 12px，辅助说明',
+    labelZh: '字号 12px，辅助说明；触屏提升到 13px',
     labelEn: 'Font Size 12',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(12 * var(--uilo-unit))',
+    defaultValue: 'calc(12 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-13',
-    labelZh: '字号 13px，默认正文',
+    labelZh: '字号 13px，默认正文；触屏提升到 14px',
     labelEn: 'Font Size 13',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(13 * var(--uilo-unit))',
+    defaultValue: 'calc(13 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-14',
-    labelZh: '字号 14px，舒适正文',
+    labelZh: '字号 14px，舒适正文；触屏提升到 16px',
     labelEn: 'Font Size 14',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(14 * var(--uilo-unit))',
+    defaultValue: 'calc(14 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-16',
@@ -932,7 +940,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 16',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(16 * var(--uilo-unit))',
+    defaultValue: 'calc(16 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-18',
@@ -940,7 +948,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 18',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(18 * var(--uilo-unit))',
+    defaultValue: 'calc(18 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-20',
@@ -948,7 +956,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 20',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(20 * var(--uilo-unit))',
+    defaultValue: 'calc(20 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-24',
@@ -956,7 +964,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 24',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(24 * var(--uilo-unit))',
+    defaultValue: 'calc(24 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-32',
@@ -964,7 +972,7 @@ export const tokenMeta = [
     labelEn: 'Font Size 32',
     group: 'typography',
     isColor: false,
-    defaultValue: 'calc(32 * var(--uilo-unit))',
+    defaultValue: 'calc(32 * var(--uilo-font-unit))',
   },
   {
     name: '--uilo-font-size-body',
@@ -976,7 +984,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-font-size-input-sm',
-    labelZh: '输入控件小号字号：桌面 12px，触屏 16px',
+    labelZh: '输入控件小号字号：桌面 12px，触屏 ≥16px',
     labelEn: 'Font Size Input Sm',
     group: 'typography',
     isColor: false,
@@ -984,7 +992,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-font-size-input-md',
-    labelZh: '输入控件中号字号：桌面 13px，触屏 16px',
+    labelZh: '输入控件中号字号：桌面 13px，触屏 ≥16px',
     labelEn: 'Font Size Input Md',
     group: 'typography',
     isColor: false,
@@ -992,7 +1000,7 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-font-size-input-lg',
-    labelZh: '输入控件大号字号：桌面 14px，触屏 16px',
+    labelZh: '输入控件大号字号：桌面 14px，触屏 ≥16px',
     labelEn: 'Font Size Input Lg',
     group: 'typography',
     isColor: false,
@@ -1393,11 +1401,11 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-scrollbar-size',
-    labelZh: '滚动条宽高',
+    labelZh: '可选细滚动条宽度；默认不接管滚动条，避免影响滚动容器布局',
     labelEn: 'Scrollbar Size',
     group: 'component',
     isColor: false,
-    defaultValue: 'var(--uilo-space-2)',
+    defaultValue: '6px',
   },
   {
     name: '--uilo-scrollbar-radius',
@@ -1601,11 +1609,11 @@ export const tokenMeta = [
   },
   {
     name: '--uilo-focus-ring-width',
-    labelZh: '焦点环宽度',
+    labelZh: '焦点环宽度；默认 0 关闭 outline 焦点环，焦点提示由组件内部状态表达',
     labelEn: 'Focus Ring Width',
     group: 'focus',
     isColor: false,
-    defaultValue: 'calc(2 * var(--uilo-unit))',
+    defaultValue: '0',
   },
   {
     name: '--uilo-focus-ring-offset',
