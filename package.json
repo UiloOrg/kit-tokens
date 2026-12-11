@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-tokens",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Uilo design tokens 与基础样式",
   "type": "module",
   "exports": {
@@ -40,8 +40,7 @@
     "typescript": "^5.7.2",
     "vite": "^6.0.5",
     "vitest": "^2.1.8",
-    "@uilo/cli-publish": "^0.1.0",
-    "@uilo/config": "^0.2.0"
+    "@uilo/cli-publish": "^0.1.0"
   },
   "engines": {
     "node": ">=24"
@@ -64,5 +63,8 @@
       "alt": "Uilo Kit",
       "width": 168
     }
+  },
+  "dependencies": {
+    "@uilo/config": "^0.2.0"
   }
 }
