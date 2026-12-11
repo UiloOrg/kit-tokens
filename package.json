@@ -24,7 +24,7 @@
     "test": "vitest run",
     "ci": "uilo-ci",
     "generate:tokens": "node scripts/generate-token-types.mjs",
-    "test:rules": "uilo-rules validate && uilo-rules check-rules && uilo-rules index --check",
+    "test:rules": "uilo-rules index --write && uilo-rules validate && uilo-rules check-rules && uilo-rules index --check",
     "prepare": "simple-git-hooks",
     "changelog": "pnpm changelog:en && pnpm changelog:zh",
     "changelog:en": "conventional-changelog -p conventionalcommits -r 0 -o CHANGELOG.md",
