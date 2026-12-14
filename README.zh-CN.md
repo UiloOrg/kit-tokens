@@ -5,13 +5,18 @@
   </picture>
 </p>
 
-# @uilo/kit-tokens
+# 设计变量 @uilo/kit-tokens
 
 [English](https://github.com/UiloOrg/kit-tokens/blob/main/README.md) | 简体中文
 
-Uilo 的 design tokens：颜色、间距、字号、圆角、阴影与主题变量，统一以 CSS 自定义属性 `--uilo-*` 暴露。
+> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
 
-- 文档：[uilo.dev/zh-CN/components/theme-customize](https://uilo.dev/zh-CN/components/theme-customize)
+Uilo design tokens：颜色、间距、字体、圆角、阴影与主题变量，以 `--uilo-*` CSS 自定义属性导出。
+
+- 分类：通用
+- 起始版本：0.1.4
+- 仓库：[UiloOrg/kit-tokens](https://github.com/UiloOrg/kit-tokens)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/kit-tokens](https://uiloorg.github.io/kit/zh-CN/components/kit-tokens)
 
 ## 安装
 
@@ -21,159 +26,415 @@ pnpm add @uilo/kit-tokens
 
 ## 使用
 
-在应用入口引入一次：
-
 ```ts
 import '@uilo/kit-tokens/style.css';
 ```
 
-组件与页面只消费变量，不硬编码颜色、间距、字号：
+组件与页面只消费变量，不硬编码颜色、间距与字号。
 
-```css
-.panel {
-  padding: var(--uilo-space-4);
-  color: var(--uilo-color-text-primary);
-  background: var(--uilo-color-bg-surface);
-  border-radius: var(--uilo-radius-lg);
-}
-```
+## API
 
-## 自定义主题
+### 函数
 
-### 深浅色与系统跟随
-
-运行时用 `setTheme` 写入 `data-theme`；`system` 会跟随系统并在系统切换时自动更新：
+#### `getSystemTheme`
 
 ```ts
-import { setTheme } from '@uilo/kit-tokens';
-
-const dispose = setTheme('system', { persistKey: 'uilo-theme' });
-// 用户选择固定主题
-setTheme('dark');
-// 组件卸载时停止监听
-dispose();
+getSystemTheme(): ResolvedTheme
 ```
 
-首屏防闪烁：在应用脚本之前内联设置主题，避免加载后再切换：
+读取系统当前深浅色。
 
-```html
-<script>
-  const saved = localStorage.getItem('uilo-theme');
-  const dark = matchMedia('(prefers-color-scheme: dark)').matches;
-  document.documentElement.dataset.theme =
-    saved === 'system' || !saved ? (dark ? 'dark' : 'light') : saved;
-</script>
-```
+**返回值**：`ResolvedTheme`
 
-### 局部主题
-
-`data-theme` 可以挂在任意容器上：容器内的组件按该主题渲染，容器外的页面主题不受影响，适合并排对比或局部区域：
-
-```html
-<section data-theme="dark">...</section>
-```
-
-### 品牌主题
-
-品牌只覆盖 semantic token，不改 primitive、不写组件选择器：
-
-```css
-[data-brand='acme'] {
-  --uilo-color-action-primary: oklch(0.55 0.21 262);
-  --uilo-color-action-primary-hover: oklch(0.5 0.21 262);
-  --uilo-color-action-primary-pressed: oklch(0.45 0.21 262);
-}
-```
+#### `resolveTheme`
 
 ```ts
-import { setBrand } from '@uilo/kit-tokens';
-
-setBrand('acme');
-setBrand(null); // 恢复默认
+resolveTheme(preference: ThemePreference): ResolvedTheme
 ```
 
-品牌色下游只有操作色。操作色浅色 `action-primary` / `hover` / `pressed` 取 `brand-700` / `800` / `900`，`action-subtle-fg` 取 `brand-800`；深色取 `brand-400` / `300` / `200`。信息色属于状态语义，默认独立（`brandInfo: none`），不随品牌变化；产品明确要求跟随时才改为 `down`，并保持色相与品牌至少相差 10°。成功 / 警告 / 危险状态色不跟随品牌。主题定制表单按项目配置文件 `docs/.vitepress/components/theme-customizer/relations.ts` 的联动关系自动提示与填充，不向最终用户开放配置。
+把偏好解析成实际主题。
 
-### 局部覆盖
+| 参数         | 类型              | 默认值 | 说明 |
+| ------------ | ----------------- | ------ | ---- |
+| `preference` | `ThemePreference` | —      | —    |
 
-只影响某个容器时，直接在该容器上覆盖变量，无需新增主题：
+**返回值**：`ResolvedTheme`
 
-```css
-.sidebar-accent {
-  --uilo-color-action-primary: var(--uilo-color-blue-700);
-}
-```
-
-需要在 JS 中临时覆盖时用 `applyTokens`，返回恢复函数：
+#### `setTheme`
 
 ```ts
-import { applyTokens } from '@uilo/kit-tokens';
-
-const restore = applyTokens({
-  'color-action-primary': 'oklch(0.5 0.2 260)',
-  'radius-lg': '10px',
-});
-restore();
+setTheme(preference: ThemePreference, options?: SetThemeOptions): (() => void)
 ```
 
-键名可写完整变量（`--uilo-*`），也可省略 `--uilo-` 前缀。
+应用主题偏好：写入 `data-theme` 与 `data-theme-preference`。
+`system` 模式下监听系统变化，返回取消监听的函数。
 
-### 统一逐项定制
+| 参数         | 类型              | 默认值 | 说明 |
+| ------------ | ----------------- | ------ | ---- |
+| `preference` | `ThemePreference` | —      | —    |
+| `options?`   | `SetThemeOptions` | `{}`   | —    |
 
-应用级统一调整任意单个 token 时用 `setTokens`；它一次写入一组覆盖，不返回恢复函数，值为 `null` 时移除该覆盖：
+**返回值**：`(() => void)`
+
+#### `getTheme`
 
 ```ts
-import { setTokens } from '@uilo/kit-tokens';
-
-setTokens({
-  'color-action-primary': '#2563eb',
-  'radius-md': '6px',
-});
-
-// 只影响某个容器
-setTokens({ 'color-action-primary': '#0ea5e9' }, { root: panelElement });
-
-// 移除覆盖
-setTokens({ 'color-action-primary': null });
+getTheme(root?: HTMLElement): ResolvedTheme
 ```
 
-声明式统一配置通过 Provider 的 `config.tokens`，适合在应用根部一次性指定：
+读取当前实际主题。
 
-```vue
-<UiloConfigProvider :config="{ tokens: { 'color-action-primary': '#2563eb' } }">
-  <App />
-</UiloConfigProvider>
-```
+| 参数    | 类型          | 默认值 | 说明 |
+| ------- | ------------- | ------ | ---- |
+| `root?` | `HTMLElement` | —      | —    |
 
-`applyTokens` 适合需要成对恢复的临时覆盖；`setTokens` 适合应用级统一主题配置。
+**返回值**：`ResolvedTheme`
 
-### 逐键说明与编辑器补全
-
-每个 token 都带中文说明与当前浅色默认值，完整清单见包内 `docs/tokens.md`。
-
-在 token 配置文件里挂载 JSON Schema，可获得逐键说明、补全与取值校验：
-
-```json
-{
-  "$schema": "./node_modules/@uilo/kit-tokens/schema/tokens.schema.json",
-  "color-action-primary": "#2563eb",
-  "radius-md": "6px"
-}
-```
+#### `setBrand`
 
 ```ts
-import schema from '@uilo/kit-tokens/schema/tokens.schema.json';
+setBrand(brand: string | null, root?: HTMLElement): void
 ```
 
-### Token 元数据
+切换品牌主题：写入 `data-brand`，`null` 恢复默认。
 
-`pnpm generate:tokens` 同时生成 `src/token-meta.ts`：每个 token 的中英文标签、分组、是否颜色、默认值，以及操作色到品牌色的联动关系。主题定制表单直接消费这份元数据来渲染列表、分组与联动建议，不要手改。新增或修改 token 只改 `tokens.css`；需要新分组或联动时再改生成器的 `GROUP_RULES` / `ACTION_COLOR_LINKS`。
+| 参数    | 类型             | 默认值 | 说明 |
+| ------- | ---------------- | ------ | ---- |
+| `brand` | `string \| null` | —      | —    |
+| `root?` | `HTMLElement`    | —      | —    |
 
-### 约定
+**返回值**：`void`
 
-- 只放原子变量与主题映射，不放组件样式或布局。
-- 新增变量先补语义层，再补 light/dark 映射。
-- 变量命名统一 `--uilo-<类别>-<语义>`，例如 `--uilo-color-bg-surface`。
-- 每个新增变量必须在声明上一行写一行中文说明，缺失时 `pnpm generate:tokens` 直接失败。
-- 品牌与局部覆盖都只覆盖 semantic token，不修改 primitive。
-- 每个主题 × 品牌组合都要验证对比度与切换无位移。
+#### `setTokens`
+
+```ts
+setTokens(tokens: SetTokenOverrides, options?: SetTokensOptions): void
+```
+
+| 参数       | 类型                | 默认值 | 说明 |
+| ---------- | ------------------- | ------ | ---- |
+| `tokens`   | `SetTokenOverrides` | —      | —    |
+| `options?` | `SetTokensOptions`  | `{}`   | —    |
+
+**返回值**：`void`
+
+#### `applyTokens`
+
+```ts
+applyTokens(tokens: TokenOverrides, root?: HTMLElement): (() => void)
+```
+
+| 参数     | 类型             | 默认值 | 说明 |
+| -------- | ---------------- | ------ | ---- |
+| `tokens` | `TokenOverrides` | —      | —    |
+| `root?`  | `HTMLElement`    | —      | —    |
+
+**返回值**：`(() => void)`
+
+### 变量
+
+| 变量           | 类型      | 值     | 说明 |
+| -------------- | --------- | ------ | ---- |
+| `Z_LAYER_BASE` | `unknown` | —      | —    |
+| `Z_LAYER_SIZE` | `number`  | `1000` | —    |
+
+### 类型定义
+
+#### `ThemePreference`
+
+主题偏好：跟随系统或固定深浅色。
+
+```ts
+'light' | 'dark' | 'system';
+```
+
+#### `ResolvedTheme`
+
+解析后的实际主题。
+
+```ts
+'light' | 'dark';
+```
+
+#### `SetThemeOptions`
+
+| 字段          | 类型                             | 默认值 | 说明                                        |
+| ------------- | -------------------------------- | ------ | ------------------------------------------- |
+| `root?`       | `HTMLElement`                    | `—`    | 承载 `data-theme` 的根元素，默认 `<html>`。 |
+| `onChange?`   | `(theme: ResolvedTheme) => void` | `—`    | 主题解析后回调，便于同步应用自身状态。      |
+| `persistKey?` | `string`                         | `—`    | 传入时把偏好写入 localStorage。             |
+
+#### `TokenOverrides`
+
+便捷覆盖 token：键可写完整变量名（`--uilo-color-action-primary`）或省略前缀（`color-action-primary`）。
+返回恢复函数，适合局部或品牌覆盖。
+
+```ts
+Partial<Record<TokenKey, string>> & Record<string, string | undefined>;
+```
+
+#### `SetTokenOverrides`
+
+setTokens 的覆盖对象；值为 null 时移除覆盖。
+
+```ts
+Partial<Record<TokenKey, string | null>> & Record<string, string | null | undefined>;
+```
+
+#### `SetTokensOptions`
+
+统一 token 定制选项。
+
+| 字段     | 类型          | 默认值 | 说明                                                 |
+| -------- | ------------- | ------ | ---------------------------------------------------- |
+| `root?`  | `HTMLElement` | `—`    | 覆盖目标；默认 `document.documentElement`。          |
+| `reset?` | `boolean`     | `—`    | 为 true 时先清除该目标上已有的 `--uilo-*` 内联覆盖。 |
+
+#### `TokenName`
+
+```ts
+| '--uilo-app-aside-collapsed-width'
+  | '--uilo-app-aside-width'
+  | '--uilo-app-footer-height'
+  | '--uilo-app-header-height'
+  | '--uilo-border-width-hairline'
+  | '--uilo-border-width-heavy'
+  | '--uilo-border-width-medium'
+  | '--uilo-border-width-strong'
+  | '--uilo-color-action-primary'
+  | '--uilo-color-action-primary-fg'
+  | '--uilo-color-action-primary-hover'
+  | '--uilo-color-action-primary-pressed'
+  | '--uilo-color-action-subtle'
+  | '--uilo-color-action-subtle-fg'
+  | '--uilo-color-amber-100'
+  | '--uilo-color-amber-300'
+  | '--uilo-color-amber-400'
+  | '--uilo-color-amber-500'
+  | '--uilo-color-amber-600'
+  | '--uilo-color-amber-700'
+  | '--uilo-color-amber-900'
+  | '--uilo-color-bg-accent'
+  | '--uilo-color-bg-canvas'
+  | '--uilo-color-bg-overlay'
+  | '--uilo-color-bg-raised'
+  | '--uilo-color-bg-skeleton'
+  | '--uilo-color-bg-skeleton-highlight'
+  | '--uilo-color-bg-subtle'
+  | '--uilo-color-bg-surface'
+  | '--uilo-color-black'
+  | '--uilo-color-blue-100'
+  | '--uilo-color-blue-200'
+  | '--uilo-color-blue-300'
+  | '--uilo-color-blue-400'
+  | '--uilo-color-blue-600'
+  | '--uilo-color-blue-700'
+  | '--uilo-color-blue-900'
+  | '--uilo-color-border-default'
+  | '--uilo-color-border-input'
+  | '--uilo-color-border-strong'
+  | '--uilo-color-border-subtle'
+  | '--uilo-color-brand-100'
+  | '--uilo-color-brand-200'
+  | '--uilo-color-brand-300'
+  | '--uilo-color-brand-400'
+  | '--uilo-color-brand-500'
+  | '--uilo-color-brand-600'
+  | '--uilo-color-brand-700'
+  | '--uilo-color-brand-800'
+  | '--uilo-color-brand-900'
+  | '--uilo-color-code-bg'
+  | '--uilo-color-focus-ring'
+  | '--uilo-color-green-100'
+  | '--uilo-color-green-300'
+  | '--uilo-color-green-400'
+  | '--uilo-color-green-500'
+  | '--uilo-color-green-600'
+  | '--uilo-color-green-700'
+  | '--uilo-color-green-900'
+  | '--uilo-color-media-arrow-bg'
+  | '--uilo-color-media-backdrop'
+  | '--uilo-color-media-control-bg'
+  | '--uilo-color-media-control-bg-hover'
+  | '--uilo-color-media-control-border'
+  | '--uilo-color-media-control-border-hover'
+  | '--uilo-color-media-fg'
+  | '--uilo-color-media-fg-muted'
+  | '--uilo-color-media-toolbar-bg'
+  | '--uilo-color-neutral-100'
+  | '--uilo-color-neutral-200'
+  | '--uilo-color-neutral-300'
+  | '--uilo-color-neutral-400'
+  | '--uilo-color-neutral-50'
+  | '--uilo-color-neutral-500'
+  | '--uilo-color-neutral-600'
+  | '--uilo-color-neutral-700'
+  | '--uilo-color-neutral-800'
+  | '--uilo-color-neutral-900'
+  | '--uilo-color-neutral-950'
+  | '--uilo-color-red-100'
+  | '--uilo-color-red-300'
+  | '--uilo-color-red-400'
+  | '--uilo-color-red-500'
+  | '--uilo-color-red-600'
+  | '--uilo-color-red-700'
+  | '--uilo-color-red-900'
+  | '--uilo-color-scrollbar-thumb'
+  | '--uilo-color-scrollbar-thumb-hover'
+  | '--uilo-color-scrollbar-track'
+  | '--uilo-color-state-danger'
+  | '--uilo-color-state-danger-bg'
+  | '--uilo-color-state-danger-fg'
+  | '--uilo-color-state-info'
+  | '--uilo-color-state-info-bg'
+  | '--uilo-color-state-info-fg'
+  | '--uilo-color-state-success'
+  | '--uilo-color-state-success-bg'
+  | '--uilo-color-state-success-fg'
+  | '--uilo-color-state-warning'
+  | '--uilo-color-state-warning-bg'
+  | '--uilo-color-state-warning-fg'
+  | '--uilo-color-text-disabled'
+  | '--uilo-color-text-inverse'
+  | '--uilo-color-text-muted'
+  | '--uilo-color-text-primary'
+  | '--uilo-color-text-secondary'
+  | '--uilo-color-white'
+  | '--uilo-control-height-lg'
+  | '--uilo-control-height-md'
+  | '--uilo-control-height-sm'
+  | '--uilo-control-height-touch'
+  | '--uilo-control-height-touch-min'
+  | '--uilo-drawer-height-lg'
+  | '--uilo-drawer-height-md'
+  | '--uilo-drawer-height-sm'
+  | '--uilo-drawer-width-lg'
+  | '--uilo-drawer-width-md'
+  | '--uilo-drawer-width-sm'
+  | '--uilo-duration-fast'
+  | '--uilo-duration-normal'
+  | '--uilo-duration-slow'
+  | '--uilo-ease-out'
+  | '--uilo-focus-ring-offset'
+  | '--uilo-focus-ring-width'
+  | '--uilo-font-mono'
+  | '--uilo-font-sans'
+  | '--uilo-font-size-12'
+  | '--uilo-font-size-13'
+  | '--uilo-font-size-14'
+  | '--uilo-font-size-16'
+  | '--uilo-font-size-18'
+  | '--uilo-font-size-20'
+  | '--uilo-font-size-24'
+  | '--uilo-font-size-32'
+  | '--uilo-font-size-body'
+  | '--uilo-font-size-input-lg'
+  | '--uilo-font-size-input-md'
+  | '--uilo-font-size-input-sm'
+  | '--uilo-font-unit'
+  | '--uilo-font-weight-medium'
+  | '--uilo-font-weight-regular'
+  | '--uilo-font-weight-semibold'
+  | '--uilo-gradient-shimmer'
+  | '--uilo-icon-size-16'
+  | '--uilo-icon-size-20'
+  | '--uilo-icon-size-24'
+  | '--uilo-letter-spacing-tight'
+  | '--uilo-line-height-body'
+  | '--uilo-line-height-none'
+  | '--uilo-line-height-normal'
+  | '--uilo-line-height-relaxed'
+  | '--uilo-line-height-snug'
+  | '--uilo-line-height-tight'
+  | '--uilo-media-control-size'
+  | '--uilo-media-control-size-sm'
+  | '--uilo-media-dot-size'
+  | '--uilo-media-image-max-width'
+  | '--uilo-pixel-offset'
+  | '--uilo-popup-width-lg'
+  | '--uilo-popup-width-md'
+  | '--uilo-popup-width-sm'
+  | '--uilo-radius-full'
+  | '--uilo-radius-lg'
+  | '--uilo-radius-md'
+  | '--uilo-radius-sm'
+  | '--uilo-radius-xl'
+  | '--uilo-radius-xs'
+  | '--uilo-row-height-compact'
+  | '--uilo-row-height-default'
+  | '--uilo-safe-area-bottom'
+  | '--uilo-safe-area-top'
+  | '--uilo-scrollbar-radius'
+  | '--uilo-scrollbar-size'
+  | '--uilo-shadow-lg'
+  | '--uilo-shadow-md'
+  | '--uilo-shadow-sm'
+  | '--uilo-size-1'
+  | '--uilo-size-1-5'
+  | '--uilo-size-10'
+  | '--uilo-size-12'
+  | '--uilo-size-120'
+  | '--uilo-size-132'
+  | '--uilo-size-14'
+  | '--uilo-size-16'
+  | '--uilo-size-160'
+  | '--uilo-size-18'
+  | '--uilo-size-2'
+  | '--uilo-size-20'
+  | '--uilo-size-22'
+  | '--uilo-size-220'
+  | '--uilo-size-24'
+  | '--uilo-size-240'
+  | '--uilo-size-26'
+  | '--uilo-size-28'
+  | '--uilo-size-280'
+  | '--uilo-size-3'
+  | '--uilo-size-32'
+  | '--uilo-size-320'
+  | '--uilo-size-34'
+  | '--uilo-size-360'
+  | '--uilo-size-4'
+  | '--uilo-size-40'
+  | '--uilo-size-420'
+  | '--uilo-size-44'
+  | '--uilo-size-48'
+  | '--uilo-size-480'
+  | '--uilo-size-6'
+  | '--uilo-size-640'
+  | '--uilo-size-72'
+  | '--uilo-size-8'
+  | '--uilo-size-96'
+  | '--uilo-space-1'
+  | '--uilo-space-10'
+  | '--uilo-space-12'
+  | '--uilo-space-16'
+  | '--uilo-space-2'
+  | '--uilo-space-3'
+  | '--uilo-space-4'
+  | '--uilo-space-6'
+  | '--uilo-space-8'
+  | '--uilo-unit'
+  | '--uilo-z-base'
+  | '--uilo-z-feedback'
+  | '--uilo-z-floating'
+  | '--uilo-z-layer-size'
+  | '--uilo-z-modal'
+```
+
+#### `BareTokenName`
+
+```ts
+TokenName extends `--uilo-${infer Rest}` ? Rest : never
+```
+
+#### `TokenKey`
+
+```ts
+TokenName | BareTokenName;
+```
+
+#### `ZLayerKey`
+
+```ts
+keyof typeof Z_LAYER_BASE
+```
