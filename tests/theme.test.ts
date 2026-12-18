@@ -81,4 +81,10 @@ describe('主题工具', () => {
     restore();
     expect(document.documentElement.style.getPropertyValue('--uilo-color-action-primary')).toBe('');
   });
+
+  it('getTheme 无偏好时读取 data-theme，未设置回退 light', () => {
+    expect(getTheme()).toBe('light');
+    document.documentElement.dataset.theme = 'dark';
+    expect(getTheme()).toBe('dark');
+  });
 });
