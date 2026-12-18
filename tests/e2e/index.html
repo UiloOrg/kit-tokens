@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>E2E fixture</title>
+  </head>
+  <body>
+    <main id="app">
+      <h1 id="lab-title">tokens lab</h1>
+      <button id="check-meta" type="button">校验 CSS 与元数据</button>
+      <pre id="result-meta" data-state="pending"></pre>
+      <button id="run-theme" type="button">校验主题与品牌</button>
+      <pre id="result-theme" data-state="pending"></pre>
+      <button id="run-system-theme" type="button">启动系统主题</button>
+      <button id="dispose-system-theme" type="button">取消系统主题</button>
+      <pre id="result-system" data-state="pending"></pre>
+      <button id="run-tokens" type="button">校验 token API</button>
+      <pre id="result-tokens" data-state="pending"></pre>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
