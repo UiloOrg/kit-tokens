@@ -57,14 +57,6 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "uilo": {
-    "readmeBanner": {
-      "light": "./assets/uilo-kit-lockup.svg",
-      "dark": "./assets/uilo-kit-lockup-dark.svg",
-      "alt": "Uilo Kit",
-      "width": 168
-    }
-  },
   "dependencies": {
     "@uilo/config": "^0.2.0"
   }
