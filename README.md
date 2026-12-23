@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-tokens/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Uilo design tokens: colors, spacing, typography, radii, shadows and theme variables exposed as `--uilo-*` CSS custom properties.
 
 - Category: Commons

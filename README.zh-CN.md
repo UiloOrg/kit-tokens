@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-tokens/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 Uilo design tokens：颜色、间距、字体、圆角、阴影与主题变量，以 `--uilo-*` CSS 自定义属性导出。
 
 - 分类：通用
