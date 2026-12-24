@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-tokens/blob/main/README.
 Uilo design tokens: colors, spacing, typography, radii, shadows and theme variables exposed as `--uilo-*` CSS custom properties.
 
 - Category: Commons
-- Since: 0.1.4
 - Repository: [UiloOrg/kit-tokens](https://github.com/UiloOrg/kit-tokens)
 - Documentation: [uiloorg.github.io/kit/components/kit-tokens](https://uiloorg.github.io/kit/components/kit-tokens)
 

@@ -12,7 +12,6 @@
 Uilo design tokens：颜色、间距、字体、圆角、阴影与主题变量，以 `--uilo-*` CSS 自定义属性导出。
 
 - 分类：通用
-- 起始版本：0.1.4
 - 仓库：[UiloOrg/kit-tokens](https://github.com/UiloOrg/kit-tokens)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-tokens](https://uiloorg.github.io/kit/zh-CN/components/kit-tokens)
 
