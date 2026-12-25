@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-tokens",
   "version": "1.0.0",
-  "description": "Uilo design tokens 与基础样式",
+  "description": "Uilo design tokens and base styles",
   "type": "module",
   "exports": {
     ".": {

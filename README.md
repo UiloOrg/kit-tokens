@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -39,7 +39,7 @@ Components and pages consume variables only and never hardcode colors, spacing o
 getSystemTheme(): ResolvedTheme
 ```
 
-**Returns**：`ResolvedTheme`
+**Returns**: `ResolvedTheme`
 
 #### `resolveTheme`
 
@@ -51,7 +51,7 @@ resolveTheme(preference: ThemePreference): ResolvedTheme
 | ------------ | ----------------- | ------- | ----------- |
 | `preference` | `ThemePreference` | —       | —           |
 
-**Returns**：`ResolvedTheme`
+**Returns**: `ResolvedTheme`
 
 #### `setTheme`
 
@@ -64,7 +64,7 @@ setTheme(preference: ThemePreference, options?: SetThemeOptions): (() => void)
 | `preference` | `ThemePreference` | —       | —           |
 | `options?`   | `SetThemeOptions` | `{}`    | —           |
 
-**Returns**：`(() => void)`
+**Returns**: `(() => void)`
 
 #### `getTheme`
 
@@ -76,7 +76,7 @@ getTheme(root?: HTMLElement): ResolvedTheme
 | --------- | ------------- | ------- | ----------- |
 | `root?`   | `HTMLElement` | —       | —           |
 
-**Returns**：`ResolvedTheme`
+**Returns**: `ResolvedTheme`
 
 #### `setBrand`
 
@@ -89,7 +89,7 @@ setBrand(brand: string | null, root?: HTMLElement): void
 | `brand`   | `string \| null` | —       | —           |
 | `root?`   | `HTMLElement`    | —       | —           |
 
-**Returns**：`void`
+**Returns**: `void`
 
 #### `setTokens`
 
@@ -102,7 +102,7 @@ setTokens(tokens: SetTokenOverrides, options?: SetTokensOptions): void
 | `tokens`   | `SetTokenOverrides` | —       | —           |
 | `options?` | `SetTokensOptions`  | `{}`    | —           |
 
-**Returns**：`void`
+**Returns**: `void`
 
 #### `applyTokens`
 
@@ -115,7 +115,7 @@ applyTokens(tokens: TokenOverrides, root?: HTMLElement): (() => void)
 | `tokens`  | `TokenOverrides` | —       | —           |
 | `root?`   | `HTMLElement`    | —       | —           |
 
-**Returns**：`(() => void)`
+**Returns**: `(() => void)`
 
 ### Variables
 
