@@ -792,14 +792,14 @@
 /* 触屏设备：提升热区、输入字号与小字号（12/13/14 各升一档），布局单位保持 px */
 @media (pointer: coarse) {
   :root {
-    --uilo-control-height-touch: 44px;
+    --uilo-control-height-touch: calc(44 * var(--uilo-pixel-offset));
     --uilo-control-height-touch-min: var(--uilo-control-height-touch);
     --uilo-font-size-12: calc(13 * var(--uilo-font-unit));
     --uilo-font-size-13: calc(14 * var(--uilo-font-unit));
     --uilo-font-size-14: calc(16 * var(--uilo-font-unit));
-    --uilo-font-size-input-sm: max(16px, 1rem);
-    --uilo-font-size-input-md: max(16px, 1rem);
-    --uilo-font-size-input-lg: max(16px, 1rem);
+    --uilo-font-size-input-sm: max(calc(16 * var(--uilo-pixel-offset)), 1rem);
+    --uilo-font-size-input-md: max(calc(16 * var(--uilo-pixel-offset)), 1rem);
+    --uilo-font-size-input-lg: max(calc(16 * var(--uilo-pixel-offset)), 1rem);
   }
 
   /* 显式关闭移动端增强时回到桌面尺寸 */
@@ -816,14 +816,14 @@
 
 /* 文档站移动预览：iframe 为桌面上下文，用 data 属性模拟触控设备 */
 :root[data-uilo-touch] {
-  --uilo-control-height-touch: 44px;
+  --uilo-control-height-touch: calc(44 * var(--uilo-pixel-offset));
   --uilo-control-height-touch-min: var(--uilo-control-height-touch);
   --uilo-font-size-12: calc(13 * var(--uilo-font-unit));
   --uilo-font-size-13: calc(14 * var(--uilo-font-unit));
   --uilo-font-size-14: calc(16 * var(--uilo-font-unit));
-  --uilo-font-size-input-sm: max(16px, 1rem);
-  --uilo-font-size-input-md: max(16px, 1rem);
-  --uilo-font-size-input-lg: max(16px, 1rem);
+  --uilo-font-size-input-sm: max(calc(16 * var(--uilo-pixel-offset)), 1rem);
+  --uilo-font-size-input-md: max(calc(16 * var(--uilo-pixel-offset)), 1rem);
+  --uilo-font-size-input-lg: max(calc(16 * var(--uilo-pixel-offset)), 1rem);
 }
 
 :root[data-uilo-touch][data-uilo-mobile='off'] {
