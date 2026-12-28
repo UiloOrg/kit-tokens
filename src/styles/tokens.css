@@ -3,310 +3,454 @@
   color-scheme: light;
 
   /* Primitive: 品牌色（默认紫罗兰 Linear #5E6AD2，可整体替换为任意品牌色） */
+
   /* 品牌色 100，浅色强调底 */
   --uilo-color-brand-100: oklch(0.95 0.03 275);
+
   /* 品牌色 200，深色按下 */
   --uilo-color-brand-200: oklch(0.9 0.06 275);
+
   /* 品牌色 300，深色悬停 */
   --uilo-color-brand-300: oklch(0.82 0.1 275);
+
   /* 品牌色 400，深色主操作 */
   --uilo-color-brand-400: oklch(0.73 0.13 275);
+
   /* 品牌色 500，焦点环与辅助强调 */
   --uilo-color-brand-500: oklch(0.67 0.15 275);
+
   /* 品牌色 600，中深品牌档 */
   --uilo-color-brand-600: oklch(0.62 0.16 275);
+
   /* 品牌色 700，浅色主操作 */
   --uilo-color-brand-700: oklch(0.54 0.15 275);
+
   /* 品牌色 800，浅色悬停与浅底文字 */
   --uilo-color-brand-800: oklch(0.46 0.13 275);
+
   /* 品牌色 900，浅色按下与深色强调底 */
   --uilo-color-brand-900: oklch(0.33 0.09 275);
 
   /* Primitive: color (OKLCH) */
+
   /* 纯白基础色 */
   --uilo-color-white: oklch(1 0 0);
+
   /* 纯黑基础色 */
   --uilo-color-black: oklch(0 0 0);
+
   /* 中性色 50，最浅一档 */
   --uilo-color-neutral-50: oklch(0.985 0 0);
+
   /* 中性色 100，次级背景 */
   --uilo-color-neutral-100: oklch(0.97 0 0);
+
   /* 中性色 200，默认描边 */
   --uilo-color-neutral-200: oklch(0.922 0 0);
+
   /* 中性色 300，输入框描边 */
   --uilo-color-neutral-300: oklch(0.87 0 0);
+
   /* 中性色 400，禁用文字 */
   --uilo-color-neutral-400: oklch(0.708 0 0);
+
   /* 中性色 500，弱化文字 */
   --uilo-color-neutral-500: oklch(0.556 0 0);
+
   /* 中性色 600，深色次级文字 */
   --uilo-color-neutral-600: oklch(0.439 0 0);
+
   /* 中性色 700，深色正文 */
   --uilo-color-neutral-700: oklch(0.371 0 0);
+
   /* 中性色 800，深色悬浮层 */
   --uilo-color-neutral-800: oklch(0.269 0 0);
+
   /* 中性色 900，深色表面 */
   --uilo-color-neutral-900: oklch(0.205 0 0);
+
   /* 中性色 950，最深底色 */
   --uilo-color-neutral-950: oklch(0.145 0 0);
+
   /* 信息色 100，浅色信息底 */
   --uilo-color-blue-100: oklch(0.93 0.034 255);
+
   /* 信息色 200，浅色信息描边 */
   --uilo-color-blue-200: oklch(0.87 0.065 255);
+
   /* 信息色 300，深色信息悬停 */
   --uilo-color-blue-300: oklch(0.785 0.115 255);
+
   /* 信息色 400，深色信息主色 */
   --uilo-color-blue-400: oklch(0.673 0.182 255);
+
   /* 信息色 600，信息主色 */
   --uilo-color-blue-600: oklch(0.511 0.262 255);
+
   /* 信息色 700，信息文字 */
   --uilo-color-blue-700: oklch(0.457 0.24 255);
+
   /* 信息色 900，深色信息底 */
   --uilo-color-blue-900: oklch(0.359 0.144 255);
+
   /* 成功色 100，浅色成功底 */
   --uilo-color-green-100: oklch(0.95 0.052 163.051);
+
   /* 成功色 300，深色成功前景 */
   --uilo-color-green-300: oklch(0.845 0.143 164.978);
+
   /* 成功色 400，深色成功主色 */
   --uilo-color-green-400: oklch(0.765 0.177 163.223);
+
   /* 成功色 500，成功辅助色 */
   --uilo-color-green-500: oklch(0.696 0.17 162.48);
+
   /* 成功色 600，成功主色 */
   --uilo-color-green-600: oklch(0.596 0.145 163.225);
+
   /* 成功色 700，成功文字 */
   --uilo-color-green-700: oklch(0.508 0.118 165.612);
+
   /* 成功色 900，深色成功底 */
   --uilo-color-green-900: oklch(0.262 0.051 172.552);
+
   /* 警告色 100，浅色警告底 */
   --uilo-color-amber-100: oklch(0.962 0.059 95.617);
+
   /* 警告色 300，深色警告前景 */
   --uilo-color-amber-300: oklch(0.879 0.169 91.605);
+
   /* 警告色 400，深色警告主色 */
   --uilo-color-amber-400: oklch(0.828 0.189 84.429);
+
   /* 警告色 500，警告辅助色 */
   --uilo-color-amber-500: oklch(0.769 0.188 70.08);
+
   /* 警告色 600，警告主色 */
   --uilo-color-amber-600: oklch(0.666 0.179 58.318);
+
   /* 警告色 700，警告文字 */
   --uilo-color-amber-700: oklch(0.555 0.163 48.998);
+
   /* 警告色 900，深色警告底 */
   --uilo-color-amber-900: oklch(0.279 0.077 45.635);
+
   /* 危险色 100，浅色危险底 */
   --uilo-color-red-100: oklch(0.936 0.032 17.717);
+
   /* 危险色 300，深色危险前景 */
   --uilo-color-red-300: oklch(0.808 0.114 19.571);
+
   /* 危险色 400，深色危险主色 */
   --uilo-color-red-400: oklch(0.704 0.191 22.216);
+
   /* 危险色 500，危险辅助色 */
   --uilo-color-red-500: oklch(0.637 0.237 25.331);
+
   /* 危险色 600，危险主色 */
   --uilo-color-red-600: oklch(0.577 0.245 27.325);
+
   /* 危险色 700，危险文字 */
   --uilo-color-red-700: oklch(0.505 0.213 27.518);
+
   /* 危险色 900，深色危险底 */
   --uilo-color-red-900: oklch(0.258 0.092 26.042);
 
   /* Primitive: spacing (4px base) */
+
   /* 间距 1 档，4px */
   --uilo-space-1: calc(4 * var(--uilo-unit));
+
   /* 间距 2 档，8px */
   --uilo-space-2: calc(8 * var(--uilo-unit));
+
   /* 间距 3 档，12px */
   --uilo-space-3: calc(12 * var(--uilo-unit));
+
   /* 间距 4 档，16px */
   --uilo-space-4: calc(16 * var(--uilo-unit));
+
   /* 间距 6 档，24px */
   --uilo-space-6: calc(24 * var(--uilo-unit));
+
   /* 间距 8 档，32px */
   --uilo-space-8: calc(32 * var(--uilo-unit));
+
   /* 间距 10 档，40px */
   --uilo-space-10: calc(40 * var(--uilo-unit));
+
   /* 间距 12 档，48px */
   --uilo-space-12: calc(48 * var(--uilo-unit));
+
   /* 间距 16 档，64px */
   --uilo-space-16: calc(64 * var(--uilo-unit));
 
   /* 基础边框宽度，1px 描边 */
   --uilo-border-width-hairline: 1px;
+
   /* 中等边框宽度，1.5px 勾选与细线 */
   --uilo-border-width-medium: 1.5px;
+
   /* 强调边框宽度，2px 选中与描边 */
   --uilo-border-width-strong: 2px;
+
   /* 粗边框宽度，3px 图形描边 */
   --uilo-border-width-heavy: 3px;
+
   /* 1px 像素对齐偏移，用于负边距与位置微调 */
   --uilo-pixel-offset: 1px;
+
   /* 设计像素单位：布局专用，桌面与触屏都保持 1px */
   --uilo-unit: 1px;
+
   /* 字号单位：默认 16px 根字号下为 1px，随用户字体设置缩放 */
   --uilo-font-unit: 0.0625rem;
+
   /* 组件内在尺寸档位：桌面为设计 px，触屏按单位换算为 rem */
   --uilo-size-1: calc(1 * var(--uilo-unit));
+
   /* 尺寸 1.5 */
   --uilo-size-1-5: calc(1.5 * var(--uilo-unit));
+
   /* 尺寸 2 */
   --uilo-size-2: calc(2 * var(--uilo-unit));
+
   /* 尺寸 3 */
   --uilo-size-3: calc(3 * var(--uilo-unit));
+
   /* 尺寸 4 */
   --uilo-size-4: calc(4 * var(--uilo-unit));
+
   /* 尺寸 6 */
   --uilo-size-6: calc(6 * var(--uilo-unit));
+
   /* 尺寸 8 */
   --uilo-size-8: calc(8 * var(--uilo-unit));
+
   /* 尺寸 10 */
   --uilo-size-10: calc(10 * var(--uilo-unit));
+
   /* 尺寸 12 */
   --uilo-size-12: calc(12 * var(--uilo-unit));
+
   /* 尺寸 14 */
   --uilo-size-14: calc(14 * var(--uilo-unit));
+
   /* 尺寸 16 */
   --uilo-size-16: calc(16 * var(--uilo-unit));
+
   /* 尺寸 18 */
   --uilo-size-18: calc(18 * var(--uilo-unit));
+
   /* 尺寸 20 */
   --uilo-size-20: calc(20 * var(--uilo-unit));
+
   /* 尺寸 22 */
   --uilo-size-22: calc(22 * var(--uilo-unit));
+
   /* 尺寸 24 */
   --uilo-size-24: calc(24 * var(--uilo-unit));
+
   /* 尺寸 26 */
   --uilo-size-26: calc(26 * var(--uilo-unit));
+
   /* 尺寸 28 */
   --uilo-size-28: calc(28 * var(--uilo-unit));
+
   /* 尺寸 32 */
   --uilo-size-32: calc(32 * var(--uilo-unit));
+
   /* 尺寸 34 */
   --uilo-size-34: calc(34 * var(--uilo-unit));
+
   /* 尺寸 40 */
   --uilo-size-40: calc(40 * var(--uilo-unit));
+
   /* 尺寸 44 */
   --uilo-size-44: calc(44 * var(--uilo-unit));
+
   /* 尺寸 48 */
   --uilo-size-48: calc(48 * var(--uilo-unit));
+
   /* 尺寸 72 */
   --uilo-size-72: calc(72 * var(--uilo-unit));
+
   /* 尺寸 96 */
   --uilo-size-96: calc(96 * var(--uilo-unit));
+
   /* 尺寸 120 */
   --uilo-size-120: calc(120 * var(--uilo-unit));
+
   /* 尺寸 132 */
   --uilo-size-132: calc(132 * var(--uilo-unit));
+
   /* 尺寸 160 */
   --uilo-size-160: calc(160 * var(--uilo-unit));
+
   /* 尺寸 220 */
   --uilo-size-220: calc(220 * var(--uilo-unit));
+
   /* 尺寸 240 */
   --uilo-size-240: calc(240 * var(--uilo-unit));
+
   /* 尺寸 280 */
   --uilo-size-280: calc(280 * var(--uilo-unit));
+
   /* 尺寸 320 */
   --uilo-size-320: calc(320 * var(--uilo-unit));
+
   /* 尺寸 360 */
   --uilo-size-360: calc(360 * var(--uilo-unit));
+
   /* 尺寸 420 */
   --uilo-size-420: calc(420 * var(--uilo-unit));
+
   /* 尺寸 480 */
   --uilo-size-480: calc(480 * var(--uilo-unit));
+
   /* 尺寸 640 */
   --uilo-size-640: calc(640 * var(--uilo-unit));
 
   /* Primitive: radius */
+
   /* 微圆角，4px，复选框等小控件 */
   --uilo-radius-xs: calc(4 * var(--uilo-unit));
+
   /* 小圆角，6px */
   --uilo-radius-sm: calc(6 * var(--uilo-unit));
+
   /* 中圆角，8px */
   --uilo-radius-md: calc(8 * var(--uilo-unit));
+
   /* 大圆角，10px */
   --uilo-radius-lg: calc(10 * var(--uilo-unit));
+
   /* 超大圆角，14px */
   --uilo-radius-xl: calc(14 * var(--uilo-unit));
+
   /* 胶囊圆角，9999px */
   --uilo-radius-full: 9999px;
 
   /* Primitive: typography */
+
   /* 无衬线字体栈（界面正文） */
   --uilo-font-sans:
     system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
   /* 等宽字体栈（代码与数字） */
   --uilo-font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
   /* 字号 12px，辅助说明；触屏提升到 13px */
   --uilo-font-size-12: calc(12 * var(--uilo-font-unit));
+
   /* 字号 13px，默认正文；触屏提升到 14px */
   --uilo-font-size-13: calc(13 * var(--uilo-font-unit));
+
   /* 字号 14px，舒适正文；触屏提升到 16px */
   --uilo-font-size-14: calc(14 * var(--uilo-font-unit));
+
   /* 字号 16px，移动端输入最小字号 */
   --uilo-font-size-16: calc(16 * var(--uilo-font-unit));
+
   /* 字号 18px，小标题 */
   --uilo-font-size-18: calc(18 * var(--uilo-font-unit));
+
   /* 字号 20px，区块标题 */
   --uilo-font-size-20: calc(20 * var(--uilo-font-unit));
+
   /* 字号 24px，页面标题 */
   --uilo-font-size-24: calc(24 * var(--uilo-font-unit));
+
   /* 字号 32px，大号展示标题 */
   --uilo-font-size-32: calc(32 * var(--uilo-font-unit));
+
   /* 正文默认字号，引用 13px */
   --uilo-font-size-body: var(--uilo-font-size-13);
+
   /* 输入控件小号字号：桌面 12px，触屏 ≥16px */
   --uilo-font-size-input-sm: var(--uilo-font-size-12);
+
   /* 输入控件中号字号：桌面 13px，触屏 ≥16px */
   --uilo-font-size-input-md: var(--uilo-font-size-13);
+
   /* 输入控件大号字号：桌面 14px，触屏 ≥16px */
   --uilo-font-size-input-lg: var(--uilo-font-size-14);
+
   /* 行高 1，单行居中元素 */
   --uilo-line-height-none: 1;
+
   /* 行高 1.4，紧凑排版 */
   --uilo-line-height-tight: 1.4;
+
   /* 行高 1.35，表单控件 */
   --uilo-line-height-snug: 1.35;
+
   /* 行高 1.45，正文 */
   --uilo-line-height-body: 1.45;
+
   /* 行高 1.5，默认段落 */
   --uilo-line-height-normal: 1.5;
+
   /* 行高 1.6，长文阅读 */
   --uilo-line-height-relaxed: 1.6;
+
   /* 常规字重 400 */
   --uilo-font-weight-regular: 400;
+
   /* 中等字重 500，强调与按钮 */
   --uilo-font-weight-medium: 500;
+
   /* 半粗字重 600，标题 */
   --uilo-font-weight-semibold: 600;
+
   /* 紧凑字距 -0.01em，大字号标题 */
   --uilo-letter-spacing-tight: -0.01em;
 
   /* Primitive: icon size */
+
   /* 小图标尺寸，16px */
   --uilo-icon-size-16: calc(16 * var(--uilo-unit));
+
   /* 默认图标尺寸，20px */
   --uilo-icon-size-20: calc(20 * var(--uilo-unit));
+
   /* 大图标尺寸，24px */
   --uilo-icon-size-24: calc(24 * var(--uilo-unit));
 
   /* Primitive: density */
+
   /* 小控件高度，30px */
   --uilo-control-height-sm: calc(30 * var(--uilo-unit));
+
   /* 中控件高度，34px（默认） */
   --uilo-control-height-md: calc(34 * var(--uilo-unit));
+
   /* 大控件高度，38px */
   --uilo-control-height-lg: calc(38 * var(--uilo-unit));
+
   /* 触控最小高度，44px */
   --uilo-control-height-touch: calc(44 * var(--uilo-unit));
+
   /* 触控最小热区：桌面为 0，触屏提升到 44px */
   --uilo-control-height-touch-min: calc(0 * var(--uilo-unit));
+
   /* 紧凑表格行高，36px */
   --uilo-row-height-compact: calc(36 * var(--uilo-unit));
+
   /* 默认表格行高，40px */
   --uilo-row-height-default: calc(40 * var(--uilo-unit));
 
   /* Primitive: shadow */
+
   /* 小阴影，卡片与输入 */
   --uilo-shadow-sm: 0 1px 2px oklch(0.2 0.02 260 / 0.05), 0 1px 3px oklch(0.2 0.02 260 / 0.08);
+
   /* 中阴影，下拉与弹层 */
   --uilo-shadow-md: 0 2px 6px oklch(0.2 0.02 260 / 0.05), 0 8px 24px oklch(0.2 0.02 260 / 0.1);
+
   /* 大阴影，模态框 */
   --uilo-shadow-lg: 0 2px 8px oklch(0.2 0.02 260 / 0.06), 0 16px 40px oklch(0.2 0.02 260 / 0.14);
+
   /* 骨架屏微光渐变 */
   --uilo-gradient-shimmer: linear-gradient(
     90deg,
@@ -316,193 +460,273 @@
   );
 
   /* Primitive: motion */
+
   /* 快速过渡，150ms */
   --uilo-duration-fast: 150ms;
+
   /* 默认过渡，200ms */
   --uilo-duration-normal: 200ms;
+
   /* 慢速过渡，250ms（展开与关闭） */
   --uilo-duration-slow: 250ms;
+
   /* 标准缓出曲线 */
   --uilo-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Semantic: text */
+
   /* 主文字色，正文与标题 */
   --uilo-color-text-primary: var(--uilo-color-neutral-900);
+
   /* 次级文字色，说明与标签 */
   --uilo-color-text-secondary: var(--uilo-color-neutral-700);
+
   /* 弱化文字色，占位与提示 */
   --uilo-color-text-muted: var(--uilo-color-neutral-500);
+
   /* 禁用文字色 */
   --uilo-color-text-disabled: var(--uilo-color-neutral-400);
+
   /* 反色文字，用于主色背景之上 */
   --uilo-color-text-inverse: var(--uilo-color-white);
 
   /* Semantic: background */
+
   /* 页面画布底色 */
   --uilo-color-bg-canvas: var(--uilo-color-neutral-50);
+
   /* 内容表面底色（卡片、面板） */
   --uilo-color-bg-surface: var(--uilo-color-white);
+
   /* 悬浮表面底色（浮层、弹窗） */
   --uilo-color-bg-raised: var(--uilo-color-white);
+
   /* 次级填充底色 */
   --uilo-color-bg-subtle: var(--uilo-color-neutral-100);
+
   /* 强调填充底色 */
   --uilo-color-bg-accent: var(--uilo-color-neutral-100);
+
   /* 骨架屏填充色 */
   --uilo-color-bg-skeleton: var(--uilo-color-neutral-200);
+
   /* 骨架屏微光高亮 */
   --uilo-color-bg-skeleton-highlight: var(--uilo-color-neutral-100);
+
   /* 遮罩层底色（弹窗背景） */
   --uilo-color-bg-overlay: oklch(0.145 0 0 / 0.5);
 
   /* Semantic: border */
+
   /* 默认描边色 */
   --uilo-color-border-default: var(--uilo-color-neutral-200);
+
   /* 次级描边色，分割线 */
   --uilo-color-border-subtle: var(--uilo-color-neutral-100);
+
   /* 强描边色，悬停与强调边界 */
   --uilo-color-border-strong: var(--uilo-color-neutral-400);
+
   /* 输入框描边色 */
   --uilo-color-border-input: var(--uilo-color-neutral-300);
 
   /* Semantic: scrollbar */
+
   /* 滚动条滑块颜色 */
   --uilo-color-scrollbar-thumb: var(--uilo-color-neutral-300);
+
   /* 滚动条滑块悬停颜色 */
   --uilo-color-scrollbar-thumb-hover: var(--uilo-color-neutral-400);
+
   /* 滚动条轨道颜色 */
   --uilo-color-scrollbar-track: transparent;
+
   /* 代码块背景 */
   --uilo-color-code-bg: var(--uilo-color-black);
+
   /* 可选细滚动条宽度；默认不接管滚动条，避免影响滚动容器布局 */
   --uilo-scrollbar-size: 6px;
+
   /* 滚动条圆角 */
   --uilo-scrollbar-radius: var(--uilo-radius-full);
 
   /* Semantic: action */
+
   /* 主操作色，主按钮与选中态 */
   --uilo-color-action-primary: var(--uilo-color-brand-700);
+
   /* 主操作悬停色 */
   --uilo-color-action-primary-hover: var(--uilo-color-brand-800);
+
   /* 主操作按下色 */
   --uilo-color-action-primary-pressed: var(--uilo-color-brand-900);
+
   /* 主操作前景色，主色背景上的文字 */
   --uilo-color-action-primary-fg: var(--uilo-color-white);
+
   /* 主操作浅底色，次级按钮与标签 */
   --uilo-color-action-subtle: var(--uilo-color-brand-100);
+
   /* 主操作浅底上的文字色 */
   --uilo-color-action-subtle-fg: var(--uilo-color-brand-800);
 
   /* Semantic: state */
+
   /* 成功主色，图标与描边 */
   --uilo-color-state-success: var(--uilo-color-green-600);
+
   /* 警告主色，图标与描边 */
   --uilo-color-state-warning: var(--uilo-color-amber-600);
+
   /* 危险主色，删除与错误 */
   --uilo-color-state-danger: var(--uilo-color-red-600);
+
   /* 信息主色，提示与说明 */
   --uilo-color-state-info: var(--uilo-color-blue-600);
+
   /* 成功浅底，提示条背景 */
   --uilo-color-state-success-bg: var(--uilo-color-green-100);
+
   /* 警告浅底，提示条背景 */
   --uilo-color-state-warning-bg: var(--uilo-color-amber-100);
+
   /* 危险浅底，错误提示背景 */
   --uilo-color-state-danger-bg: var(--uilo-color-red-100);
+
   /* 信息浅底，提示条背景 */
   --uilo-color-state-info-bg: var(--uilo-color-blue-100);
+
   /* 成功文字色，浅底上的文本 */
   --uilo-color-state-success-fg: var(--uilo-color-green-700);
+
   /* 警告文字色，浅底上的文本 */
   --uilo-color-state-warning-fg: var(--uilo-color-amber-700);
+
   /* 危险文字色，浅底上的文本 */
   --uilo-color-state-danger-fg: var(--uilo-color-red-700);
+
   /* 信息文字色，浅底上的文本 */
   --uilo-color-state-info-fg: var(--uilo-color-blue-700);
 
   /* Semantic: z-index
      四层：1000 页面固定、2000 非模态浮层、3000 模态（遮罩+面板同层）、
      4000 全局反馈；同层内按 1 递增。 */
+
   /* 每层可用槽位数量，同层从基数起按 1 递增，超出即视为该层耗尽 */
   --uilo-z-layer-size: 1000;
+
   /* 页面固定层：导航、Tabbar、Sticky、固定操作 */
   --uilo-z-base: 1000;
+
   /* 非模态浮层：下拉、Popover、Select 面板 */
   --uilo-z-floating: 2000;
+
   /* 模态层：遮罩与面板同属一层，保证后开模态的遮罩能盖住前一个面板 */
   --uilo-z-modal: 3000;
+
   /* 全局反馈层：Toast、Tooltip、Loading；同层从 4000 起按 1 递增 */
   --uilo-z-feedback: 4000;
 
   /* Semantic: focus */
+
   /* 焦点环颜色 */
   --uilo-color-focus-ring: var(--uilo-color-brand-600);
+
   /* 焦点环宽度；默认 0 关闭 outline 焦点环，焦点提示由组件内部状态表达 */
   --uilo-focus-ring-width: 0;
+
   /* 焦点环与元素间距 */
   --uilo-focus-ring-offset: calc(2 * var(--uilo-unit));
 
   /* Component: media（图片查看器与轮播的深色媒体层，固定在深色背景上使用，不随主题切换） */
+
   /* 媒体全屏遮罩色 */
   --uilo-color-media-backdrop: oklch(0 0 0 / 0.88);
+
   /* 媒体层前景色，图标与文字 */
   --uilo-color-media-fg: var(--uilo-color-white);
+
   /* 媒体层弱化前景色，未激活指示点 */
   --uilo-color-media-fg-muted: oklch(1 0 0 / 0.4);
+
   /* 媒体控件背景色 */
   --uilo-color-media-control-bg: oklch(1 0 0 / 0.16);
+
   /* 媒体控件悬停背景色 */
   --uilo-color-media-control-bg-hover: oklch(1 0 0 / 0.28);
+
   /* 媒体控件描边色 */
   --uilo-color-media-control-border: oklch(1 0 0 / 0.2);
+
   /* 媒体控件悬停描边色 */
   --uilo-color-media-control-border-hover: oklch(1 0 0 / 0.48);
+
   /* 媒体工具条背景色 */
   --uilo-color-media-toolbar-bg: oklch(0 0 0 / 0.45);
+
   /* 媒体箭头背景色 */
   --uilo-color-media-arrow-bg: oklch(0 0 0 / 0.32);
+
   /* 媒体工具条按钮尺寸 */
   --uilo-media-control-size: calc(40 * var(--uilo-unit));
+
   /* 媒体工具条按钮小屏尺寸 */
   --uilo-media-control-size-sm: calc(36 * var(--uilo-unit));
+
   /* 媒体指示点尺寸 */
   --uilo-media-dot-size: calc(6 * var(--uilo-unit));
+
   /* 媒体图片最大展示宽度 */
   --uilo-media-image-max-width: calc(1280 * var(--uilo-unit));
 
   /* Component: popup 宽度档位 */
+
   /* 浮层小号宽度 */
   --uilo-popup-width-sm: calc(360 * var(--uilo-unit));
+
   /* 浮层中号宽度 */
   --uilo-popup-width-md: calc(480 * var(--uilo-unit));
+
   /* 浮层大号宽度 */
   --uilo-popup-width-lg: calc(640 * var(--uilo-unit));
 
   /* Component: app shell 默认尺寸 */
+
   /* 页头高度 */
   --uilo-app-header-height: calc(60 * var(--uilo-unit));
+
   /* 页脚高度 */
   --uilo-app-footer-height: calc(60 * var(--uilo-unit));
+
   /* 侧栏宽度 */
   --uilo-app-aside-width: calc(300 * var(--uilo-unit));
+
   /* 侧栏折叠宽度 */
   --uilo-app-aside-collapsed-width: calc(64 * var(--uilo-unit));
 
   /* Component: drawer 尺寸档位 */
+
   /* 抽屉小号宽度 */
   --uilo-drawer-width-sm: calc(320 * var(--uilo-unit));
+
   /* 抽屉中号宽度 */
   --uilo-drawer-width-md: calc(420 * var(--uilo-unit));
+
   /* 抽屉大号宽度 */
   --uilo-drawer-width-lg: calc(560 * var(--uilo-unit));
+
   /* 抽屉小号高度（上下方向） */
   --uilo-drawer-height-sm: calc(240 * var(--uilo-unit));
+
   /* 抽屉中号高度（上下方向） */
   --uilo-drawer-height-md: calc(320 * var(--uilo-unit));
+
   /* 抽屉大号高度（上下方向） */
   --uilo-drawer-height-lg: calc(400 * var(--uilo-unit));
 
   /* 底部安全区，适配 iPhone 刘海与 Home Indicator；非安全区为 0 */
   --uilo-safe-area-bottom: env(safe-area-inset-bottom, 0px);
+
   /* 顶部安全区，适配 iPhone 刘海；非安全区为 0 */
   --uilo-safe-area-top: env(safe-area-inset-top, 0px);
 }
@@ -522,8 +746,10 @@
   --uilo-color-bg-raised: var(--uilo-color-neutral-800);
   --uilo-color-bg-subtle: var(--uilo-color-neutral-900);
   --uilo-color-bg-accent: var(--uilo-color-neutral-800);
+
   /* 骨架屏填充色 */
   --uilo-color-bg-skeleton: var(--uilo-color-neutral-800);
+
   /* 骨架屏微光高亮 */
   --uilo-color-bg-skeleton-highlight: var(--uilo-color-neutral-700);
   --uilo-color-bg-overlay: oklch(0 0 0 / 0.6);
