@@ -69,9 +69,7 @@ const runMeta = (): string => {
     actionColorLinks.find((link) => link.child === '--uilo-color-focus-ring')?.parent ?? '';
   const metaChecks = [
     tokenMeta.length > 0,
-    tokenMeta.every(
-      (token) => token.labelZh.trim() !== '' && token.defaultValue.trim() !== '',
-    ),
+    tokenMeta.every((token) => token.labelZh.trim() !== '' && token.defaultValue.trim() !== ''),
     focusLink,
     Z_LAYER_BASE.base,
     Z_LAYER_BASE.floating,

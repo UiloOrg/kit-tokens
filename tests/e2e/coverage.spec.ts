@@ -38,9 +38,7 @@ test('桌面 · 覆盖：主题、品牌与系统偏好', async ({ page }, testI
   await page.emulateMedia({ colorScheme: 'light' });
   await expect(page.locator('#result-system')).toHaveText('light|light|dark,light');
   await page.locator('#dispose-system-theme').click();
-  await expect(page.locator('#result-system')).toHaveText(
-    'light|light|dark,light|disposed',
-  );
+  await expect(page.locator('#result-system')).toHaveText('light|light|dark,light|disposed');
   await page.locator('#result-system').scrollIntoViewIfNeeded();
   await captureStep(page, testInfo, '02-result', { selector: '#result-system', kind: 'after' });
 
